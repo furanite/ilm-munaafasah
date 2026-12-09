@@ -282,6 +282,8 @@ function cleanItems(raw: unknown[]): ModeItem[] {
       for (const key of ['qAr', 'aAr', 'qUr', 'aUr', 'qTr', 'aTr', 'catAr', 'catUr', 'catTr'] as const) if (isStr(x[key])) it[key] = x[key] as string
       if (isStr(x.cat)) it.cat = x.cat
       if (isStr(x.from)) it.from = x.from
+      if (x.kind === 'H' || x.kind === 'D' || x.kind === 'F') it.kind = x.kind
+      if (isStr(x.src)) it.src = (x.src as string).slice(0, 300)
       return it
     })
 }
@@ -298,7 +300,7 @@ function cleanTournament(raw: unknown, teams: number): Tournament | null {
     if (kind === 'board' || kind === 'double') {
       const board = { cats: r.cats, clues: r.clues, teams: Array.from({ length: teams }, () => ({ name: 'x', score: 0 })), used: [], settings: {} }
       if (!isValidGame(board)) return null
-      rounds.push({ kind, cats: board.cats.map((c) => ({ id: c.id, name: c.name, ...(isStr(c.nameAr) ? { nameAr: c.nameAr } : {}), ...(isStr(c.nameUr) ? { nameUr: c.nameUr } : {}), ...(isStr(c.nameTr) ? { nameTr: c.nameTr } : {}) })), clues: board.clues })
+      rounds.push({ kind, cats: board.cats.map((c) => ({ id: c.id, name: c.name, ...(isStr(c.nameAr) ? { nameAr: c.nameAr } : {}), ...(isStr(c.nameUr) ? { nameUr: c.nameUr } : {}), ...(isStr(c.nameTr) ? { nameTr: c.nameTr } : {}), ...(c.respect === true ? { respect: true } : {}) })), clues: board.clues })
     } else if (kind === 'mode') {
       if (!(ROUND_MODES as readonly unknown[]).includes(r.mode) || !Array.isArray(r.items)) return null
       const items = cleanItems(r.items)

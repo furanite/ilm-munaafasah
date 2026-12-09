@@ -183,7 +183,7 @@ Hanefî mezhebinde bayram namazının hükmü. :: Vâcib
 Hanefî mezhebinde erkekler kıyamda ellerini buraya bağlar. :: Göbeğin altına
 Şâfiî mezhebinde kıyamda eller buraya konur. :: Göğsün altına, göbeğin üstüne
 Mâlikî mezhebinde farz namazlarda eller hakkındaki meşhur görüş. :: Elleri yanlara salmak (sedl)
-Hanefî mezhebinde namazda eller yalnızca burada kaldırılır. :: İftitah tekbirinde
+Hanefî mezhebinde beş vakit farz namazda eller yalnızca burada kaldırılır. :: İftitah tekbirinde
 Şâfiî mezhebinde eller bu iki noktada da kaldırılır. :: Rükûya giderken ve rükûdan kalkarken
 Korku namazının (salâtü'l-havf) âyeti bu sûrededir. :: Nisâ sûresi (4:102)
 Hanefî mezhebinde mesbûkun kazâ ettiği rekâtlar kıraat bakımından bu sayılır. :: Namazının başı
@@ -269,5 +269,5 @@ Sehiv secdesi namazda unutulan bir şey için yapılır. :: Doğru
 Gücü yettiği hâlde kıbleye yönelmeden kılınan farz namaz sahihtir. :: Yanlış
 ## odd
 Sabah | Öğle | İkindi | Duhâ :: Duhâ: diğerleri farz namazlardır
-İftitah tekbiri | Rükû | Secde | Elleri kaldırmak :: Elleri kaldırmak: sünnettir, diğerleri dört mezhepte de rükündür
+İftitah tekbiri | Rükû | Secde | Elleri kaldırmak :: Elleri kaldırmak: sünnettir; diğerleri dört mezhepte de farzdır (Hanefîler iftitah tekbirini şart sayar)
 Akşam | Yatsı | Öğle | İkindi :: Akşam: üç rekâttır, diğerleri dört rekâttır

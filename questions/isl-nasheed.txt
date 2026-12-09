@@ -47,7 +47,7 @@ The Indonesian word for songs of blessings on our Beloved Prophet ﷺ, from the 
 The Malay word for an Islamic song or hymn, from the Arabic "nashid". :: Nasyid || H: Standard reference
 The Indonesian word for the Blessed Mawlid of our Beloved Prophet ﷺ. :: Maulid Nabi || H: Standard reference
 The Malay word of welcome sung while a newborn baby is carried among the guests. :: Marhaban || H: Standard reference
-The country with the largest Muslim population in the world, where sholawat gatherings fill stadiums. :: Indonesia || H: Standard reference
+The country with the largest Muslim population in the world in 2020 (Pew Research), where sholawat gatherings fill stadiums. :: Indonesia || H: Pew Research Center (2020 figures)
 The Islamic boarding schools of Java, where the Blessed Mawlid and sholawat are chanted every week. :: Pesantren || H: Standard reference
 The Moroccan art of chanting the Burdah and other praise poems is called "al-Sama' wal-Madih"; "madih" means this. :: Praise (of our Beloved Prophet ﷺ) || H: Standard reference
 The Hadrami-descended scholars called "Habib" lead many sholawat gatherings; "Habib" means this. :: Beloved || H: Standard reference
@@ -99,7 +99,7 @@ The Urdu poet of Kakori famous for a naat qasidah that begins with the clouds mo
 The Punjabi Sufi poet of Kashmir whose long poem "Saif al-Muluk" opens with hamd and naat. :: Mian Muhammad Bakhsh رحمة الله عليه || H: Saif al-Muluk
 The Sindhi Sufi poet of Bhit Shah whose verses are gathered in "Shah jo Risalo". :: Shah 'Abd al-Latif Bhittai رحمة الله عليه || H: Shah jo Risalo
 The brother of Imam Ahmad Raza Khan رحمة الله عليه whose naat collection is "Zauq-e Naat". :: Hasan Raza Khan رحمة الله عليه || H: Zauq-e Naat
-The Urdu poet who wrote the long epic "Shahnama-e Islam" on the history of Islam. :: Hafeez Jalandhari رحمة الله عليه || H: Shahnama-e Islam
+The Urdu poet who wrote the long epic "Shahnama-e Islam" on the history of Islam. :: Hafeez Jalandhari || H: Shahnama-e Islam
 The gathering held to remember the blessed birth with naats and salam, in Urdu called this. :: Mehfil-e Milad (Milad sharif) || H: Standard reference
 The Hindavi and Persian music of Sufi gatherings that Amir Khusraw رحمة الله عليه is said to have shaped. :: Qawwali || H?: Standard reference; the credit is traditional
 The Persian naat beginning "Nasima jaanib-e Batha guzar kun", loved in South Asia, is by this poet of Herat. :: Mawlana Jami رحمة الله عليه || H: Diwan-i Jami
@@ -297,7 +297,7 @@ The successor of Ahmad Yasawi رحمة الله عليه in Turkistan, also a po
 'Attar's رحمة الله عليه prose book of the lives of the saints. :: Tadhkirat al-Awliya' || H: Tadhkirat al-Awliya'
 Sa'di's رحمة الله عليه "Gulistan" was finished in this year. :: 656 AH / 1258 CE || H: The Gulistan
 Amir Khusraw رحمة الله عليه was called by this title, "the parrot of India". :: Tuti-e Hind || H: Standard reference
-Hafeez Jalandhari رحمة الله عليه also wrote the words of this. :: The national anthem of Pakistan || H: Standard history
+Hafeez Jalandhari also wrote the words of this. :: The national anthem of Pakistan || H: Standard history
 The poet Bedam Shah Warsi رحمة الله عليه was a follower of this Sufi of Dewa Sharif. :: Haji Waris 'Ali Shah رحمة الله عليه || H: Standard history
 Shaykh 'Abd al-Haqq Muhaddith Dihlawi رحمة الله عليه passed away in this year. :: 1052 AH / 1642 CE || H: Standard history
 The Sindhi poet Sachal Sarmast رحمة الله عليه wrote in Sindhi, Seraiki and this language. :: Persian (and Urdu) || H?: Standard history; check
