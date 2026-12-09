@@ -299,7 +299,7 @@ export function createGame(
   const tiePools = cats.map((cat) => shuffle(fresh(cat, uniq(rows[2], rows[3])), rng))
   for (let round = 0; tie.length < TIE_MAX && tiePools.some((p) => p.length > round); round++)
     tiePools.forEach((p, ci) => {
-      if (tie.length < TIE_MAX && p[round]) {
+      if (tie.length < TIE_MAX && p[round] && !taken.has(clueKey(p[round]))) {
         const { id, name, nameAr, nameUr } = cats[ci]
         tie.push({ cat: { id, name, nameAr, ...(nameUr ? { nameUr } : {}) }, q: { ...p[round] } })
         // Kept back, not marked as played: most games never need them.
@@ -398,7 +398,7 @@ export function createTournament(
       const cats = groups[b % groups.length]
       const mult = st.kind === 'double' ? 2 : 1
       const clues = b === 0 ? game.clues.map((col) => col.map((q) => ({ ...q, value: q.value * mult }))) : drawBoard(cats, settings, used, rng, mult, taken)
-      rounds.push({ kind: st.kind, cats: cats.map(({ id, name, nameAr, nameUr }) => ({ id, name, nameAr, ...(nameUr ? { nameUr } : {}) })), clues })
+      rounds.push({ kind: st.kind, cats: cats.map(({ id, name, nameAr, nameUr, respect }) => ({ id, name, nameAr, ...(nameUr ? { nameUr } : {}), ...(respect ? { respect } : {}) })), clues })
       b++
     } else if (st.kind === 'mode') {
       let items: ModeItem[] | null = null
@@ -570,9 +570,17 @@ export function addLog(game: Game, e: Omit<LogEntry, 'at' | 'round'>): Game {
   return { ...game, log: [...(game.log ?? []), line].slice(-LOG_MAX) }
 }
 
-/** The teams level in first place, when more than one team is there and the tie-breaker hasn't settled it. */
+/** True once the tie-breaker is over: a team won it, or its last question was played with no winner. */
+export function tieOver(game: Game): boolean {
+  const st = game.tieState
+  if (!st) return false
+  if (st.winner !== undefined) return true
+  return st.i + 1 >= (game.tiebreak?.length ?? 0) && (st.revealed || st.wrong.length >= st.teams.length)
+}
+
+/** The teams level in first place, when more than one team is there and the tie-breaker hasn't been played out. */
 export function tiedLeaders(game: Game): number[] {
-  if (game.teams.length < 2 || game.tieState?.winner !== undefined) return []
+  if (game.teams.length < 2 || tieOver(game)) return []
   const top = Math.max(...game.teams.map((t) => t.score))
   const at = game.teams.map((t, i) => (t.score === top ? i : -1)).filter((i) => i >= 0)
   return at.length > 1 ? at : []

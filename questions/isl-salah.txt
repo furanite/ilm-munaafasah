@@ -283,5 +283,5 @@ A fard prayer is valid without facing the qiblah, even when one is able to face 
 
 ## odd
 Fajr | Dhuhr | 'Asr | Duha :: Duha: the others are obligatory prayers || H: al-Ijma' of Ibn al-Mundhir رحمة الله عليه, book of prayer
-Takbirat al-ihram | Ruku' | Sujud | Raising the hands :: Raising the hands: a Sunnah, while the others are pillars in all four schools || H: al-Fiqh 'ala al-Madhahib al-Arba'ah, chapter on the pillars of prayer
+Takbirat al-ihram | Ruku' | Sujud | Raising the hands :: Raising the hands: a Sunnah, while the others are obligatory (fard) in all four schools (the Hanafis count the opening takbir as a condition) || H: al-Fiqh 'ala al-Madhahib al-Arba'ah, chapter on the pillars of prayer
 Maghrib | 'Isha' | Dhuhr | 'Asr :: Maghrib: it has three rak'ahs, the others have four || H: al-Ijma' of Ibn al-Mundhir رحمة الله عليه, book of prayer

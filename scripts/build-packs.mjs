@@ -360,8 +360,12 @@ function main() {
   }
   writeFileSync(join(outDir, 'index.json'), JSON.stringify(index))
   writeFileSync(join(reviewOut, 'index.json'), JSON.stringify(reviewIndex))
-  writeFileSync(join(srcDir, 'REVIEW-STATUS.md'), reviewStatusMarkdown(status))
-  writeFileSync(join(srcDir, 'TO-VERIFY.md'), reviewMarkdown(review))
+  // Rewritten only when something changed, so a build doesn't touch files it has nothing new for.
+  const writeIfChanged = (f, text) => {
+    if (!existsSync(f) || readFileSync(f, 'utf8') !== text) writeFileSync(f, text)
+  }
+  writeIfChanged(join(srcDir, 'REVIEW-STATUS.md'), reviewStatusMarkdown(status))
+  writeIfChanged(join(srcDir, 'TO-VERIFY.md'), reviewMarkdown(review))
   const n = review.reduce((s, r) => s + r.items.length, 0)
   if (n) console.log(`\n${n} question(s) marked "?" are held back from the game; see questions/TO-VERIFY.md`)
   // The Islamic site has its own themed nights (its packs hold only the Islamic and Kids collections).
