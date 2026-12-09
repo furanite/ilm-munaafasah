@@ -7,7 +7,7 @@ interface PackFile {
   nameUr?: string
   respect?: boolean
   levels: { q: string; a: string; qAr?: string; aAr?: string; qUr?: string; aUr?: string; kind?: 'H' | 'D' | 'F'; src?: string; img?: string; credit?: string; sch?: string; qk?: string }[][]
-  modes?: Partial<Record<ItemMode, ModeItem[]>>
+  modes?: Partial<Record<ItemMode, (ModeItem & { qk?: string })[]>>
 }
 
 const base = import.meta.env.BASE_URL
@@ -26,7 +26,7 @@ export function packToCategory(p: PackFile): Category {
     ...(p.respect ? { respect: true } : {}),
     levels: p.levels.map((lvl, li) => lvl.map(({ qk, ...x }, qi): Question => ({ id: `${p.id}-${li}-${qk ?? qi}`, ...x }))),
   }
-  if (p.modes) cat.modes = Object.fromEntries(Object.entries(p.modes).map(([m, list]) => [m, (list ?? []).map((x, i) => ({ ...x, id: `${p.id}-${m}-${i}` }))]))
+  if (p.modes) cat.modes = Object.fromEntries(Object.entries(p.modes).map(([m, list]) => [m, (list ?? []).map(({ qk, ...x }, i) => ({ ...x, id: `${p.id}-${m}-${qk ?? i}` }))]))
   return cat
 }
 
