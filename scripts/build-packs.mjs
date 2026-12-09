@@ -194,10 +194,14 @@ export function mergeArabic(levels, text, file = 'ar', keys = ['qAr', 'aAr'], la
   const arModes = {}
   let cur = -1
   let mode = null
+  let name
   text.split(/\r?\n/).forEach((raw, i) => {
     const line = raw.trim()
     const at = `${file}:${i + 1}`
     if (!line || (line.startsWith('#') && !line.startsWith('##'))) return
+    // A "name:" line before the first heading is the category's name in that language (Turkish files use it).
+    const nm = /^name:\s*(.+)$/.exec(line)
+    if (nm && cur < 0 && !mode) { name = nm[1].trim(); return }
     if (line.startsWith('##')) {
       const v = line.slice(2).trim()
       mode = MODES.includes(v) ? v : null
@@ -249,7 +253,7 @@ export function mergeArabic(levels, text, file = 'ar', keys = ['qAr', 'aAr'], la
       })]
     }))
   }
-  return { levels: out, modes: outModes, errors }
+  return { levels: out, modes: outModes, name, errors }
 }
 
 /** A short stable id for a question: changes whenever the clue or answer changes, so edited lines need a fresh review. */
@@ -303,7 +307,9 @@ export function checkNights(nights, ids) {
     if (typeof n.about !== 'string' || n.about.length > 200) errors.push(`${at} needs an "about" of up to 200 characters`)
     if (!Array.isArray(n.cats) || n.cats.length < 1 || n.cats.length > 6) errors.push(`${at} needs 1 to 6 "cats"`)
     else for (const c of n.cats) if (!ids.includes(c)) errors.push(`${at} unknown category "${c}"`)
-    for (const k of ['teams', 'teamsAr']) if (n[k] !== undefined && (!Array.isArray(n[k]) || n[k].length < 2 || n[k].length > 4 || n[k].some((t) => typeof t !== 'string' || !t.trim() || t.length > 24))) errors.push(`${at} "${k}" must be 2 to 4 names of up to 24 characters`)
+    for (const k of ['nameAr', 'nameUr', 'nameTr']) if (n[k] !== undefined && (typeof n[k] !== 'string' || !n[k].trim() || n[k].length > 40)) errors.push(`${at} "${k}" must be up to 40 characters`)
+    for (const k of ['aboutAr', 'aboutUr', 'aboutTr']) if (n[k] !== undefined && (typeof n[k] !== 'string' || n[k].length > 200)) errors.push(`${at} "${k}" must be up to 200 characters`)
+    for (const k of ['teams', 'teamsAr', 'teamsTr']) if (n[k] !== undefined && (!Array.isArray(n[k]) || n[k].length < 2 || n[k].length > 4 || n[k].some((t) => typeof t !== 'string' || !t.trim() || t.length > 24))) errors.push(`${at} "${k}" must be 2 to 4 names of up to 24 characters`)
     if (n.sign !== undefined && !/^[\uFD40-\uFD4F\uFDFA]$/.test(n.sign)) errors.push(`${at} "sign" must be one honorific sign such as ﷺ`)
     if (n.madhhab !== undefined && !['h', 'm', 's', 'b'].includes(n.madhhab)) errors.push(`${at} "madhhab" must be h, m, s or b`)
     const x = n.extras ?? {}
@@ -350,6 +356,16 @@ function main() {
       levels = m.levels
       modes = m.modes
     }
+    // Turkish (Munaafasatul Ilm only): questions/tr/<file>, a "name:" line, then one line per question as above.
+    const trPath = join(srcDir, 'tr', f)
+    if (existsSync(trPath)) {
+      const m = mergeArabic(levels, readFileSync(trPath, 'utf8'), `tr/${f}`, ['qTr', 'aTr'], 'Turkish', modes)
+      errors = errors.concat(m.errors)
+      if (m.errors.length) continue
+      levels = m.levels
+      modes = m.modes
+      if (m.name) meta.nameTr = m.name
+    }
     const respect = RESPECT_GROUPS.includes(meta.group) || undefined
     if (respect) {
       // The scholar review list holds every line, including ones held back, with what reviewers said so far.
@@ -376,9 +392,9 @@ function main() {
     // doesn't change which question a saved "already played" or "taken out of play" mark points to.
     levels = levels.map((l) => l.map((x) => ({ ...x, qk: questionKey(x) })))
     if (modes) modes = Object.fromEntries(Object.entries(modes).map(([m, l]) => [m, l.map((x) => ({ ...x, qk: questionKey(x) }))]))
-    const pack = { id: meta.id, name: toSigns(meta.name), nameAr: meta.nameAr, ...(meta.nameUr ? { nameUr: meta.nameUr } : {}), group: meta.group, respect, levels, ...(modes ? { modes } : {}) }
+    const pack = { id: meta.id, name: toSigns(meta.name), nameAr: meta.nameAr, ...(meta.nameUr ? { nameUr: meta.nameUr } : {}), ...(meta.nameTr ? { nameTr: meta.nameTr } : {}), group: meta.group, respect, levels, ...(modes ? { modes } : {}) }
     writeFileSync(join(outDir, `${meta.id}.json`), JSON.stringify(pack))
-    const entry = { id: meta.id, name: toSigns(meta.name), nameAr: meta.nameAr, ...(meta.nameUr ? { nameUr: meta.nameUr } : {}), group: meta.group, counts: levels.map((l) => l.length) }
+    const entry = { id: meta.id, name: toSigns(meta.name), nameAr: meta.nameAr, ...(meta.nameUr ? { nameUr: meta.nameUr } : {}), ...(meta.nameTr ? { nameTr: meta.nameTr } : {}), group: meta.group, counts: levels.map((l) => l.length) }
     if (modes) entry.modes = Object.fromEntries(Object.entries(modes).map(([m, l]) => [m, l.length]))
     // How many picture questions the category has, for the picture round
     const pics = levels.reduce((n, l) => n + l.filter((q) => q.img).length, 0)

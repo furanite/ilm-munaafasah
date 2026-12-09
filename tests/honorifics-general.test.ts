@@ -17,6 +17,7 @@ const enAll = lines('')
 const ar = existsSync(join(dir, 'ar')) ? lines('ar/') : []
 
 const ur = existsSync(join(dir, 'ur')) ? lines('ur/') : []
+const tr = existsSync(join(dir, 'tr')) ? lines('tr/').filter(({ text }) => text.includes(' :: ')) : []
 const PROPHETS_UR = ['آدم', 'نوح', 'ابراہیم', 'اسماعیل', 'اسحاق', 'یعقوب', 'یوسف', 'موسیٰ', 'ہارون', 'داؤد', 'سلیمان', 'یونس', 'ایوب', 'زکریا', 'یحییٰ', 'عیسیٰ', 'ہود', 'صالح', 'شعیب', 'لوط', 'ادریس', 'الیاس', 'الیسع', 'ذوالکفل']
 const COMPANIONS_EN = ['Abu Bakr', 'Umar ibn al-Khattab', 'Uthman ibn Affan', 'Ali ibn Abi Talib', 'Muawiya', 'Khalid ibn al-Walid', 'Amr ibn al-As', 'Salman al-Farisi', "Ka'b ibn Zuhayr", 'Hassan ibn Thabit']
 const COMPANIONS_AR = ['أبو بكر الصديق', 'أبي بكر', 'عمر بن الخطاب', 'عثمان بن عفان', 'علي بن أبي طالب', 'معاوية بن أبي سفيان', 'خالد بن الوليد', 'عمرو بن العاص', 'سلمان الفارسي', 'كعب بن زهير', 'حسان بن ثابت']
@@ -57,6 +58,16 @@ describe('honorifics for blessed religious figures', () => {
         if (/سور(ۂ|ۂ) ?$/.test(text.slice(0, (m.index ?? 0) + m[1].length))) continue // a surah's name, like سورۂ یوسف
         expect(/^ [﵇﵈﵉]/.test(text.slice((m.index ?? 0) + m[0].length)), `${at}: ${n}`).toBe(true)
       }
+    }
+  })
+  it('Turkish: every line with ﷺ names him in full ("Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ"), and the signs follow the name', () => {
+    for (const { at, text } of tr) {
+      if (text.includes('ﷺ')) expect(text, at).toMatch(/Sevgilimiz ve Efendimiz Hz\. Muhammed('\p{L}+)? ﷺ/u)
+      // The sign goes after the name and its suffix ("Hz. Nuh'un ﵇"), never before a suffix ("Hz. Nuh ﵇'un").
+      expect(/[﵁﵂﵇﵈﵉﵍ﷺ]'\p{L}/u.test(text), at).toBe(false)
+      // No plural Companion sign and no ﵀ on the Islamic site; honorifics are never spelled out in Latin letters.
+      expect(/[﵃﵀]/.test(text), at).toBe(false)
+      expect(/sallallahu|aleyhisselam|aleyhi'?s-?selam|radıyallahu|rahmetullahi|rahimehullah|\(s\.a\.v\.\)|\(a\.s\.\)|\(r\.a\.\)/i.test(text), at).toBe(false)
     }
   })
   it('Companions carry ﵁ / ﵂ / ﵃', () => {

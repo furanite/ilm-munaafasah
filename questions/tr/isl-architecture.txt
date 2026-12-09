@@ -1,0 +1,55 @@
+# Turkish for isl-architecture.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: İslâm Mimârîsi
+## 100
+Altın kubbeli bu yapı hangi mukaddes şehirdedir? :: Kudüs (el-Kuds)
+Bir caminin yanında yükselen, ezanın okunduğu bu uzun ve ince kuleye ne ad verilir? :: Minare (menâre)
+Caminin duvarındaki bu oyuk kıble yönünü gösterir. Adı nedir? :: Mihrap
+İmam, cuma hutbesini bu basamaklardan okur. Bunlara ne ad verilir? :: Minber
+Altı minaresi ve içindeki mavi çinileriyle meşhur bu cami hangi şehirdedir? :: İstanbul (Sultanahmet Camii, "Mavi Cami")
+Duvarlarında hurma ağacından çubuklar bulunan bu kerpiç cami hangi Batı Afrika ülkesindedir? :: Mali (Cenne Ulu Camii)
+İstanbul'daki bu caminin etrafında kaç minare vardır? :: Altı
+Kazablanka'daki II. Hasan Camii hangi okyanusun kıyısındadır? :: Atlas Okyanusu
+## 200
+Dünyanın en büyük kerpiç yapısı olan bu cami, Mali'nin hangi kasabasındadır? :: Cenne (Djenné)
+Bu kırmızı-beyaz çizgili kemerler hangi İspanyol şehrinin ulu camiine aittir? :: Kurtuba (Córdoba)
+Bu sarmal minare hangi Irak şehrindedir? :: Sâmerrâ (Melviye)
+Atlas Okyanusu kıyısındaki bu caminin minaresi 200 metreyi aşar. Hangi Fas şehrindedir? :: Kazablanka (II. Hasan Camii)
+Eski Kahire evlerinde yaygın olan, pencere üzerindeki bu ahşap kafes perdeye ne denir? :: Meşrebiye (kafes)
+Dört minaresiyle Tac Mahal bir cami midir, yoksa bir türbe mi? :: Türbe (anıt mezar)
+Çadır biçimli ve dört ince minareli bu cami hangi ülkededir? :: Pakistan (Faysal Camii, İslamabad)
+Dört minareli bu beyaz mermer türbe hangi Hindistan şehrindedir? :: Agra
+Çadır biçimli ve dört ince minareli bu cami hangi başkenttedir? :: İslamabad (Faysal Camii)
+## 300
+h. 521 (m. 1127) yılında yapılan bu yüksek tuğla minare hangi Özbek şehrindedir? :: Buhara (Kalyan Minaresi)
+Yaklaşık h. 596 (m. 1200) yılında yapımına başlanan bu yivli kırmızı kumtaşı kule hangi şehirdedir? :: Delhi (Kutub Minar)
+Üç büyük medrese bu meydana bakar. Hangi şehirdedir? :: Semerkant (Registan)
+Üst kısmı, başladığı yerden daha geniş olan bu kemer Endülüs ve Mağrib'e özgüdür. Adı nedir? :: At nalı kemer
+Küçük nişlerin kat kat dizilmesiyle yapılan bu petek görünümlü tonoz süslemesine ne denir? :: Mukarnas
+Üç tarafı duvarla çevrili, dördüncü tarafı açık olan bu tonozlu salona ne denir? :: Eyvan
+Minaresinin merdiveni dışarıdan dolanarak çıkan bu cami hangi şehirdedir? :: Kahire (İbn Tolun Camii)
+Yeşil çinili çatılarıyla bu cami ve ilim merkezi hangi Fas şehrindedir? :: Fes (Karaviyyîn)
+Büyük bir meydandaki turkuaz kubbeli bu cami hangi İran şehrindedir? :: İsfahan
+Uzun bir namaz salonu ve kare minareleri olan bu ulu cami hangi Suriye şehrindedir? :: Şam (Emevî Camii)
+Tac Mahal'i, hanımının hâtırasına hangi Bâbürlü hükümdarı yaptırmıştır? :: Şah Cihan رحمة الله عليه (Mümtaz Mahal رحمة الله عليها için)
+Farsça "çehar bağ" ifadesindeki "bağ" kelimesi ne demektir? :: Bahçe
+Bu tür mukarnas tonozlu salonlar hangi şehrin Elhamra Sarayı'nı süsler? :: Gırnata (Granada)
+## 400
+Bu Tunus şehrinin Ulu Camii, üç kare kattan oluşan ve günümüze ulaşan en eski minarelerden birine sahiptir. :: Kayrevan
+h. 1084 (m. 1673) yılında tamamlanan, üç beyaz mermer kubbeli bu kırmızı kumtaşı Bâbürlü camii hangi şehirdedir? :: Lahor (Bâdşâhî Camii)
+Demak Ulu Camii gibi bu adadaki eski camilerin kubbe yerine üst üste piramit çatıları vardır. Hangi ada? :: Cava
+Tac Mahal'deki gibi su kanallarıyla dörde bölünmüş bahçeye Farsçada ne denir? :: Çehar bağ (çarbağ)
+Memlük Kahiresi ve Şam'daki gibi koyu ve açık renkli taşların sırayla dizilmesine ne denir? :: Ablak
+Semerkant'taki bu dilimli turkuaz kubbe hangi fatihin türbesini örter? :: Timur (Gûr-i Emîr)
+Edirne'deki, tek büyük kubbeli ve dört yüksek minareli bu camiyi hangi Osmanlı mimarı tasarlamıştır? :: Mimar Sinan (Selimiye Camii)
+Buhara'daki Kalyan Minaresi hangi Türk hanedanı döneminde yapılmıştır? :: Karahanlılar
+Meşhur bir astronom da olan hangi Timurlu hükümdar, bu meydandaki en eski medreseyi h. 820-823 (m. 1417-1420) yıllarında yaptırmıştır? :: Uluğ Bey رحمة الله عليه
+## 500
+Kudüs'teki bu yapı h. 72 (m. 691-692) yılında hangi Emevî halifesi döneminde tamamlanmıştır? :: Abdülmelik b. Mervân رحمة الله عليه
+Sâmerrâ'nın sarmal minaresi, hangi Abbâsî halifesi döneminde yapılan ulu camiye aittir? :: Mütevekkil
+Kurtuba Ulu Camii'nin yapımına h. 169 (m. 785) yılında hangi Emevî emîri başlamıştır? :: I. Abdurrahman (ed-Dâhil) رحمة الله عليه
+h. 1018-1025 (m. 1609-1616) yıllarında yapılan İstanbul'daki Sultanahmet Camii'ni hangi mimar tasarlamıştır? :: Sedefkâr Mehmed Ağa
+h. 265 (m. 879) yılında tamamlanan bu Kahire camii, hangi hanedanın kurucusunun adını taşır? :: Tolunoğulları (Ahmed b. Tolun رحمة الله عليه)
+Fes'teki Karaviyyîn h. 245 (m. 859) yılında hangi hanım tarafından kurulmuştur? :: Fâtıma el-Fihriyye (رحمة الله عليها)
+Şam Ulu Camii h. 87 (m. 706) yılından itibaren hangi Emevî halifesi döneminde yapılmıştır? :: I. Velîd (b. Abdülmelik) رحمة الله عليه
+h. 982 (m. 1574-75) yılında tamamlanan bu Edirne camii hangi Osmanlı padişahı için yapılmıştır? :: II. Selim
+İslamabad'daki Faysal Camii'ni hangi ülkeden bir mimar tasarlamıştır? :: Türkiye (Vedat Dalokay)

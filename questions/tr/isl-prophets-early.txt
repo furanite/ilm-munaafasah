@@ -1,0 +1,126 @@
+# Turkish for isl-prophets-early.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: İlk Peygamberler
+## 100
+İlk insan ve ilk mübarek peygamber ﵇. :: Hz. Âdem ﵇
+Hz. Âdem ﵇ bundan yaratıldı. :: Çamur (toprak)
+Rivayetlerde adı geçen, Hz. Âdem'in ﵇ eşi. :: Hz. Havva ﵍
+Kibrinden dolayı Hz. Âdem'e ﵇ secde etmeyi reddeden. :: İblis
+Gemiyi yapan mübarek peygamber ﵇. :: Hz. Nuh ﵇
+Allah'ın serin ve selamet kıldığı ateşe atılan mübarek peygamber ﵇. :: Hz. İbrahim ﵇
+Âd kavmine gönderilen mübarek peygamber ﵇. :: Hz. Hûd ﵇
+Mucize olarak bir dişi deveyle Semûd kavmine gönderilen mübarek peygamber ﵇. :: Hz. Salih ﵇
+Beytullah'ın temellerini yükseltirken babasına yardım eden Hz. İbrahim'in ﵇ oğlu. :: Hz. İsmail ﵇
+Doğumu melekler ﵈ tarafından Hz. Sâre'ye ﵍ müjdelenen Hz. İbrahim'in ﵇ oğlu. :: Hz. İshak ﵇
+Kendisi de mübarek bir peygamber ﵇ olan, Hz. İbrahim'in ﵇ yeğeni. :: Hz. Lût ﵇
+Hz. İbrahim'e ﵇ "Halîlullah" denir; anlamı budur. :: Allah'ın dostu
+Kıssası Mâide sûresinde geçen Hz. Âdem'in ﵇ oğullarından öldürülenin rivayetlerdeki adı. :: Hâbil
+Hz. Âdem'in ﵇ oğluna kardeşini nasıl gömeceğini gösteren kuş. :: Karga
+Hz. İbrahim'in ﵇ eşi ve Hz. İsmail'in ﵇ annesi. :: Hz. Hâcer ﵍
+Hz. Hâcer ﵍ ve bebek Hz. İsmail ﵇ için fışkıran kuyu. :: Zemzem
+Hz. Hâcer'in ﵍ su ararken arasında koştuğu iki tepe. :: Safâ ve Merve
+En yaygın görüşe göre Hz. İbrahim'e ﵇ rüyasında kurban etmesi emredilen oğlu. :: Hz. İsmail ﵇
+Hz. İbrahim'in ﵇ oğlunun yerine gönderilen hayvan. :: Koç
+Hz. İbrahim'in ﵇ kurbanını hatırlatan bayram. :: Kurban Bayramı
+Adını Hz. Hûd'dan ﵇ alan sûre. :: Hûd sûresi (11)
+Hz. İbrahim ﵇ bu iki mübarek peygamberin ﵉ babasıdır. :: Hz. İsmail ve Hz. İshak ﵉
+Ağaçtan yedikten sonra Hz. Âdem ﵇ ve eşi buraya indirildi. :: Yeryüzü
+Hz. İbrahim ve Hz. İsmail'in ﵉ yükselttiği Ev. :: Kâbe
+İblis, bundan yaratıldığı için Hz. Âdem'den ﵇ üstün olduğunu iddia etti. :: Ateş
+Adını Hz. İbrahim'den ﵇ alan sûre. :: İbrâhîm sûresi (14)
+## 200
+Allah, Hz. Âdem'e ﵇ meleklerin ﵈ bilmediği bunları öğretti. :: İsimler (her şeyin isimleri)
+Hz. Âdem'e ﵇ ve eşine yaklaşmamaları söylenen ağaç. :: Cennette bir ağaç (Kur'ân'da adı verilmez)
+Hz. Âdem'in ﵇ Rabbinden aldığı kelimeler bununla ilgiliydi. :: Tövbe
+Meryem sûresinde "yüce bir mekâna" yükseltildiği bildirilen mübarek peygamber ﵇. :: Hz. İdris ﵇
+Hz. Nuh ﵇ kavmini elli yıl eksik bu kadar yıl davet etti. :: Bin yıl (950)
+Geminin oturduğu dağ. :: Cûdî
+Gemiye binmeyi reddeden Hz. Nuh'un ﵇ oğlu. :: Ken'an (rivayetlerde; bazılarına göre Yâm)
+Adını Hz. Nuh'tan ﵇ alan sûre. :: Nûh sûresi (71)
+Hz. Hûd'un ﵇ kavmi bununla helak edildi. :: Şiddetli bir rüzgâr
+Fecr sûresinde adı geçen, Âd kavminin "sütunlarla dolu" şehri (meali). :: İrem
+Semûd kavmi evlerini buraya oyarak yaptı. :: Dağlara (kayalara)
+Semûd kavmi, dişi deveye bunu yaptıktan sonra helak edildi. :: Ayaklarını kesip öldürdüler
+Hz. İbrahim ﵇ putları kırdı ve bunu bıraktı. :: En büyük putu
+En'âm sûresinde Hz. İbrahim'in ﵇ "babam" diye seslendiği, birçok âlime göre amcası olan kişi. :: Âzer
+Hz. İbrahim ﵇ ile diriltme ve öldürme konusunda tartışan kral. :: Nemrud (rivayetlerde)
+Hz. İbrahim ﵇ "Rabbim diriltir ve öldürür" dedi, sonra krala güneşi buradan getirmesini söyledi (meali). :: Batıdan
+Hz. İbrahim'i ﵇ ziyaret eden meleklere ﵈ ikram edilen yemek. :: Kızartılmış bir buzağı
+Hz. Lût'un ﵇ kavmi bundan yapılmış taşlarla helak edildi. :: Pişmiş çamur (siccîl)
+Hz. Lût'un ﵇ ailesinden kurtulamayan kişi. :: Eşi
+Allah ateşe, Hz. İbrahim ﵇ için serin ve bu olmasını emretti. :: Selamet (esenlik)
+Adını Semûd kavminin yaşadığı kayalık vadiden alan sûre. :: Hicr sûresi (15)
+Müfessirlerin yaygın görüşüne göre Hz. Lût'un ﵇ kavmi bu denizin yakınında yaşıyordu. :: Lut Gölü (Ölü Deniz)
+Hz. Nuh ﵇, Rabbinden yeryüzünde bunlardan tek birini bile bırakmamasını istedi (meali). :: Kâfirler
+Hz. İbrahim ﵇ bu şehrin emin kılınması için dua etti. :: Mekke (bu belde)
+Hz. İbrahim'e ﵇ insanları buna çağırması emredildi; yaya ve zayıf develer üzerinde gelecekler. :: Hac
+Hz. Âdem ﵇ ve Hz. Havva ﵍ tövbe ederken kime zulmettiklerini söylediler? (meali) :: Kendimize (nefislerimize)
+Hz. İbrahim'in ﵇ Kâbe'yi inşa ederken üzerinde durduğu yer. :: Makām-ı İbrâhîm
+## 300
+Hz. Âdem'e ﵇ "insanlığın babası" anlamında verilen ad. :: Ebü'l-Beşer
+Hz. Âdem'den ﵇ sonra yeryüzü halkına gönderilen ilk resul olarak anılan mübarek peygamber. :: Hz. Nuh ﵇
+Hz. Nuh'a ﵇ gemiye bundan birer çift alması emredildi. :: Her türden (hayvan)
+Nûh sûresinde adı geçen Hz. Nuh'un ﵇ kavminin beş putu: Vedd, Süvâ', Yegūs, Yeûk ve bu. :: Nesr
+İbn Abbas'a (رِضْوَانُ اللَّهِ عَلَيْهِمَا) göre o putlar, Hz. Nuh'un ﵇ zamanındaki bu kimselerin adlarını taşıyordu. :: Sâlih kimseler
+Yaygın görüşe göre Hz. Hûd'un ﵇ kavmi bu bölgede yaşadı. :: Ahkāf (Güney Arabistan)
+Adını Âd kavminin yaşadığı kum tepelerinden alan sûre. :: Ahkāf sûresi
+Hz. Salih'in ﵇ kavmi bununla helak edildi. :: Korkunç bir ses (sayha)
+Hz. Salih'in ﵇ devesi, bunu insanlarla nöbetleşe paylaşacaktı. :: Su
+Hz. İbrahim ﵇ kavmiyle bir yıldız, ay ve bu üzerinden akıl yürüttü. :: Güneş
+Hz. İbrahim ﵇ Allah'tan ölüleri nasıl dirilttiğini göstermesini istedi; bunları kullanarak. :: Dört kuş
+Hz. İbrahim ﵇, Hz. Hâcer'i ve Hz. İsmail'i ﵇ bunun bulunmadığı bir vadiye bıraktı. :: Ekin (ziraat)
+Hz. İshak'ın ﵇ onunla birlikte müjdelenen ve kendisi de mübarek bir peygamber ﵇ olan oğlu. :: Hz. Yakub ﵇
+Rivayetlerde adı geçen Hz. Lût'un ﵇ kavminin şehri. :: Sodom (Sedûm)
+"Ben Rabbime gidiyorum; O bana yol gösterecek" diyen mübarek peygamber ﵇ (meali). :: Hz. İbrahim ﵇
+Nahl sûresinde Hz. İbrahim ﵇, imanda örnek olan bu "topluluk" diye anılır. :: Ümmet
+Hz. İbrahim'in ﵇ dini, bâtıldan yüz çeviren bu sıfatla nitelenir. :: Hanîf
+Hz. İbrahim'in ﵇ söylediği, âlimlerin tariz (kinaye) diye açıkladığı, zahiren gerçeğe uymayan sözlerin sayısı. :: 3
+Âd kavminin "Kuvvetçe bizden daha güçlü kim var?" (meali) dediği sûre. :: Fussilet sûresi (41:15)
+Hz. İdris ﵇ Meryem sûresinde ve bu diğer sûrede anılır. :: Enbiyâ sûresi (21:85)
+Meryem sûresine göre Hz. İsmail ﵇ ailesine bu iki ibadeti emrederdi. :: Namaz ve zekât
+Furkān sûresi Âd, Semûd ve bu kuyunun halkını birlikte anar. :: Ashâbü'r-Res
+Adını mübarek peygamberlerden ﵈ alan ve Hz. İbrahim'i ﵇ ve putları anlatan sûre. :: Enbiyâ sûresi (21)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Hz. Âdem'in ﵇ haftanın bu gününde yaratıldığını buyurdu. :: Cuma
+Zemzem kuyusu daha sonra Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ bu dedesi tarafından yeniden kazıldı. :: Abdülmuttalib
+## 400
+Bir hadîs-i şerîfe göre Hz. Âdem ﵇ bu yaşa kadar yaşadı. :: 1.000 yıl
+Bir hadîs-i şerîfe göre Hz. Âdem ile Hz. Nuh ﵉ arasındaki süre. :: On karn (asır)
+Enbiyâ sûresinde Hz. İbrahim'in ﵇ kavminin heykelleri için kullanılan kelime. :: et-Temâsîl
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ Tebük yolunda orduya suyundan içmemesini söylediği Semûd vadisi. :: Hicr
+Hz. Salih'in ﵇ kavmine azaptan önce bu kadar gün mühlet verildi. :: 3
+Neml sûresinde dokuz bozguncu, gece bu mübarek peygambere ﵇ karşı tuzak kurdu. :: Hz. Salih ﵇
+Hz. İbrahim ﵇ eşi Hz. Sâre ﵍ ve Hz. Lût ﵇ ile bu diyara hicret etti. :: Şam (Filistin)
+Saîd b. Müseyyeb رحمة الله عليه, Hz. İbrahim'in ﵇ ilk misafir ağırlayan, ilk sünnet olan ve bunu ilk gören kişi olduğunu söyledi (mealen). :: Ak saç (beyaz saç)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Hz. İbrahim'in ﵇ bu yaşta sünnet olduğunu buyurdu (mealen). :: 80
+Melekler ﵈ Hz. İbrahim'e ﵇ bu mübarek peygamberin ﵇ kavmine gönderildiklerini söylediler. :: Hz. Lût ﵇
+Hz. İbrahim ﵇, Hz. Lût'un ﵇ kavmi için meleklerle ﵈ tartıştığında Kur'ân onu böyle niteler. :: Halîm, yumuşak kalpli, Allah'a yönelen
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Mi'rac'da Hz. İbrahim'i ﵇ bu kat gökte gördü. :: Yedinci kat gök
+Mi'rac'da Hz. İbrahim ﵇ buna yaslanmıştı. :: el-Beytü'l-Ma'mûr
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Mi'rac'da Hz. İdris'i ﵇ bu kat gökte gördü. :: Dördüncü kat gök
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Hz. Âdem'i ﵇ bu kat gökte gördü. :: Birinci (dünya) semâsı
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Kendisinin ﷺ bu mübarek peygamberin ﵇ duasının cevabı olduğunu buyurdu. :: Hz. İbrahim ﵇
+Hz. İbrahim'in ﵇ Mekke halkından bir resul gönderilmesi için yaptığı dua bu sûrededir. :: Bakara sûresi (2:129)
+Âl-i İmrân sûresine göre insanlar için kurulan ilk ibadet evi bu yerdedir. :: Bekke (Kâbe)
+Hz. İbrahim, Hz. İshak ve Hz. Yakub'un ﵈ "güç ve basiret sahibi" (meali) diye anıldığı sûre. :: Sâd sûresi (38:45)
+Ankebût sûresinde Hz. Lût ﵇ bu mübarek peygambere ﵇ iman etti. :: Hz. İbrahim ﵇
+## 500
+İblis bu güne kadar mühlet verilmesini istedi. :: İnsanların diriltileceği gün
+Hz. Nuh'un ﵇ kavmine istiğfar etmelerini, Allah'ın da yağmur göndereceğini söylediği sûre. :: Nûh sûresi (71:10-11)
+Hûd sûresinde su, bu "kaynayınca" geldi. :: Tandır (et-tennûr)
+Tahrîm sûresinde Hz. Nuh'un ﵇ ve Hz. Lût'un ﵇ eşleri buna örnek olarak verilir. :: Kâfirler (ihanet edenler)
+Şuarâ sûresinde kavmine ilk olarak "Allah'tan korkmaz mısınız? Ben size gönderilmiş güvenilir bir resulüm" (meali) diyen mübarek peygamber ﵇. :: Hz. Nuh ﵇
+Hz. İbrahim ﵇ kavmine, putlarının onları işitip işitmediğini ya da bunu yapıp yapmadığını sordu. :: Fayda ya da zarar vermek
+Hz. İbrahim'in ﵇ bayram günü "Ben hastayım" (meali) dediği sûre. :: Sâffât sûresi (37:89)
+Hz. İbrahim'in ﵇ babası onu bununla tehdit etti. :: Taşlamakla
+Hz. İbrahim ﵇, babasının bu olduğu kesinleşinceye kadar onun için istiğfar edeceğine söz verdi. :: Allah düşmanı
+Hz. Hâcer ve Hz. İsmail'in ﵇ yakınına yerleşen ve Hz. İsmail'in ﵇ içinden evlendiği kabile. :: Cürhüm
+Hz. İbrahim'in ﵇, Hz. İsmail'in ﵇ ilk eşine, oğluna değiştirmesini söylemesini istediği şey. :: Kapısının eşiği
+Meryem sûresinde Hz. İsmail ﵇ buna sadık biri olarak anılır. :: Sözüne (vaadine)
+Allah'ın Hz. İbrahim'e ﵇ "halîm bir oğul" müjdelediği sûre. :: Sâffât sûresi (37:101)
+Mübarek peygamberlerinin ﵇ dediğine göre Hz. Lût'un ﵇ kavmi bunu ilk yapanlardı (meali). :: Kendilerinden önce kimsenin yapmadığı bir hayâsızlık
+Melekler ﵈ Hz. Lût'a ﵇ azabın bu vakitte geleceğini söylediler. :: Sabah (tan vakti)
+A'lâ sûresinin sonunda "suhuf"u (sahifeleri) anılan iki mübarek peygamber ﵈. :: Hz. İbrahim ve Hz. Musa ﵉
+Hz. Hûd'un ﵇, Âd kavmine her tepeye eğlence için bir alamet dikip dikmediklerini sorduğu sûre (meali). :: Şuarâ sûresi (26:128)
+## odd
+Hz. Nuh ﵇ | Hz. İbrahim ﵇ | Hz. Musa ﵇ | Hz. Süleyman ﵇ :: Hz. Süleyman ﵇: diğerleri Ülü'l-azm (azim sahibi) peygamberlerdendir
+Hz. Hûd ﵇ | Hz. Salih ﵇ | Hz. Şuayb ﵇ | Hz. İshak ﵇ :: Hz. İshak ﵇: diğerleri Arap kavimlerine (Âd, Semûd ve Medyen) gönderildi
+Hz. İbrahim ﵇ | Hz. İsmail ﵇ | Hz. İshak ﵇ | Hz. Yunus ﵇ :: Hz. Yunus ﵇: diğerleri bir baba ve iki oğludur

@@ -1,0 +1,135 @@
+# Turkish for isl-faraid.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Fıkıh: Miras (Ferâiz)
+## 100
+Miras paylarını inceleyen ilim. :: İlmü'l-ferâiz (mîras)
+Miras âyetleri çoğunlukla bu sûrededir. :: Nisâ sûresi
+Ölüp geride mal bırakan kişi. :: Mûris (ölen kişi)
+Mirasçı olan kişi. :: Vâris (mirasçı)
+Geride bırakılan mal. :: Terike (tereke)
+Terikeden ilk ödenen şey. :: Cenaze masrafları
+Cenaze masraflarından sonra, paylardan önce bu ödenir. :: Borçlar
+Vasiyet terikenin en çok bu kadarı olabilir. :: Üçte bir
+Erkek çocuk, kız çocuğa göre bunu alır. :: İki katı pay
+Karısının çocuğu olmayan koca bu payı alır. :: Yarım
+Karısının çocuğu varsa koca bunu alır. :: Dörtte bir
+Kocasının çocuğu yoksa karı bunu alır. :: Dörtte bir
+Kocasının çocuğu varsa karı bunu alır. :: Sekizde bir
+Oğlu olmayan tek kız bu payı alır. :: Yarım
+Oğul olmadığında iki veya daha fazla kız bunu paylaşır. :: Üçte iki
+Ölenin çocukları varken anne ve babanın her biri bunu alır. :: Altıda bir
+Ölenin çocuğu ve kardeşi yoksa anne bunu alır. :: Üçte bir
+Kur'ân-ı Kerîm'deki altı sabit pay 1/2, 1/4, 1/8, 2/3, 1/3 ve budur. :: 1/6
+Müslüman gayrimüslime mirasçı olamaz; bu da olmaz. :: Gayrimüslimin Müslümana mirasçı olması
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ bu tür kişiye vasiyet olmadığını buyurmuştur (mealen). :: Vâris
+Cenaze masrafları, borçlar ve vasiyetten sonra kalan buna gider. :: Paylarına göre vârislere
+Ölenin çocuğu ve babası yoksa tek öz kız kardeş bu payı alır. :: Yarım
+Ölenin çocuğu ve babası yoksa iki veya daha fazla öz kız kardeş bunu paylaşır. :: Üçte iki
+Ölenin çocuğu yoksa baba bunu alır. :: Diğer paylardan kalanın tamamı (asabe olarak)
+Evlatlık çocuk evlat edinen anne babadan bu şekilde mirasçı olur. :: Hiç olmaz (yalnız hibe veya vasiyetle)
+## 200
+Kur'ân-ı Kerîm'de payları belirlenmiş vârisler. :: Ashâbü'l-ferâiz
+Belirli paylardan kalanı alan vârisler. :: Asabe
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ payları sahiplerine verin, kalan buna gider buyurdu. :: En yakın erkek akrabaya
+Mirasçı olacağı kişiyi öldüren kimse bunu yapar. :: Mirasçı olamaz
+Mirasın üç sebebi: kan bağı, evlilik ve bu. :: Velâ (köle azadından doğan bağ)
+Mirasa engel üç şey: öldürmek, din farkı ve bu. :: Kölelik
+Daha yakın bir vâris tarafından mirastan engellenmek. :: Hacb
+Tamamen engellenmeye bu ad verilir. :: Hacb-i hirmân
+Payı azaltan kısmi engellemeye bu ad verilir. :: Hacb-i noksân
+Bu altı vâris asla tamamen engellenemez. :: Koca, karı, oğul, kız, baba, anne
+Oğul bu kardeşleri mirastan engeller. :: Erkek ve kız kardeşler
+Baba bunları mirastan engeller. :: Kardeşler ve dede
+Annenin payı bu kadar kardeşle 1/3'ten 1/6'ya düşer. :: İki veya daha fazla
+Annesi babası ve çocuğu olmadan ölen kişi. :: Kelâle
+Nisâ sûresinin son âyeti bununla ilgilidir. :: Kelâle
+Ana bir kardeşler bu şekilde paylaşır. :: Erkek ve kız eşit
+Tek ana bir kardeş bu payı alır. :: Altıda bir
+İki veya daha fazla ana bir kardeş bunu paylaşır. :: Üçte bir
+Nine bu payı alır. :: Altıda bir
+Muğîre b. Şu'be ve Muhammed b. Mesleme (رِضْوَانُ اللَّهِ عَلَيْهِمَا) şahitlik edince nineye 1/6 veren sahâbî. :: Hz. Ebû Bekir ﵁
+er-Rahbiyye'de erkek vârisler özetle bu sayıda sayılır. :: 10
+er-Rahbiyye'de kadın vârisler özetle bu sayıda sayılır. :: 7
+Anne bu akrabaların hepsini mirastan engeller. :: Nineler
+Kızın oğlu bu akraba grubuna girer. :: Zevi'l-erhâm
+Dayı bu akraba grubuna girer. :: Zevi'l-erhâm
+Nikâh dışı doğan çocuk yalnızca bu ebeveynden mirasçı olur. :: Anne
+Amca bu tür vâris olarak mirasçı olur. :: Asabe
+Oğul olmadığında oğlun oğlu bu vârisin yerini alır. :: Oğul
+Baba olmadığında baba tarafından dede bu vârisin yerini alır. :: Baba
+Öz erkek kardeş bu tür vâris olarak mirasçı olur. :: Asabe
+Miras payları bu anda hayatta olan vârislere göre belirlenir. :: Mûrisin ölüm anı
+## 300
+Sirâceddin es-Secâvendî'nin رحمة الله عليه miras hakkındaki meşhur Hanefî metni. :: es-Sirâciyye
+Rahbî'nin رحمة الله عليه miras hakkındaki meşhur Şâfiî manzumesi. :: er-Rahbiyye
+Paylar toplamı bütünü aştığında bütün payların orantılı azaltılması. :: Avl
+Avl ile ilk hükmeden halife. :: Hz. Ömer b. Hattâb ﵁
+Avl görüşünü benimsemeyen sahâbî. :: Abdullah b. Abbas (رِضْوَانُ اللَّهِ عَلَيْهِمَا)
+Paylar toplamı bütünden az olup asabe yoksa kalanın geri verilmesi. :: Redd
+Hanefî mezhebinde redd bu vârislere yapılır. :: Karı-koca dışındaki ashâb-ı ferâiz
+Ne ashâb-ı ferâiz ne de asabe olan akrabalar. :: Zevi'l-erhâm
+Hanefî ve Hanbelî mezheplerinde zevi'l-erhâm şu durumda mirasçı olur. :: Redd edilecek ashâb-ı ferâiz ve asabe yoksa
+Erken Şâfiî ve Mâlikî görüşünde hiç vâris kalmazsa terike buna gider. :: Beytülmâl (devlet hazinesi)
+Meşhur "iki Ömeriyye" meselesi bir eş ve bunlarla ilgilidir. :: Anne ve baba
+Ömeriyyeteyn meselesinde anne bunu alır. :: Kalanın üçte biri
+"Ortak eşek" (Himâriyye) meselesi öz erkek kardeşler ve bunlarla ilgilidir. :: Ana bir erkek kardeşler
+Bir rivayete göre Hz. Ömer ﵁ Himâriyye'de sonunda böyle hükmetti. :: Öz ve ana bir kardeşler üçte biri paylaşır
+Himâriyye denen meselede Hanefî ve Hanbelî hükmü. :: Öz kardeşler bir şey almaz
+Himâriyye denen meselede Şâfiî ve Mâlikî hükmü. :: Öz kardeşler ana bir kardeşlerle paylaşır
+"Minberiyye" denen meseleyi Hz. Ali ﵁ bunun üzerindeyken cevaplamıştır. :: Minber
+Minberiyye meselesinde karının 1/8'lik payı buna dönüştü. :: 1/9 (3/27)
+Ferâizde bir meselenin taban sayısına bu ad verilir. :: Aslü'l-mesele
+Olası tabanlar arasında 2, 3, 4, 6, 8, 12 ve bu vardır. :: 24
+Belirli payı olan vârisler bu sayıdadır: dört erkek ve sekiz kadın. :: 12
+Ric'î talakla boşanmış ve iddeti içinde kocası ölen kadın için sonuç budur. :: Mirasçı olur
+Ana bir kardeşler ölenin herhangi bir çocuğu, oğlunun çocuğu, baba ve bu akraba ile engellenir. :: Baba tarafından dede
+Bir öz kız kardeşle birlikte baba bir kız kardeş, üçte ikiyi tamamlayan bu payı alır. :: Altıda bir
+İki öz kız kardeş bu akrabayı engeller; meğer ki baba bir erkek kardeş onu asabe yapsın. :: Baba bir kız kardeş
+## 400
+Hanefî mezhebinde kardeşlerle birlikte dede buna benzer muamele görür. :: Baba (kardeşleri engeller)
+Şâfiî, Mâlikî ve Hanbelî mezheplerinde kardeşlerle birlikte dede bunu yapar. :: Onlarla paylaşır
+Dede hakkındaki Hanefî görüşü bu sahâbîye dayanır. :: Hz. Ebû Bekir es-Sıddîk ﵁
+Kardeşlerle paylaşma görüşü bu sahâbîye dayanır. :: Hz. Zeyd b. Sâbit ﵁
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ ferâizi aralarında en iyi bilenin bu sahâbî olduğunu buyurmuştur (mealen). :: Hz. Zeyd b. Sâbit ﵁
+Kızlarla birlikte kız kardeşler bu olur. :: Asabe (asabe maa'l-gayr)
+Bir kız ve oğlun kızıyla birlikte kız kardeşin kalanı aldığına hükmeden sahâbî. :: Hz. Abdullah b. Mes'ûd ﵁
+Bir kız varken oğlun kızı, üçte ikiyi tamamlayan bu payı alır. :: Altıda bir
+Oğul gibi kendiliğinden asabe olan. :: Asabe bi-nefsihî
+Oğulla birlikte kız gibi, aynı derecedeki bir erkekle asabe olan kadın. :: Asabe bi'l-gayr
+Kendiliğinden asabeler dört sınıftır: oğullar, babalar, kardeşler ve bunlar. :: Amcalar
+Asabeler arasında kural: önce yakın sınıf, sonra yakın derece, sonra bu. :: Bağın kuvveti (öz, yarımdan önce)
+Öz erkek kardeş bu akrabayı engeller. :: Baba bir erkek kardeş
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ öz kardeşlerin mirasçı olduğunu, baba bir kardeşlerin olmadığını buyurduğunu rivayet eden sahâbî. :: Hz. Ali b. Ebî Tâlib ﵁
+Ana karnındaki çocuğun payı ayrılır; Hanefî fetvası bu kadar oğlun payını ayırır. :: Bir
+Kayıp kişi (mefkûd), kendi malı bakımından bu olana kadar hayatta sayılır. :: Hâkim öldüğüne hükmedene kadar
+Hanefî, Mâlikî ve Şâfiî mezheplerinde birlikte ölen ve hangisinin önce öldüğü bilinmeyenler bunu yapar. :: Birbirine mirasçı olmaz
+Hanefî mezhebinde hünsâ-i müşkilin payı. :: İki paydan az olanı
+Mürtedin irtidattan önce kazandığı mal, bu mezhepte Müslüman vârislerine gider. :: Hanefî mezhebi
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ dayının, vârisi olmayanın vârisi olduğunu buyurmuştur (mealen). Bu, hangi grubun mirasçılığını destekler? :: Zevi'l-erhâm
+İki kız varken oğlun kızları, bu akraba onları asabe yapmadıkça bir şey alamaz. :: Kendi derecelerinde veya daha aşağıda bir oğlun oğlu
+Şâfiî, Mâlikî ve Hanbelî mezheplerinde kardeşlerle birlikte olan ve ashâb-ı ferâiz bulunmayan dede, onlarla paylaşmak ile bunun iyisini alır. :: Terikenin üçte biri
+## 500
+Meşhur "Ekderiyye" meselesi koca, anne, dede ve bunun olduğu bir meseledir. :: Bir kız kardeş
+Ekderiyye'de meselenin aslı avl ile 6'dan buna çıkar. :: 9
+Tashihten sonra Ekderiyye'nin son tabanı. :: 27
+Ekderiyye meselesi bu sahâbînin yöntemiyle ilişkilidir. :: Hz. Zeyd b. Sâbit ﵁
+"Müşterake" meselesi bu meselenin diğer adıdır. :: Himâriyye
+"Uğurlu" akraba (el-ahu'l-mübârek) bir kadın akrabayı mirasçı yapandır. "Uğursuz" olan (el-ahu'l-meş'ûm) kimdir? :: Onsuz mirasçı olacak bir kadını engelleyen
+Payları tam sayılara çevirmeye bu ad verilir. :: Tashîh
+Terike bölünmeden önce bir vârisin ölmesi. :: Münâsaha
+24 tabanı, 1/8 bu payla birlikte olduğunda kullanılır. :: 1/6 veya 2/3
+12 tabanı, 1/4 bu payla birlikte olduğunda kullanılır. :: 1/6, 1/3 veya 2/3
+6 tabanı avl ile en çok bu sayıya çıkabilir. :: 10
+12 tabanı avl ile 13, 15 veya buna çıkabilir. :: 17
+24 tabanı avl ile yalnızca buna çıkabilir. :: 27
+Harkâ meselesi (anne, dede ve kız kardeş), bu kadar sahâbî (رِضْوَانُ اللَّهِ عَلَيْهِمْ) farklı görüş bildirdiği için Muhammese diye de anılır. :: 5
+Seyyid Şerîf Cürcânî'nin رحمة الله عليه es-Sirâciyye şerhi. :: eş-Şerîfiyye
+İbn Ebî Zeyd'in رحمة الله عليه Risâle'sindeki Mâlikî miras bölümünün adı. :: Bâbü'l-Ferâiz
+Sıbtu'l-Mâridînî'nin رحمة الله عليه er-Rahbiyye şerhi. :: Şerhu'r-Rahbiyye
+Hanefî mezhebinde oğlun kızı gibi oğul yoluyla asabe olan kadını bu akraba yukarı çeker. :: Aynı derecede (gerekirse daha aşağıda) bir oğlun oğlu
+Asabelerde Hanefî "yakın olan uzağı engeller" ilkesi bu hadîstendir (mealen). :: "Payları sahiplerine verin; kalan en yakın erkeğindir"
+Abdullah b. Abbas (رِضْوَانُ اللَّهِ عَلَيْهِمَا) avlin yanlış olduğundan o kadar emindi ki onu savunanlarla bunu yapmayı teklif etti. :: Mübâhele (haksız olana Allah'ın lânetini dilemek)
+Şâfiî, Mâlikî ve Hanbelî mezheplerinde kardeşler ve ashâb-ı ferâizle birlikte olan dede üç şeyin en iyisini alır: paylaşma, kalanın üçte biri veya bu. :: Terikenin altıda biri
+Sonraki Hanefî âlimleri bu durumda eşe redde izin vermiştir. :: Başka vâris ve düzenli beytülmâl yoksa
+Sonraki Şâfiî âlimleri redd ve zevi'l-erhâma bu sebeple izin vermiştir. :: Beytülmâl düzgün işletilmiyordu
+Baba ile kız gibi, aynı anda hem ashâb-ı ferâiz hem asabe olmak. :: Farz ve ta'sîb birlikte
+Ölenin yalnız bir kızı varken baba altıda bir alır, sonra bunu alır. :: Kızın yarısından kalanı (asabe olarak)

@@ -1,0 +1,253 @@
+# Turkish for isl-tafsir.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Tefsir ve Ulûmü'l-Kur'ân
+## 100
+Kur'ân-ı Kerîm'in mânalarını açıklayan ilim. :: Tefsir
+Kur'ân'ın inişi, toplanması ve okunuşu gibi konuları inceleyen ilimlerin toplu adı. :: Ulûmü'l-Kur'ân
+Kur'ân-ı Kerîm'i açıklayan âlime verilen ad. :: Müfessir
+Âyetlerin hakkında indiği olaylara verilen ad ("iniş sebepleri"). :: Esbâb-ı nüzûl
+"Tercümânü'l-Kur'ân" (Kur'ân'ın tercümanı) diye anılan sahâbî. :: Abdullah b. Abbas (رِضْوَانُ اللَّهِ عَلَيْهِمَا)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Allah'ın bu sahâbîye dinde derin anlayış ve te'vîl ilmi vermesi için dua etti (mealen). :: Abdullah b. Abbas (رِضْوَانُ اللَّهِ عَلَيْهِمَا)
+Kur'ân'ı Kur'ân, sünnet ve sahâbe (رِضْوَانُ اللَّهِ عَلَيْهِمْ) sözleriyle açıklayan tefsir türü. :: Rivâyet tefsiri (et-tefsîr bi'l-me'sûr)
+Kur'ân'ı kurallar çerçevesinde sağlam akıl yürütmeyle açıklayan tefsir türü. :: Dirâyet tefsiri (memdûh re'y tefsiri)
+İkisinin de adı Celâleddin olan iki âlimin yazdığı meşhur muhtasar tefsir. :: Tefsîru'l-Celâleyn
+Tefsîru'l-Celâleyn'in iki müellifi. :: Celâleddin el-Mahallî ve Celâleddin es-Suyûtî رحمة الله عليهما
+Mekke'de inen âyete verilen ad. :: Mekkî
+Medine'de inen âyete verilen ad. :: Medenî
+İlk inen âyetler. :: Alak sûresinin ilk âyetleri (96:1-5)
+Daha önceki bir âyetin hükmünü kaldıran âyete verilen ad. :: Nâsih
+Hükmü kaldırılan âyete verilen ad. :: Mensûh
+Hz. Âişe'nin ﵂ rivayetine göre Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ vahiyden ilk gördüğü şey (mealen). :: Sâdık rüyalar
+Kur'ân'ın mânalarını başka bir dile aktarmaya verilen ad. :: Meal (tercümetü'l-meânî)
+Arapça "vahy" kelimesinin Türkçedeki karşılığı. :: Vahiy (ilâhî bildirim)
+Bu sahâbîye göre Kur'ân, Kadir Gecesi'nde bir bütün hâlinde dünya semasına indirildi. :: Abdullah b. Abbas (رِضْوَانُ اللَّهِ عَلَيْهِمَا)
+İbn Kesîr'in رحمة الله عليه meşhur tefsirinin adı. :: Tefsîru'l-Kur'âni'l-Azîm
+Fâtiha sûresindeki "el-âlemîn" kelimesinin anlamı. :: Âlemler (Allah'ın dışındaki her şey)
+Fâtiha sûresindeki "Yevmi'd-dîn" ifadesinin anlamı. :: Hesap ve karşılık günü (kıyamet günü)
+Fâtiha sûresindeki "es-sırâtü'l-müstakîm" ifadesinin anlamı. :: Dosdoğru yol
+"er-Rahmân" ve "er-Rahîm" isimlerinin ikisi de bu anlamdaki kökten gelir. :: Rahmet (merhamet)
+İhlâs sûresindeki "es-Samed", her şeyin kendisine bu şekilde yöneldiği zat diye açıklanır. :: İhtiyaçla yönelinen (her şey O'na muhtaç)
+Felak sûresindeki "el-felak" kelimesinin anlamı. :: Tan yeri (sabah aydınlığı)
+Nâs sûresindeki "el-vesvâsi'l-hannâs", bunu yapan vesvesecidir. :: Allah anılınca geri çekilir
+Hadîs-i şerîfte "el-Kevser" bu şekilde açıklanır. :: Cennette bir nehir
+Asr sûresine göre iman eden, sâlih amel işleyen, hakkı ve bunu tavsiye edenler dışında insanlar ziyandadır. :: Sabrı
+"Takvâ" çoğunlukla bu şekilde açıklanır. :: Allah'ın rızasına aykırı olandan sakınmak
+"Gayba iman ederler" âyetindeki "el-gayb" kelimesinin anlamı (meali). :: Görülemeyen (Allah, melekler ﵈, ahiret)
+Kur'ân-ı Kerîm münafıkları, bu yerlerinde hastalık bulunan kimseler olarak tanıtır. :: Kalplerinde
+"Âyetü'l-Kürsî" adını bunu zikretmesinden alır. :: Kürsî
+Âyetü'l-Kürsî'de Allah'ın Kürsîsinin kuşattığı iki şey. :: Gökler ve yer
+Kur'ân-ı Kerîm kendisini kimler için bir hidayet olarak tanıtır? (meali) :: Takvâ sahipleri (müttakîler)
+"Elif Lâm Mîm" ve benzeri harflerin anlamını, birçok âlime göre yalnızca O bilir. :: Allah
+Kur'ân'daki "sabır"; itaate bağlı kalmak, günahtan uzak durmak ve bu şekilde açıklanır. :: Sıkıntıya sabretmek
+Kur'ân'a göre Allah, bir topluluk bunu değiştirmedikçe onların durumunu değiştirmez. :: Kendi içlerindekini
+Kur'ân'daki "şûrâ" kelimesinin anlamı. :: İstişare (danışma)
+Kur'ân'daki "infak" kelimesinin anlamı. :: Allah yolunda harcamak
+Kur'ân'a göre müminler, O anıldığında kalpleri ürperen kimselerdir. :: Allah
+Hz. İbrahim'i ﵇ niteleyen "hanîf" kelimesinin anlamı. :: Bâtıl ilahlardan yüz çevirip halis ibadete yönelen
+Bakara sûresindeki "ümmeten vasatan", bu nitelikte bir ümmettir. :: Adil ve dengeli (en hayırlı)
+Rûm sûresindeki "fıtrat" kelimesinin anlamı. :: Allah'ın insanları üzerinde yarattığı yaratılış (din)
+"Cihâdü'n-nefs", buna karşı verilen mücadeledir. :: Nefis (insanın arzuları)
+"Beni anın ki ben de sizi anayım" âyetindeki "zikir" kelimesinin anlamı (meali). :: Anmak
+Kur'ân-ı Kerîm'e göre kalpler ancak Allah'ı anmakla ne bulur? (meali) :: Huzur (itminan)
+"Allah adaleti ve ihsanı emreder" âyetindeki "ihsan" kelimesinin anlamı (meali). :: İyilik yapmak (en güzelini yapmak)
+"Allah adaleti ve ihsanı emreder" (16:90, meali) âyeti birçok cuma hutbesinde okunur; âyet hayâsızlığı, kötülüğü ve bunu da yasaklar. :: Zulüm (azgınlık)
+Bakara 2:177'de "iyilik" diye karşılanan ve yalnızca yüzü doğuya ya da batıya çevirmek olmadığı bildirilen Arapça kelime. :: el-Birr (iyilik)
+"el-Urvetü'l-vüskā" ifadesinin anlamı. :: Kopmaz sağlam kulp
+Mesed sûresi, bu amcanın herkesin önünde yapılan bir davette Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ kötü söz söylemesi üzerine indi. :: Ebû Leheb
+Balın "insanlar için şifa" olduğunu bildiren âyet bu sûrededir (meali). :: Nahl sûresi
+"Yaratan Rabbinin adıyla oku" âyeti bu yerde indi (meali). :: Hira mağarası
+## 200
+İbn Abbas'ın (رِضْوَانُ اللَّهِ عَلَيْهِمَا) öğrencisi olan ve Kur'ân'ı ona her âyette durarak üç kez okuyan tâbiî. :: Mücâhid b. Cebr رحمة الله عليه
+İmam Kurtubî'nin رحمة الله عليه ahkâm âyetlerine odaklanan meşhur tefsiri. :: el-Câmi' li-Ahkâmi'l-Kur'ân
+Fahreddin er-Râzî'nin رحمة الله عليه, Mefâtîhu'l-Gayb diye de bilinen tefsiri. :: et-Tefsîru'l-Kebîr
+İmam Begavî'nin رحمة الله عليه tefsiri. :: Meâlimü't-Tenzîl
+Bağdatlı İmam Âlûsî'nin رحمة الله عليه tefsiri. :: Rûhu'l-Meânî
+Tefsir âlimlerine göre Kur'ân'ı açıklamanın en iyi yolu. :: Kur'ân'ı Kur'ân ile tefsir etmek
+Hz. Âişe'ye ﵂ atılan iftira üzerine inen sûre. :: Nûr sûresi
+Teyemmüm âyeti, ordu Hz. Âişe'nin ﵂ kaybolan bu eşyasını ararken indi. :: Gerdanlığı
+Vâhidî'nin رحمة الله عليه nüzul sebepleri hakkındaki kitabı. :: Esbâbü'n-Nüzûl
+Celâleddin es-Suyûtî'nin رحمة الله عليه Kur'ân ilimlerine dair büyük el kitabı. :: el-İtkān fî Ulûmi'l-Kur'ân
+Bedreddin ez-Zerkeşî'nin رحمة الله عليه Kur'ân ilimlerine dair el kitabı. :: el-Burhân fî Ulûmi'l-Kur'ân
+Bazı eski tefsirlerde yer alan, Ehl-i kitaptan gelen rivayetlere verilen ad. :: İsrâiliyyât
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ müminlere Ehl-i kitaptan gelen rivayetler hakkında verdiği talimat (mealen). :: Ne tasdik edin ne de yalanlayın
+"Tefsir" kelimesi bu anlamdaki bir kökten gelir. :: Açmak, açığa çıkarmak
+Bir âyeti muhtemel anlamlarından birine yöneltmeye verilen ad. :: Te'vîl
+Mekke'deki ilk tefsir ekolü bu sahâbînin etrafında oluştu. :: Abdullah b. Abbas (رِضْوَانُ اللَّهِ عَلَيْهِمَا)
+"Sana hilâlleri soruyorlar" (2:189) âyetinin iniş sebebi (meali). :: Ayın evreleri hakkındaki sorular
+Abese sûresi bu âmâ sahâbî hakkında indi. :: Abdullah b. Ümm-i Mektûm ﵁
+Kâfirûn sûresi, Kureyş bunu teklif edince indi. :: Sırayla birbirlerinin ilahlarına ibadet etmeyi
+Duhâ sûresi, vahyin bir süre kesilmesinin ardından biri Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ hakkında bunu söyleyince indi. :: Rabbinin Onu ﷺ terk ettiğini
+Kevser sûresi, Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ oğulları vefat edince bir düşmanın Ona ﷺ bu sözü söylemesi üzerine indi. :: Ebter (nesli kesik)
+"Rabbimiz, unutursak bizi sorumlu tutma" âyeti bunu hafifletmek için indi (meali). :: Kontrol edemedikleri düşüncelerden duydukları endişeyi
+"Allah hiçbir kimseye gücünün yeteceğinden fazlasını yüklemez" âyeti bu sûrenin sonundadır (meali). :: Bakara sûresi
+"Sevdiğiniz şeylerden infak etmedikçe iyiliğe asla eremezsiniz" âyeti üzerine Ebû Talha ﵁ bunu bağışladı (meali). :: Beyrûhâ bahçesini
+Tebük'ten geri kalıp affedilen "geride bırakılanlar" hakkındaki âyet bu sayıda sahâbîden (رِضْوَانُ اللَّهِ عَلَيْهِمْ) söz eder (meali). :: 3
+Nisâ 4:95'teki "özür sahipleri hariç" ifadesi, bu âmâ sahâbî konuştuktan sonra indi (meali). :: İbn Ümm-i Mektûm ﵁
+Birçok âlime göre "seyf (kılıç) âyeti" bu sûrededir (meali). :: Tevbe sûresi
+"İçlerinden 'Bana izin ver' diyen de var" âyeti Tebük'te bu kimselerden söz eder (meali). :: Münafıklar
+"Ashâb-ı Kehf", kendilerini buna zorlayan bir kraldan kaçan gençlerdi. :: Putperestliğe
+"Zülkarneyn" ismi neyin sahibi anlamına gelir? :: İki boynuz (doğu ve batının iki ucu)
+Kurtubî'ye رحمة الله عليه göre âlimlerin çoğunluğu Hz. Hızır'ın ﵇ bu olduğunu kabul eder. :: Bir peygamber ﵇
+"Mâide"yi (gökten inen sofrayı) bunlar istedi. :: Hz. İsa'nın ﵇ havarileri
+"Maymunlara çevrilen" topluluk bu günün kuralını çiğnedi (meali). :: Sebt (cumartesi) günü
+"el-Mücâdile", bu uygulama hakkında tartışan kadını ifade eder. :: Zıhâr
+"Size selam verene 'Sen mümin değilsin' demeyin" âyeti bu olay üzerine indi (meali). :: Selam veren bir adam öldürüldü
+"Sana içki ve kumarı soruyorlar" âyeti bunların günahı için bunu söyler (meali). :: Faydasından daha büyüktür
+"Ye'cûc ve Me'cûc" bununla engellendi (meali). :: Bir set (demir ve bakırdan)
+Lokman, oğluna kibirlenerek insanlardan bunu çevirmemesini öğütledi. :: Yanağını (yüzünü)
+"Kim bir cana kıyarsa ... bütün insanları öldürmüş gibidir" âyeti bu sûrededir (meali). :: Mâide sûresi
+Ahzâb sûresindeki "emanet" çoğu zaman bu şekilde açıklanır. :: Dinî yükümlülükler (farzlar)
+Hicr sûresindeki "es-seb'u'l-mesânî" bunu ifade eder. :: Fâtiha sûresi
+Kadir Gecesi, bazılarına göre bunun gecesi olduğu için böyle adlandırılmıştır. :: Takdir (ve büyük şeref)
+"Melekler ﵈ ve Rûh iner" âyetindeki "Rûh", müfessirlerin çoğuna göre bu melektir ﵇ (meali). :: Hz. Cebrail ﵇
+Kıble değişikliği âyeti bu sûrededir. :: Bakara sûresi
+"Bugün size dininizi kemale erdirdim" ifadesiyle biten âyet bu günde indi (meali). :: Arefe günü
+Münafıkların zarar vermek için yaptığı ve Kur'ân'ın Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ içinde namaz kılmayı yasakladığı mescid. :: Mescid-i Dırâr
+"Hep birlikte Allah'ın ipine sımsıkı sarılın" âyeti bu sûrededir (meali). :: Âl-i İmrân sûresi
+"Rabbin sana verecek, sen de razı olacaksın" âyeti bu sûrededir (meali). :: Duhâ sûresi
+"Şüphesiz zorlukla beraber bir kolaylık vardır" âyeti bu sûrededir (meali). :: İnşirâh sûresi
+## 300
+Kûfe'deki ilk tefsir ekolü bu sahâbînin etrafında oluştu. :: Abdullah b. Mes'ûd ﵁
+Medine'deki ilk tefsir ekolü büyük ölçüde bu sahâbînin etrafında oluştu. :: Übey b. Kâ'b ﵁
+İbn Cerîr et-Taberî رحمة الله عليه bu yılda vefat etti. :: h. 310 (m. 923)
+el-Câmi' li-Ahkâmi'l-Kur'ân'ın müellifi İmam Kurtubî رحمة الله عليه bu diyardandı. :: Endülüs (Kurtuba)
+Fahreddin er-Râzî رحمة الله عليه bu yılda vefat etti. :: h. 606 (m. 1210)
+Celâleddin es-Suyûtî رحمة الله عليه bu yılda vefat etti. :: h. 911 (m. 1505)
+Mekkî-Medenî ilminin bir dalı olarak, yolculukta veya gece inen sûre ya da âyetler için kullanılan terim. :: Seferî ve leylî
+"Allah'ım, bize açık bir hüküm ver" diye dua eden ve sorusu içki hakkında âyetlerin inmesine vesile olan sahâbî (mealen). :: Hz. Ömer b. Hattâb ﵁
+Kur'ân içkiyi aşama aşama yasakladı; yaygın görüşe göre bu âyetler bu kadar aşamada indi. :: Dört
+İçkiyi kesin olarak yasaklayan son âyetler bu sûrededir. :: Mâide sûresi
+Kıble, hicretten yaklaşık bu kadar ay sonra değiştirildi. :: Yaklaşık 16 veya 17
+Endülüslü İbn Atıyye'nin رحمة الله عليه tefsiri. :: el-Muharrerü'l-Vecîz
+"Bugün size dininizi kemale erdirdim" (meali) âyeti bu sûrededir. :: Mâide sûresi (5:3)
+Âmm (genel) bir lafzın bazı anlamlarıyla sınırlandırılmasına verilen ad. :: Tahsis
+İbn Kesîr tefsirinin müellifi İbn Kesîr رحمة الله عليه bu yılda vefat etti. :: h. 774 (m. 1373)
+Celâleyn tefsirine Mahallî رحمة الله عليه başladı, bu âlim tamamladı. :: Celâleddin es-Suyûtî رحمة الله عليه
+Mahallî رحمة الله عليه Kehf sûresinden Kur'ân'ın sonuna kadar olan kısmı ve bu sûreyi tefsir etti. :: Fâtiha sûresi
+Sâvî'nin رحمة الله عليه Celâleyn üzerine yazdığı meşhur hâşiye. :: Hâşiyetü's-Sâvî
+Ebû Hayyân el-Endelüsî'nin رحمة الله عليه nahiv yönüyle tanınan tefsiri. :: el-Bahru'l-Muhît
+"et-Teshîl li-Ulûmi't-Tenzîl" tefsiri bu Gırnatalı Mâlikî âlime aittir. :: İbn Cüzey el-Kelbî رحمة الله عليه
+"Zâdü'l-Mesîr" tefsiri bu Bağdatlı Hanbelî âlime aittir. :: İbnü'l-Cevzî رحمة الله عليه
+Vâhidî رحمة الله عليه üç tefsir yazdı; ortanca olanın adı. :: el-Vasît
+"Letâifü'l-İşârât" tefsiri bu Nişaburlu sûfî âlime aittir. :: Ebü'l-Kāsım el-Kuşeyrî رحمة الله عليه
+Sehl et-Tüsterî'nin رحمة الله عليه tefsiri bu türün ilk örneklerindendir. :: İşârî (tasavvufî) tefsir
+Suyûtî رحمة الله عليه tefsirde tanınan sahâbîleri (رِضْوَانُ اللَّهِ عَلَيْهِمْ) sayar: dört halife, İbn Mes'ûd, İbn Abbas, Übey, Zeyd, Ebû Mûsâ ve bu sahâbî. :: Abdullah b. Zübeyr (رِضْوَانُ اللَّهِ عَلَيْهِمَا)
+Suyûtî'ye رحمة الله عليه göre halifeler arasında kendisinden en çok tefsir rivayet edilen. :: Hz. Ali b. Ebû Tâlib ﵁
+İbn Mes'ûd'un ﵁ öğrencilerinin öğrencisi olan, h. 96'da vefat eden Kûfeli tefsirci tâbiî. :: İbrahim en-Nehaî رحمة الله عليه
+h. 110 (m. 728) yılında vefat eden Basralı büyük vaiz ve müfessir tâbiî. :: Hasan-ı Basrî رحمة الله عليه
+Zeyd b. Eslem رحمة الله عليه bu şehirde tefsir okuttu. :: Medine-i Münevvere
+Mukātil b. Süleyman'ın meşhur erken dönem tefsirine hadis âlimleri bu şekilde yaklaşır. :: İhtiyatla (rivayetleri zayıftır)
+Abdürrezzâk es-San'ânî'nin رحمة الله عليه rivayet tefsiri bu bölgedendir. :: Yemen
+Ribâ âyetine göre Allah ribâyı mahveder; neyi ise artırır? (meali) :: Sadakaları
+"Allah alışverişi helal, ribâyı haram kıldı" âyeti bunu söyleyenlere cevaptır (meali). :: "Alışveriş de ribâ gibidir"
+Sahâbeye (رِضْوَانُ اللَّهِ عَلَيْهِمْ) Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ hanımlarından bir şey isterken perde arkasından istemelerini bildiren "hicab âyeti" bu düğünde indi (meali). :: Hz. Zeyneb bint Cahş'ın ﵂ düğünü
+"Allah yolunda öldürülenleri ölü sanmayın" âyeti bu savaşın şehitleri hakkında indi (meali). :: Uhud
+"İnsanlar size karşı toplandı" denilen kimseler hakkındaki âyet bu savaştan sonra indi (meali). :: Uhud (Hamrâülesed)
+"Allah, seninle tartışan kadının sözünü işitti" âyeti hakkında Hz. Âişe ﵂, Allah'ın işitmesi için bunu söyledi (meali). :: Bütün sesleri kuşatır
+"Mümin erkekleri ve kadınları incitenler" âyeti buna karşı uyarır (meali). :: Onları hak etmedikleri hâlde incitmeye
+"Şüphesiz biz sana apaçık bir fetih verdik" âyeti bu olayı kastetti (meali). :: Hudeybiye Antlaşması
+"Takvâ üzerine kurulan mescid" âyeti, bir görüşe göre bu mescidi kasteder (meali). :: Kubâ Mescidi (veya Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ mescidi)
+İbn Cerîr et-Taberî'nin رحمة الله عليه büyük erken dönem tefsiri. :: Câmiu'l-Beyân
+et-Tefsîru'l-Kebîr'i yazan ve filozoflarla tartışan Eş'arî tefsir âlimi. :: Fahreddin er-Râzî رحمة الله عليه
+## 400
+Birden fazla kez inen âyetler için kullanılan terim. :: Mâ nezele mükerreren
+Rivayet tefsiri olan ed-Dürrü'l-Mensûr'u yazan âlim. :: Celâleddin es-Suyûtî رحمة الله عليه
+Ahkâmü'l-Kur'ân'ı yazan ve h. 543 (m. 1148) yılında vefat eden Mâlikî âlim. :: Ebû Bekir İbnü'l-Arabî رحمة الله عليه
+Ahkâmü'l-Kur'ân'ı yazan ve Kiyâ el-Herrâsî رحمة الله عليه diye bilinen Şâfiî âlim bu hicrî asırda vefat etti. :: h. 6. asır (h. 504, m. 1110)
+Lafzı kalıp hükmü kaldırılan âyet için kullanılan terim. :: Neshu'l-hükm dûne't-tilâve
+Te'vîlâtü Ehli's-Sünne'yi yazan Mâtürîdî âlim. :: Ebû Mansûr el-Mâtürîdî رحمة الله عليه
+Sa'lebî'nin رحمة الله عليه tefsiri. :: el-Keşf ve'l-Beyân
+Ebüssuûd Efendi'nin رحمة الله عليه meşhur Osmanlı tefsiri. :: İrşâdü'l-Akli's-Selîm
+İsmail Hakkı'nın رحمة الله عليه tasavvufî yorumlar içeren Osmanlı Hanefî tefsiri. :: Rûhu'l-Beyân
+İmam Hâzin'in رحمة الله عليه tefsiri. :: Lübâbü't-Te'vîl
+Hükmün sebebin özelliğine değil, lafzın genelliğine bağlı olduğu ilkesi (mealen). :: el-İbratü bi-umûmi'l-lafz lâ bi-husûsi's-sebeb
+Suyûtî'nin رحمة الله عليه, başka dillerden Arapçaya geçip Kur'ân'da yer alan kelimeler hakkındaki kitabı. :: el-Mühezzeb fîmâ vakaa fi'l-Kur'ân mine'l-Muarreb
+Âyetler ve sûreler arasındaki bağları inceleyen ilim. :: İlmü'l-Münâsebât
+Âyet ve sûreler arasındaki bağlara dair Nazmü'd-Dürer'i yazan ve h. 885 (m. 1480) yılında vefat eden âlim. :: Burhâneddin el-Bikāî رحمة الله عليه
+Kur'ân'daki garip (az bilinen) kelimeleri inceleyen ilim. :: Garîbü'l-Kur'ân
+Râgıb el-İsfahânî'nin رحمة الله عليه Kur'ân kelimeleri sözlüğü. :: el-Müfredât fî Garîbi'l-Kur'ân
+Zıhâr hükmüne dair âyetler Havle bint Sa'lebe ﵂ ve kocası hakkında indi. Kocasının adı. :: Evs b. Sâmit ﵁
+Kur'ân'daki yeminleri inceleyen ilim. :: Aksâmü'l-Kur'ân
+Kur'ân'daki misalleri (temsilleri) inceleyen ilim. :: Emsâlü'l-Kur'ân
+Bir nüzul sebebi ancak bu tür bir rivayetle bilinir. :: Sahâbeden (رِضْوَانُ اللَّهِ عَلَيْهِمْ) gelen sahih rivayet
+Bir sahâbînin nüzul sebebine dair rivayeti bunun hükmündedir. :: Merfû (Nebevî) hadis
+Genel olup özel bir anlamı kastedilen âyet için kullanılan terim. :: Âmm ürîde bihi'l-husûs
+Kayıtsız gelip başka bir yerde kayıtlanan âyet için kullanılan terim. :: Mutlak ve mukayyed
+Kısa gelip başka bir yerde ayrıntılı açıklanan âyet için kullanılan terim. :: Mücmel ve mübeyyen
+Âyetin doğrudan lafzıyla ifade ettiği anlam için kullanılan terim. :: Mantûk
+Âyetin lafzının ötesinde ima ettiği anlam için kullanılan terim. :: Mefhûm
+Kıraatleri açıklayan "el-Keşf an Vücûhi'l-Kırââtı" eserini yazan ve h. 437'de vefat eden âlim. :: Mekkî b. Ebû Tâlib رحمة الله عليه
+Bir kelimenin Kur'ân'da taşıyabildiği farklı anlamları inceleyen ilim. :: el-Vücûh ve'n-Nezâir
+"el-Vücûh ve'n-Nezâir" kitabı bu erken dönem müfessire nispet edilir. :: Mukātil b. Süleyman
+Kur'ân'ın üçüncü şahıstan ikinci şahsa geçme üslubuna verilen ad. :: İltifât
+Beyzâvî رحمة الله عليه bu şehirde kadılık yaptı. :: Şiraz
+Beyzâvî رحمة الله عليه üzerine yazdığı hâşiyesi meşhur olan ve h. 951'de vefat eden Osmanlı âlimi. :: Şeyhzâde (Muhyiddin) رحمة الله عليه
+"et-Tefsîru'l-Mazharî"yi yazan ve h. 1225 (m. 1810) yılında vefat eden Hint âlimi. :: Kadı Senâullah Pânîpetî رحمة الله عليه
+"es-Sirâcü'l-Münîr" tefsiri bu Mısırlı Şâfiî âlime aittir. :: Hatîb eş-Şirbînî رحمة الله عليه
+Ebü'l-Leys es-Semerkandî'nin رحمة الله عليه tefsirinin adı. :: Bahru'l-Ulûm
+Ebü'l-Leys es-Semerkandî رحمة الله عليه bu fıkıh mezhebine bağlıydı. :: Hanefî
+"Allah kuluna yetmez mi?" âyeti bu sûrededir (meali). :: Zümer sûresi
+"De ki: Ey kendi aleyhlerine haddi aşan kullarım, Allah'ın rahmetinden ümit kesmeyin" âyeti bu sûrededir (meali). :: Zümer sûresi
+Birçok âlim 39:53'ü en ümit verici âyet sayar; diğerleri Duhâ sûresindeki bu âyeti zikreder. :: "Rabbin sana verecek, sen de razı olacaksın" (93:5)
+"Allah kendisine ortak koşulmasını bağışlamaz" âyeti bu sûrededir (meali). :: Nisâ sûresi
+"Yedi gök ve yerden de bir o kadarı" ifadesinin geçtiği âyet bu sûrededir (meali). :: Talâk sûresi
+"O her an bir iştedir" âyeti bu sûrededir (meali). :: Rahmân sûresi
+"Siz insanlar için çıkarılmış en hayırlı ümmetsiniz" âyeti bu sûrededir (meali). :: Âl-i İmrân sûresi
+"İş hakkında onlarla istişare et" âyeti, Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ bu savaştan sonra sahâbeye (رِضْوَانُ اللَّهِ عَلَيْهِمْ) danışmasıyla ilgilidir (meali). :: Uhud
+Beyzâvî'nin رحمة الله عليه tefsiri. :: Envârü't-Tenzîl
+Nesefî'nin رحمة الله عليه Hanefî tefsiri. :: Medârikü't-Tenzîl
+Suyûtî'nin رحمة الله عليه nüzul sebeplerine dair kitabı. :: Lübâbü'n-Nukūl
+"Allah'a güzel bir borç verme" âyeti üzerine 600 hurma ağaçlık bahçesini bağışlayan sahâbî. :: Ebü'd-Dahdâh ﵁
+Liân (karşılıklı lanetleşme) âyeti bu sahâbî hakkında indi. :: Hilâl b. Ümeyye (veya Uveymir el-Aclânî) (رِضْوَانُ اللَّهِ عَلَيْهِمَا)
+"Ey iman edenler, seslerinizi yükseltmeyin" âyeti, Hz. Ebû Bekir ve Hz. Ömer (رِضْوَانُ اللَّهِ عَلَيْهِمَا) bu konuda farklı görüş bildirince indi (meali). :: Bir heyetin başına kimin getirileceği (Benî Temîm)
+## 500
+Suyûtî'nin رحمة الله عليه el-İtkān'da saydığı Kur'ân ilmi türlerinin sayısı. :: 80
+Zerkeşî'nin رحمة الله عليه el-Burhân'da saydığı türlerin sayısı. :: 47
+Suyûtî'nin رحمة الله عليه, Kur'ân ilimlerine dair "et-Teysîr fî İlmi't-Tefsîr"i yazan hocası. :: el-Kâfiyeci رحمة الله عليه
+Her âyetin nerede ve kimin hakkında indiğini bildiğini söyleyen sahâbî (mealen). :: Abdullah b. Mes'ûd ﵁
+İbn Abbas'ın (رِضْوَانُ اللَّهِ عَلَيْهِمَا) öğrencisi olan, tefsirde tanınan ve h. 95 (m. 714) yılında Haccâc tarafından şehit edilen tâbiî. :: Saîd b. Cübeyr رحمة الله عليه
+İbn Abbas'ın (رِضْوَانُ اللَّهِ عَلَيْهِمَا) öğrencisi olan, tefsir ve fıkıhta tanınan, yaklaşık h. 105 (m. 723) yılında vefat eden tâbiî. :: İkrime رحمة الله عليه
+Tefsirde tanınan, doğuştan âmâ olan ve h. 117 (m. 735) yılında vefat eden Basralı tâbiî. :: Katâde b. Diâme رحمة الله عليه
+Hem lafzının hem de hükmünün kaldırıldığı nesih türü. :: Neshu't-tilâve ve'l-hükm
+Ahzâb sûresinde göklere, yere ve dağlara teklif edilen "emanet"ten söz eden meşhur âyet. :: Ahzâb 33:72
+et-Tahrîr ve't-Tenvîr'i yazan ve h. 1393 (m. 1973) yılında vefat eden Mâlikî fakih ve Eş'arî âlim. :: Muhammed et-Tâhir b. Âşûr رحمة الله عليه
+Şehâbeddin el-Hafâcî'nin رحمة الله عليه Beyzâvî tefsiri üzerine yazdığı hâşiye. :: İnâyetü'l-Kādî
+Başka bir âyetle çelişiyormuş gibi görünen, ikisi de doğru anlaşılınca sorun kalmayan âyet için kullanılan terim. :: Müşkilü'l-Kur'ân
+Te'vîlü Müşkili'l-Kur'ân'ı yazan ve h. 276 (m. 889) yılında vefat eden âlim. :: İbn Kuteybe رحمة الله عليه
+İ'râbü'l-Kur'ân'ın müellifi olan ve h. 338 (m. 950) yılında vefat eden Mısırlı nahiv âlimi. :: Ebû Ca'fer en-Nehhâs رحمة الله عليه
+İmam Ebû Ca'fer en-Nehhâs رحمة الله عليه bu konuda meşhur bir kitap yazdı. :: en-Nâsih ve'l-Mensûh
+Âyetlerin ses ve dizilişini inceleyerek güzelliklerini ortaya koyan tefsir türü. :: Belâgî tefsir
+Delâilü'l-İ'câz adlı eseriyle Kur'ân'ın i'câzını kelime dizilişi (nazm) üzerinden açıklayan belâgat âlimi. :: Abdülkāhir el-Cürcânî رحمة الله عليه
+Tasavvuf ehlinin, zâhirî mânanın sınırları içinde kalarak âyetlerin işaret mânalarını okumasına verilen ad. :: İşârî tefsir
+Ebû Abdurrahman es-Sülemî'nin رحمة الله عليه tanınmış işârî tefsiri. :: Hakāiku't-Tefsîr
+İbn Abbas (رِضْوَانُ اللَّهِ عَلَيْهِمَا) tefsiri dört kısma ayırdı: Arapların dillerinden bildiği, kimsenin bilmemekte mazur olmadığı, âlimlerin bildiği ve bu. :: Yalnızca Allah'ın bildiği
+Taberî رحمة الله عليه sık sık "Bana göre görüşlerin en doğrusu" diyerek bunu sunar (manası). :: Kendi tercihini (tercîh)
+Taberî tefsirinin رحمة الله عليه tam adı. :: Câmiu'l-Beyân an Te'vîli Âyi'l-Kur'ân
+İbn Ebû Hâtim er-Râzî'nin رحمة الله عليه tefsiri, bu nesilden gelen senedleriyle değerlidir. :: Sahâbe (رِضْوَانُ اللَّهِ عَلَيْهِمْ) ve tâbiîn رحمة الله عليهم
+Râzî رحمة الله عليه tefsirini bitiremedi; tefsiri bu âlim ya da talebeleri tamamladı. :: Şemseddin el-Hûyî ve el-Kamûlî رحمة الله عليهما
+el-Keşşâf üzerine yazılan ve onun Mu'tezilî görüşlerine cevap veren Mâlikî hâşiye. :: İbnü'l-Münîr'in رحمة الله عليه el-İntisâf'ı
+"el-Bahru'l-Medîd" tefsiri bu Faslı sûfî âlime aittir. :: İbn Acîbe رحمة الله عليه
+İbn Acîbe رحمة الله عليه bu yılda vefat etti. :: h. 1224 (m. 1809)
+İsmail Hakkı'nın رحمة الله عليه "Rûhu'l-Beyân" tefsiri bu diyarda yazıldı. :: Osmanlı toprakları (Bursa)
+Âlûsî رحمة الله عليه bu yılda vefat etti. :: h. 1270 (m. 1854)
+İbn Âşûr'un رحمة الله عليه tefsirini yazması bu kadar yıl sürdü. :: Yaklaşık 40
+Yirminci yüzyılda yazılan Türkçe "Hak Dini Kur'an Dili" tefsiri bu âlime aittir. :: Elmalılı Hamdi Yazır رحمة الله عليه
+"Safvetü'l-Beyân" tefsiri, Ezher âlimi ve Mısır müftüsü olan bu âlime aittir. :: Hasaneyn Mahlûf رحمة الله عليه
+Kur'ân'ın dilinde "Arapların söyleyebileceği" anlamındaki tefsir terimi (manası). :: Lügatü'l-Arab (Arap kullanımı)
+İbn Abbas (رِضْوَانُ اللَّهِ عَلَيْهِمَا) dedi ki: Kur'ân'dan bir şey size kapalı gelirse, onu bunda arayın. :: Arap şiiri
+Nâfi' b. Ezrak'ın sorularına İbn Abbas (رِضْوَانُ اللَّهِ عَلَيْهِمَا) bundan mısralarla cevap verdi. :: Şiir
+"Biz demiri de indirdik; onda büyük bir güç vardır" âyeti bu sûrededir (meali). :: Hadîd sûresi
+"Her şeyi çift çift yarattık" âyeti bu sûrededir (meali). :: Zâriyât sûresi
+"Göğü kudretimizle bina ettik ve şüphesiz biz onu genişletmekteyiz" âyeti bu sûrededir (meali). :: Zâriyât sûresi
+"Develere bakmıyorlar mı, nasıl yaratıldılar?" âyeti bu sûrededir (meali). :: Gāşiye sûresi
+İki deniz arasında "bir engel ve aşılmaz bir sınır" bulunduğundan söz eden sûre (meali). :: Furkān sûresi
+"Onlara âyetlerimizi ufuklarda ve kendi nefislerinde göstereceğiz" âyeti bu sûrededir (meali). :: Fussilet sûresi
+"Kim Allah'a tevekkül ederse O ona yeter" âyeti bu sûrededir (meali). :: Talâk sûresi
+"Kim Allah'tan sakınırsa, Allah ona bir çıkış yolu açar" âyeti bu sûrededir (meali). :: Talâk sûresi
+"Ey bürünüp sarınan! Kalk ve uyar" âyeti bunun ardından indi (meali). :: Vahyin bir süre kesilmesi (fetretü'l-vahy)
+"En yakın akrabanı uyar" âyeti üzerine Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ Kureyş'i bu tepeden çağırdı (meali). :: Safâ
+"Allah müminlerden canlarını ve mallarını satın almıştır" âyeti bu sûrededir (meali). :: Tevbe sûresi
+Süleyman el-Cemel'in رحمة الله عليه Celâleyn üzerine yazdığı hâşiye. :: el-Fütûhâtü'l-İlâhiyye
+Ebû Hayyân رحمة الله عليه bu yılda vefat etti. :: h. 745 (m. 1344)
+Cezayirli Seâlibî'nin رحمة الله عليه tefsiri. :: el-Cevâhirü'l-Hisân
+İbnü'l-Cevzî رحمة الله عليه bu yılda vefat etti. :: h. 597 (m. 1201)
+Tâbiî Mücâhid رحمة الله عليه yaklaşık bu yılda vefat etti. :: h. 104 (m. 722)

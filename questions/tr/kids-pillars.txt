@@ -1,0 +1,257 @@
+# Turkish for kids-pillars.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Dinim: İslam ve İman
+## 100
+İslam'ın şartlarının sayısı. :: 5
+İslam'ın ilk şartı: “Allah'tan başka ilah yoktur, Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ Allah'ın Resûlüdür” demek (meali). :: Kelime-i şehadet
+Günde beş vakit yerine getirdiğimiz İslam'ın şartı. :: Namaz
+Ramazan ayında yerine getirdiğimiz İslam'ın şartı. :: Oruç
+Malının bir kısmını fakirlere vermek olan İslam'ın şartı. :: Zekât
+Kâbe'ye yapılan yolculuk olan İslam'ın şartı. :: Hac
+Müslümanların mukaddes kitabı. :: Kur'ân-ı Kerîm
+Dinimizin adı. :: İslam
+İslam dinine uyan kişi. :: Müslüman
+Müslümanların oruç tuttuğu ay. :: Ramazan
+Müslümanlar namaz kılarken buna yönelir. :: Kâbe (kıble)
+Müslümanların birlikte namaz kıldığı yer. :: Cami (mescit)
+Namaza çağrı. :: Ezan
+“Allah en büyüktür” anlamına gelen Arapça söz. :: Allahu Ekber
+Bir işe başlamadan önce söylediğimiz “Allah'ın adıyla” anlamına gelen söz. :: Bismillah
+Allah'a teşekkür etmek için söylediğimiz “Hamd Allah'a mahsustur” anlamına gelen söz. :: Elhamdülillah
+Gökyüzünü, yeryüzünü ve bunu yaratan Allah'tır. :: Her şeyi (ikisinin arasındaki her şeyi)
+Allah'ın oğlu yoktur, ___ da yoktur. :: Babası (anne-babası yoktur)
+Hiçbir şey O'na benzemez. Kimdir O? :: Allah
+Allah bizi her an görür, hatta bunun içinde bile. :: Karanlıkta (kimse görmezken)
+Her işimizde örnek alıp yolundan gittiğimiz, Allah'ın sevgili kulu ve elçisi. :: Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ
+Mübarek peygamberlerin ﵈ her birine Arapçada verilen ad. :: Nebî
+Elçi, yani peygamber anlamındaki Arapça kelime. :: Resûl
+İnanç anlamındaki Arapça kelime. :: İman
+Namazın Arapçası. :: Salât
+Orucun Arapçası. :: Savm
+Meleklerin ﵈ Arapçadaki adı. :: Melâike
+Cennetin Arapçası. :: Cennet
+Cehennemin (ateşin) Arapçası. :: Cehennem (en-Nâr)
+İstediğin zaman birine yardım etmek için para ya da yiyecek vermek. :: Sadaka
+Biri bize iyilik yapınca söylediğimiz “Allah seni hayırla mükâfatlandırsın” anlamına gelen söz. :: Cezâkallâhu hayran
+Kötü bir haber duyunca söylediğimiz “Biz Allah'a aidiz ve O'na döneceğiz” anlamına gelen söz. :: İnnâ lillâhi ve innâ ileyhi râciûn
+Hoşumuza giden bir şey görünce söylediğimiz “Allah ne güzel dilemiş” anlamına gelen söz. :: Mâşallah
+Allah'tan bir şey istemeye bu ad verilir. :: Dua
+Sübhânallah gibi sözlerle Allah'ı çokça anmak. :: Zikir
+“Selam sizin üzerinize olsun” anlamına gelen Arapça söz. :: Esselâmü aleyküm
+Yaşamamız için yiyecek ve içecek gibi bunu bize veren Allah'tır. :: Rızık
+Şirk bunun tam tersidir. :: Tevhid (Allah'ın bir olduğuna inanmak)
+Melekler ﵈ bundan yaratılmıştır. :: Nur (ışık)
+Melekler ﵈ yer içer mi? :: Hayır
+Melekler ﵈ Allah'a karşı bunu asla yapmaz. :: İsyan etmek (O'na karşı gelmek)
+Şeytan bizim bunu yapmamızı ister. :: Kötü işler (Allah'a karşı gelmek)
+Müslümanlar bütün mübarek peygamberlere ﵈ inanır. İlki Hz. Âdem ﵇ idi. Sonuncusu kimdir? :: Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ
+Kur'ân-ı Kerîm, bu Zât'ın sözüdür. :: Allah
+Ölümden sonraki hayata bu ad verilir. :: Ahiret
+Ahirette insanlara burada yaptıkları sorulacak. :: Bu dünya hayatı (dünya)
+Müslümanların birlikte büyük namaz kıldığı haftanın günü. :: Cuma
+Besmeledeki “çok merhametli” anlamına gelen Arapça isim. :: er-Rahmân
+Caminin üstünde, ezanın okunduğu yüksek yapı. :: Minare
+Her gün kılmamız gereken namaz sayısı. :: 5
+Allah'ın gönderdiği son resûl. :: Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ
+“Mâşallah” demek bu anlama gelir. :: Allah ne güzel dilemiş
+Allah'ın izin verdiği şeylere bu ad verilir. :: Helal
+Allah'ın yasakladığı şeylere bu ad verilir. :: Haram
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, İslam'ın bu kadar şey üzerine kurulduğunu söyledi. :: 5
+“er-Rahmân” isminin anlamı. :: Çok merhametli olan
+Namazın her rekâtında okuduğumuz sûre. :: Fâtiha sûresi
+## 200
+İmanın şartlarının sayısı. :: 6
+Allah'a, meleklerine ﵈, kitaplarına, peygamberlerine, ahiret gününe ve buna inanmak. :: Kader (Allah'ın takdiri)
+Allah'ın bir olduğuna inanmaya bu ad verilir. :: Tevhid
+“De ki: O Allah birdir” (meali) diyen sûre. :: İhlâs sûresi
+Nurdan yaratılmış, Allah'a her zaman itaat eden varlıklar. :: Melekler ﵈
+Dumansız ateşten yaratılmış varlıklar. :: Cinler
+Hz. Musa'ya ﵇ verilen kitap. :: Tevrat
+Hz. İsa'ya ﵇ verilen kitap. :: İncil
+Hz. Davud'a ﵇ verilen kitap. :: Zebur
+Allah'ın müminlere vaat ettiği güzel bahçe. :: Cennet
+Amellerimizi yazan iki melek ﵉. :: Kirâmen Kâtibîn ﵈
+Herkesin yeniden diriltileceği gün. :: Kıyamet günü (Yevmü'l-Kıyâme)
+Allah'ı görüyormuş gibi, O'nun seni gördüğünü bilerek elinden gelenin en iyisini yapmak. :: İhsan
+Kur'ân-ı Kerîm'i getiren melek ﵇. :: Hz. Cebrail ﵇
+Bir hata yapınca Allah'tan af dilemek için söylediğimiz söz. :: Estağfirullah
+İleride bir şey yapmayı umduğumuzda söylediğimiz “Allah dilerse” anlamına gelen söz. :: İnşallah
+İslam'ın ikinci şartı. :: Namaz
+“İslam beş şey üzerine kurulmuştur” (meali) hadîs-i şerîfinde sayılan üçüncü şart. :: Zekât
+İmanın birinci şartı. :: Allah'a iman
+İmanın ikinci şartı. :: Meleklere ﵈ iman
+İmanın üçüncü şartı. :: Kitaplara iman
+İmanın dördüncü şartı. :: Peygamberlere iman
+İmanın beşinci şartı. :: Ahiret gününe iman
+Allah'ın gönderdiği son kitap. :: Kur'ân-ı Kerîm
+Allah'ın değiştirilmekten koruyacağını vaat ettiği kitap. :: Kur'ân-ı Kerîm
+Melekler ﵈ ve cennet gibi göremediğimiz şeylere bu ad verilir. :: Gayb (görünmeyen âlem)
+Ölüm meleği ﵇. :: Melekü'l-Mevt ﵇
+Sonraki rivayetlerde adı geçen, cennetin bekçisi melek. :: Rıdvan ﵇
+Cinler Müslüman da olabilir, bu da. :: Müslüman olmayan (kâfir)
+İblis bunlardan biridir. :: Cinler
+“Eûzü billah” diyerek bundan Allah'a sığınırız. :: Şeytan
+Ahirette iki yurt vardır: cennet ve bu. :: Cehennem (ateş)
+Cennette insanlar bunu asla hissetmez. :: Üzüntü, yorgunluk ya da hastalık
+Cennette su, süt, bal ve bunun ırmakları vardır. :: Tertemiz bir içecek (sarhoş etmeyen)
+Cennetteki en büyük sevinç bunu görmek olacak. :: Allah'ı
+Ölümden sonra insan kıyamete kadar burada kalır. :: Kabir (berzah)
+Kabirdeki üç soru: Rabbin kim? Dinin ne? Ve bu soru. :: Peygamberin kimdir? (Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ)
+Geleceği yalnızca Allah'ın bildiğine inanmak, buna inanmanın bir parçasıdır. :: Gayb
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, ilk öğretilecek sözün “___'tan başka ilah yoktur” olduğunu söyledi (meali). :: Allah
+Kelime-i şehadeti söyleyip ona göre yaşayan kişi bu olur. :: Müslüman
+İslam, Allah'a karşı bu demektir. :: Teslimiyet (kendini Allah'a teslim etmek)
+Zekât bu kadar zamanda bir verilir. :: Yılda bir (kamerî yıl)
+Zekât fakirler ve bunlar gibi ihtiyaç sahipleri içindir. :: Miskinler (yoksullar)
+Oruç, tan yerinden bu vakte kadar yememek ve içmemektir. :: Güneşin batması (akşam)
+Hac bu ayda yapılır. :: Zilhicce
+Hacda insanlar Kâbe'nin etrafında bu kadar kez dolaşır. :: 7
+Kâbe'nin etrafında dolaşmaya bu ad verilir. :: Tavaf
+Harem'deki, suyu mübarek olan kuyu. :: Zemzem
+Kâbe bu şehirdedir. :: Mekke-i Mükerreme
+Kur'ân-ı Kerîm'i okuduğumuz kitap. :: Mushaf
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Allah'ın bu kadar ismi olduğunu, onları öğrenenin cennete gireceğini söyledi (özetle). :: 99
+“el-Hâlık” isminin anlamı. :: Yaratan
+Bir Müslümanın inandığı altı şeye bu ad verilir. :: İmanın şartları (erkânü'l-îmân)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ küçük İbn Abbas'a (رِضْوَانُ اللَّهِ عَلَيْهِمَا) şöyle buyurdu: “İstediğinde ___ iste” (meali). :: Allah'tan
+Kur'ân-ı Kerîm'in son sûresi; vesvese verenin şerrinden Allah'a sığınırız. :: Nâs sûresi
+Gecenin ve hasedin şerrinden Allah'a sığındığımız sûre. :: Felak sûresi
+Allah'ın rahmeti, bir annenin buna olan şefkatinden daha büyüktür. :: Çocuğuna
+## 300
+Sûr'a üfleyecek melek ﵇. :: Hz. İsrafil ﵇
+Yağmuru getiren melek ﵇. :: Hz. Mikail ﵇
+Kabirde soru soracak melekler ﵈. :: Münker ve Nekir ﵉
+Oruç tutanlar için olan cennet kapısı. :: Reyyân
+Amellerimizi tartan terazi. :: Mîzan
+Şirki bırakmak, bunu yapmamak demektir. :: Allah'tan başka bir şeye ibadet etmek
+Bir meleğin ﵇ Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ İslam'ı, imanı ve ihsanı sorduğu meşhur hadis. :: Cibrîl hadisi (Hz. Cebrail ﵇)
+Cibrîl ﵇ hadisinde melek ﵇ bu görünüşte gelmişti. :: Bembeyaz elbiseli, simsiyah saçlı bir adam
+“Kur'ân-ı Kerîm'in en büyük âyeti” denen âyet. :: Âyetü'l-Kürsî
+Zekât genellikle biriktirdiğin paranın bu kadarıdır. :: %2,5
+Hac, buna sahip olanlara ömürde bir kez farzdır. :: Gücü yetenlere (gidebilecek olanlara)
+“Sübhânallah” demek bu anlama gelir. :: Allah her türlü eksikten uzaktır
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Müslümanın dilinden ve bundan başkalarının güvende olduğu kişi olduğunu söyledi (özetle). :: Elinden
+“er-Rahîm” isminin anlamı. :: Çok şefkatli (özellikle merhamet eden)
+“el-Melik” isminin anlamı. :: Mülkün sahibi, hükümdar
+“el-Alîm” isminin anlamı. :: Her şeyi bilen
+“es-Semî'” isminin anlamı. :: Her şeyi işiten
+“el-Basîr” isminin anlamı. :: Her şeyi gören
+“el-Kerîm” isminin anlamı. :: Cömertliği sonsuz olan
+“el-Latîf” isminin anlamı. :: Lütfu bol, en ince şeyleri bilen
+“el-Hayy” isminin anlamı. :: Ezelî ve ebedî diri olan
+“el-Kayyûm” isminin anlamı. :: Her şeyi ayakta tutan, gözeten
+“el-Ehad” isminin anlamı. :: Bir olan
+“eş-Şekûr” isminin anlamı. :: Az amele çok karşılık veren
+“et-Tevvâb” isminin anlamı. :: Tövbeleri kabul eden
+“el-Halîm” isminin anlamı. :: Çok yumuşak davranan (sabırlı)
+“el-Kâdir” isminin anlamı. :: Her şeye gücü yeten
+“el-Hafîz” isminin anlamı. :: Koruyan
+“el-Vehhâb” isminin anlamı. :: Karşılıksız bağışlayan
+Allah uyumaz ve böyle olmaz. :: Yorulmaz (uyuklamaz)
+Dağlardan sorumlu melek ﵇; Allah'ın Tâif'te Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ gönderdiği melek ﵇. :: Dağlar meleği ﵇
+Melekler ﵈ iyilikleri bu tarafta yazar. :: Sağ taraf
+Allah bir iyiliği bu kadar kat ya da daha fazla yazar. :: 10
+Bir iyilik yapmaya niyet edip yapamazsan Allah bunu yazar. :: Bir iyilik
+Bir kötülük yapmaya niyet edip yapmazsan Allah bunu yazar. :: Bir iyilik
+Bir günah, ardından bunu yapınca silinir. :: Bir iyilik
+Allah'a dönüp pişman olmaya bu ad verilir. :: Tövbe
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, günde bu sayıdan fazla istiğfar ederdi. :: 70
+Yaptığımız güzel işlere salih ameller denir; iyiliğin Arapçası budur. :: Hasene
+Kötülüğün Arapçası. :: Seyyie
+Domuz ve ölmüş hayvan yemek için böyledir. :: Haram
+Kıyamet gününde herkese sağ ya da sol eline bu verilir. :: Amel defteri
+Amel defterini sağ elinden almak bunun işaretidir. :: Kurtuluş (cennet)
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ o günde insanlar için Allah'tan yardım dilemesine verilen ad. :: Şefaat
+Yerin sarsılacağı günü anlatan sûre. :: Zilzâl sûresi
+Kur'ân-ı Kerîm'de adı geçen, cehennemin bekçisi melek ﵇. :: Mâlik ﵇
+“Kur'ân-ı Kerîm'in üçte biri” denen sûre. :: İhlâs sûresi
+Cibrîl ﵇ hadisine göre ihsan, Allah'a O'nu ___ gibi ibadet etmektir. :: Görüyormuşsun
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ İsrâ gecesinde bindiği binek. :: Burak
+İsrâ gecesinde Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, mübarek peygamberlere ﵈ bu yerde namaz kıldırdı. :: Mescid-i Aksâ
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Müslümanın; dilinden ve elinden bunların güvende olduğu kişi olduğunu söyledi. :: Müslümanlar (diğer insanlar)
+## 400
+“İslam beş şey üzerine kurulmuştur” (meali) hadisini bize ulaştıran sahâbî. :: Abdullah b. Ömer (رِضْوَانُ اللَّهِ عَلَيْهِمَا)
+Allah'ın her şeyi yazdığı kitap, “korunmuş levha” (meali). :: Levh-i Mahfûz
+Cennet kapılarının sayısı. :: 8
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, imanın yetmiş küsur şubesi olduğunu söyledi; en yükseği bunu söylemektir. :: Lâ ilâhe illallah
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, imanın yetmiş küsur şubesi olduğunu söyledi; en aşağısı budur. :: Yoldan eziyet veren bir şeyi kaldırmak
+İmanın şubeleri hadisinde bu da imandan bir şube olarak sayılır. :: Hayâ
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ ahiretteki havuzu. :: Kevser (Havz)
+İnsanların üzerinden geçeceği, cehennemin üstündeki köprü. :: Sırat
+Allah'ın 99 güzel isminin Arapça adı. :: el-Esmâü'l-Hüsnâ
+“er-Rezzâk” isminin anlamı. :: Rızık veren
+“el-Gafûr” isminin anlamı. :: Çok bağışlayan
+İhlâs sûresindeki “es-Samed” isminin anlamı. :: Herkesin O'na muhtaç olduğu, kimseye muhtaç olmayan
+İmam Buhârî رحمة الله عليه, imanın söz ve amel olduğunu, artıp bunu yaptığını bildiren bir bab başlığı koydu. :: Eksildiğini
+Sahîh-i Müslim'de “Bir gün otururken...” (meali) diye başlayan uzun Cibrîl ﵇ hadisini bize ulaştıran sahâbî. :: Hz. Ömer b. Hattâb ﵁
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ buyurdu: “Din ___” (meali). :: Nasihattir (samimi iyilik dilemek)
+İyiliği gösteriş için değil, yalnızca Allah için yapmaya bu ad verilir. :: İhlâs (samimiyet)
+İyiliği insanlara gösteriş için yapmaya bu ad verilir. :: Riyâ
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, amellerin bunlara göre değerlendirildiğini söyledi. :: Niyetlere
+“Ameller niyetlere göredir” (meali) hadisini rivayet eden sahâbî. :: Hz. Ömer b. Hattâb ﵁
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ buyurdu: “‘Allah'a iman ettim’ de, sonra” bunu yap (meali). :: Dosdoğru ol (istikamet üzere ol)
+Allah'ın, hiçbir şey olmadan önce bütün olanları yazdığı kitap. :: Levh-i Mahfûz
+Allah, gökleri ve yeri yaratmadan bu kadar önce herkesin kaderini yazdı. :: 50.000 yıl
+Meşhur bir hadise göre Allah'ın ilk yarattığı ve “Yaz!” dediği şey. :: Kalem
+Allah'ın Arş'ının Arapça adı. :: el-Arş
+Kürsî o kadar büyüktür ki bundan daha geniştir. :: Gökler ve yer
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, cennete ilk girecek kişinin bu olduğunu söyledi. :: Bizzat Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, cennetteki en küçük yerin bundan daha hayırlı olduğunu söyledi. :: Dünya ve içindeki her şey
+Cennette, gölgesini bir atlının 100 yılda geçemeyeceği kadar büyük ağaç. :: Tûbâ (çok büyük bir ağaç)
+Cennetin en yüksek derecesi. :: Firdevs
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Allah'tan bu dereceyi istememizi söyledi. :: Firdevs
+Firdevs'in üstünde bu vardır. :: Rahmân'ın Arşı
+Kıyametten önceki alametlere bu ad verilir. :: Eşrâtü's-Sâa (kıyamet alametleri)
+Ahir zamanda gelecek olan sahte mesih. :: Deccal
+Deccal'ın bu kısmı kördür. :: Bir gözü
+Bu sûrenin ilk on âyetini okumak Deccal'dan korur. :: Kehf sûresi
+Ahir zamanda seddi yıkıp çıkacak iki kavim. :: Ye'cûc ve Me'cûc
+Kıyametten önce güneş bu taraftan doğacak. :: Batı
+Ahir zamanda gelecek olan hidayete erdirilmiş önder. :: Mehdî
+O günde Arş'ı taşıyan meleklerin ﵈ sayısı. :: 8
+Kur'ân-ı Kerîm'e göre kıyamet günü bu kadar yıl uzunluğundadır. :: 50.000
+O günde güneş çok yaklaşacak ve insanlar kendi bunlarının içinde duracak. :: Terleri
+Yedi kişi o günde Allah'ın gölgesinde gölgelenecek; biri, bunu yaparak büyüyen gençtir. :: Allah'a ibadet ederek
+Allah'ın o günde gölgelendireceği yedi kişiden biri, kalbi bunlara bağlı olan kişidir. :: Camiler (mescitler)
+Allah'ın o günde gölgelendireceği yedi kişiden biri, öyle gizli sadaka verir ki sol eli, bunun ne verdiğini bilmez. :: Sağ elinin
+Allah'ın o günde gölgelendireceği yedi kişiden biri, birbirini bu sebeple seven iki kişidir. :: Allah rızası için
+## 500
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, güçlü müminin Allah katında bundan daha hayırlı ve daha sevimli olduğunu söyledi (özetle). :: Zayıf mümin
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ buyurdu: “Allah'ı gözet ki O da seni” şunu yapsın (özetle). :: Korusun
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ “Allah'ı gözet ki O da seni korusun” (meali) dediği genç sahâbî. :: Abdullah b. Abbas (رِضْوَانُ اللَّهِ عَلَيْهِمَا)
+“el-Kuddûs” isminin anlamı. :: Her türlü eksikten tertemiz olan
+“es-Selâm” isminin anlamı. :: Esenlik veren, selametin kaynağı
+“el-Vedûd” isminin anlamı. :: Çok seven ve sevilen
+“el-Hakîm” isminin anlamı. :: Her işi hikmetli olan
+Ölümden sonra insana fayda veren üç şey: sadaka-i câriye, faydalı ilim ve bu. :: Ona dua eden hayırlı evlat
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, o günde ilk sorulacak şeyin bu olduğunu söyledi. :: Namaz
+Kadere iman, hem hayrın hem de bunun Allah'ın dilemesiyle olduğuna inanmaktır. :: Şer (kötü görünen)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, kendisi için sevdiğini kardeşi için de sevmedikçe hiçbirinizin gerçekten iman etmiş olmayacağını söyledi. Kimin için sevdiğini? :: Kendisi için
+Cibrîl ﵇ hadisine göre kıyametin bir alameti, yalınayak çobanların bunları yapmakta yarışmasıdır. :: Yüksek binalar
+Akaid âlimleri, Allah'ın sıfatlarının bundan uzak olduğunu söyler. :: Yaratılmışlara benzemekten (ve keyfiyetten)
+İmam Tahâvî'nin رحمة الله عليه meşhur akaid kitabı. :: el-Akîdetü't-Tahâviyye
+Mezhebine pek çok Şâfiî ve Mâlikî'nin uyduğu akaid imamı. :: Ebü'l-Hasen el-Eş'arî رحمة الله عليه
+Mezhebine pek çok Hanefî'nin uyduğu akaid imamı. :: Ebû Mansûr el-Mâtürîdî رحمة الله عليه
+Kadere imanın mertebeleri vardır: Allah'ın ilmi, yazması, dilemesi ve bu. :: Yaratması
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Allah'tan yardım isteyip gevşememeyi, “keşke” dememeyi, onun yerine bunu söylemeyi öğütledi. :: Kaddarallâhu ve mâ şâe fe'al (Allah takdir etti, dilediğini yaptı)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ buyurdu: “Bil ki bütün ümmet sana fayda vermek için toplansa” ancak bu kadarıyla fayda verebilir (meali). :: Allah'ın senin için yazdığı kadarıyla
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ buyurdu: “Kalemler kaldırıldı, sayfalar” şöyle oldu (meali). :: Kurudu
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, müminin her işinin hayır olduğunu söyledi: iyilik gelirse şükreder, bir sıkıntı gelirse bunu yapar. :: Sabreder
+Bir kötülük olunca Müslüman “Allah bize yeter, O ne güzel vekildir” (meali) anlamındaki bu sözü söyler. :: Hasbunallâhu ve ni'mel vekîl
+Kendi üzerine düşeni yapıp Allah'a güvenmeye bu ad verilir. :: Tevekkül
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ buyurdu: Deveni bağla, sonra bunu yap. :: Allah'a tevekkül et
+İyilerin amellerinin yazıldığı “iyilerin kitabı”na (meali) bu ad verilir. :: İlliyyûn
+Kötülerin amellerinin yazıldığı kitaba bu ad verilir. :: Siccîn
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Allah'ın rahmetinin bu kadar parça olduğunu, birinin dünyaya indirildiğini söyledi. :: 100
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, dünyaya gönderilen o tek rahmet parçası sayesinde anne hayvanın bunu yaptığını söyledi. :: Yavrusu incinmesin diye ayağını kaldırır
+Allah Arş'ının üstüne yazdı: “Rahmetim” “gazabıma” bunu yapar. :: Geçer (üstün gelir)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, cennet ehlinde tükürük olmayacağını, bunların da olmayacağını söyledi. :: İdrar, dışkı ve sümük olmaz (hiçbir pislik yok)
+Hadise göre cennet ehlinin hepsi bu yaşta olacak. :: 33
+O günde ölüm bu hayvan suretinde getirilip kesilecek. :: Bir koç
+Ölüm koç suretinde getirilip kesildikten sonra cennet ve cehennem ehline bu söylenecek. :: “Ebedîsiniz, artık ölüm yok”
+Hârût ve Mârût ﵉ melekleri bu şehirdeydi. :: Bâbil
+Melekler ﵈, Hz. Âdem ﵇ yaratılacağı zaman yeryüzünde halife kılınacak kişinin ne yapmasından endişe ettiler (Bakara 2:30, meali)? :: Bozgunculuk yapıp kan dökmesinden
+Meleklerin ﵈ sorusuna Allah, kendisinin neyi bildiğini buyurdu (Bakara 2:30, meali)? :: Sizin bilmediklerinizi
+Yedinci kat gökte her gün 70.000 meleğin ﵈ namaz kıldığı ev. :: Beyt-i Ma'mûr
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ Mi'racda gördüğü, en son sınırdaki ağaç. :: Sidretü'l-Müntehâ
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ şarap yerine sütü seçti; Hz. Cebrail ﵇ Onun ﷺ bunu seçtiğini söyledi. :: Fıtratı (yaratılış yolunu)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, her çocuğun bunun üzere doğduğunu söyledi. :: Fıtrat

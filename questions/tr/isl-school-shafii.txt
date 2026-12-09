@@ -1,0 +1,132 @@
+# Turkish for isl-school-shafii.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Şâfiî Mezhebi
+## 100
+Mezhebine Şâfiî mezhebi denen imam. :: İmam Muhammed b. İdrîs eş-Şâfiî رحمة الله عليه
+İmam Şâfiî رحمة الله عليه h. 150 (m. 767) yılında bu şehirde doğdu. :: Gazze
+İmam Şâfiî رحمة الله عليه son yıllarını bu ülkede geçirdi ve orada medfundur. :: Mısır (Kahire)
+İmam Şâfiî'nin رحمة الله عليه, usûl-i fıkıh alanında yazılmış ilk eser olan kitabı. :: er-Risâle
+İmam Şâfiî'nin رحمة الله عليه büyük fıkıh kitabı. :: el-Ümm
+Şâfiî mezhebi, nüfusça en büyük Müslüman ülke olan bu ülkenin ana mezhebidir. :: Endonezya
+Pek çok talebe için ilk kitap olan, Ebû Şücâ'ın رحمة الله عليه kısa Şâfiî metni. :: Metnü Ebî Şücâ' (el-Gâye ve't-Takrîb)
+Şâfiî mezhebinde, mahrem olmayan karşı cinsten bir yetişkinin tenine dokunmak, şehvet olmasa bile bunu yapar. :: Abdesti bozar
+Şâfiî mezhebinde besmele bu kabul edilir. :: Fâtiha'nın bir âyeti
+Şâfiî mezhebinde imama uyan kişi, imamın arkasında da bunu okumalıdır. :: Fâtiha
+Şâfiî mezhebinde kunut, her gün bu namazın ikinci rekâtında okunur. :: Sabah namazı
+Şâfiî mezhebinde abdestte başın bu kadarını meshetmek yeterlidir. :: Herhangi bir kısmı, birkaç saç teli bile
+Başkenti Kuala Lumpur olan bu ülkenin Müslümanlarının çoğu Şâfiî mezhebine uyar. :: Malezya
+Başkenti Mogadişu olan bu ülkenin Müslümanlarının çoğu Şâfiî mezhebine uyar. :: Somali
+İmam Şâfiî رحمة الله عليه fıkhın yanında bu sanatla da meşhurdu; adını taşıyan bir derlemesi vardır. :: Şiir (Divanı)
+Şâfiî mezhebinde abdestin farzları bu kadardır. :: 6
+Şâfiî mezhebinde sesli okunan namazlarda Fâtiha'dan sonra “Âmin” bu şekilde söylenir. :: Sesli olarak
+Şâfiî mezhebinde namazda kıyamda eller buraya konur. :: Göğsün altına, göbeğin üstüne
+Başkenti Bandar Seri Begawan olan bu ülkenin Müslümanlarının çoğu Şâfiî mezhebine uyar. :: Brunei
+Babülmendep Boğazı kıyısındaki bu küçük Afrika Boynuzu ülkesinin Müslümanlarının çoğu Şâfiî mezhebine uyar. :: Cibuti
+Başkenti Moroni olan bu adaların Müslümanlarının çoğu Şâfiî mezhebine uyar. :: Komorlar
+Rivayete göre İmam Şâfiî رحمة الله عليه, Kur'ân-ı Kerîm'in tamamını bu yaşta ezberlemişti. :: 7
+Şâfiî mezhebinde vitir en az bu kadar rekât olabilir. :: 1
+Şâfiî mezhebinde oruçluyken unutarak yiyen kişinin durumu. :: Orucu geçerlidir, bozulmaz
+## 200
+İmam Şâfiî رحمة الله عليه bu yılda vefat etti. :: h. 204 (m. 820)
+İmam Şâfiî رحمة الله عليه, bu diğer imamın vefat ettiği yıl doğdu. :: İmam-ı Âzam Ebû Hanîfe رحمة الله عليه
+İmam Şâfiî رحمة الله عليه Muvatta'ı bu imamdan okudu. :: İmam Mâlik رحمة الله عليه
+İmam Şâfiî'nin رحمة الله عليه Mısır'dan önce Irak'taki görüşlerine bu ad verilir. :: el-Kavlü'l-Kadîm (eski mezhep)
+İmam Şâfiî'nin رحمة الله عليه Mısır'a geçtikten sonraki görüşlerine bu ad verilir. :: el-Kavlü'l-Cedîd (yeni mezhep)
+Muhtasar'ı asırlarca mezhebin temeli olan, İmam Şâfiî'nin رحمة الله عليه talebesi. :: el-Müzenî رحمة الله عليه
+Bağdat'ta İmam Şâfiî'den رحمة الله عليه ders alan, başka bir mezhebin kurucusu. :: İmam Ahmed b. Hanbel رحمة الله عليه
+Şâfiî mezhebinde eller iftitah tekbirinde, rükûdan önce, rükûdan kalkarken ve bu dördüncü yerde kaldırılır. :: İlk teşehhütten kalkarken
+Şâfiî mezhebinde sabah namazında Fâtiha'dan önce besmelenin okunuş şekli. :: Sesli olarak
+Şâfiî mezhebinde farz orucun niyeti bu vakitte yapılmalıdır. :: Her gece, imsaktan önce
+Şâfiî mezhebinde abdestte organlar arasındaki sıraya (tertîb) uymanın hükmü. :: Farz
+İmam Şâfiî رحمة الله عليه çocukken Gazze'den ayrıldıktan sonra bu şehirde büyüdü ve ilim tahsil etti. :: Mekke-i Mükerreme
+Şâfiî mezhebinde sabah kunutunu unutarak terk etmek bununla telafi edilir. :: Sehiv secdesi
+İmam Şâfiî رحمة الله عليه, Hâşim'in bu kardeşinin soyundan geldiği için “el-Muttalibî” diye anılır. :: el-Muttalib b. Abdümenâf
+Şâfiî mezhebinde bu hayvan köpek gibi kabul edilir: dokunduğu şey biri toprakla olmak üzere yedi kez yıkanır. :: Domuz
+Şâfiî mezhebinde namazın son oturuşunda bu şekilde oturulur. :: Teverrük (sol kalça üzerine)
+Şâfiî mezhebinde ikindi vakti, bir cismin gölgesi zevaldeki gölgesi hariç bu uzunluğa ulaşınca girer. :: Kendi boyu kadar
+Şâfiî mezhebinde çocuğun malına zekâtın hükmü. :: Gerekir, velisi öder
+Şâfiî mezhebinde Kurban Bayramı'nda kurban kesmenin (udhiyye) hükmü. :: Sünnet-i müekkede
+Şâfiî mezhebinde imama uyan kişi Fâtiha'yı bu tür namazlarda okur. :: Sesli ya da sessiz her namazda
+Minhâcü't-Tâlibîn'i ve el-Mecmû'u yazan Şâfiî âlim. :: İmam Nevevî رحمة الله عليه
+Şâfiî mezhebinde köpeğin dokunduğu şey, biri toprakla olmak üzere bu kadar kez yıkanır. :: 7
+Şâfiî mezhebinde Ramazan orucunu bozmanın kefareti yalnızca bu fiil için gerekir. :: Cinsî münasebet
+Şâfiî mezhebinde nikâh, veli ve bu kadar şahit olmadan sahih olmaz. :: 2
+Şâfiî mezhebinde fitre, bu ayın başından itibaren erken verilebilir. :: Ramazan
+Şâfiî mezhebinde teravih bu kadar rekâttır. :: 20
+## 300
+Şâfiî mezhebinde İmam Nevevî ile Râfiî'ye رحمة الله عليهما bu ad verilir. :: Şeyhân (iki şeyh)
+Şâfiî âlim İbn Hacer el-Heytemî رحمة الله عليه, el-Minhâc'a bu şerhi yazdı. :: Tuhfetü'l-Muhtâc
+Şâfiî âlim Şemseddin er-Remlî رحمة الله عليه, el-Minhâc'a bu şerhi yazdı. :: Nihâyetü'l-Muhtâc
+Hatîb eş-Şirbînî'nin رحمة الله عليه el-Minhâc'a yazdığı Şâfiî şerh. :: Muğni'l-Muhtâc
+Şâfiî mezhebinde bu miktardan az olan su, içine necaset düşünce değişmese bile necis olur. :: İki kulle
+Şâfiî mezhebinde sehiv secdesi bu noktada yapılır. :: Selamdan önce
+Şâfiî mezhebinde sabah namazının kunutu bu noktada okunur. :: İkinci rekâtta rükûdan kalktıktan sonra
+Şâfiî mezhebinde bayram namazının birinci rekâtındaki zâid tekbirler, iftitah tekbiri hariç bu kadardır. :: 7
+Şâfiî mezhebinde bayram namazının ikinci rekâtındaki zâid tekbirler, kıyama kalkış tekbiri hariç bu kadardır. :: 5
+Şâfiî mezhebinde vitir en çok bu kadar rekâttır. :: 11
+Şâfiî mezhebinde namazda okunan teşehhüd, bu sahâbînin öğrettiği teşehhüddür. :: Hz. Abdullah b. Abbas ﵁
+Şâfiî mezhebinde terk edilince sehiv secdesiyle telafi edilen namaz sünnetlerine bu ad verilir. :: Eb'âd
+Şâfiî mezhebinde hayzın en kısa süresi. :: Bir gün bir gece
+Şâfiî mezhebinde namazların kısaltılması için yolculuğun bu mesafeye ulaşması gerekir. :: İki merhale (48 Hâşimî mil)
+Şâfiî mezhebinde yağmur sebebiyle birleştirilen namazlar yalnızca bu şekilde birleştirilebilir. :: Takdim, birinci namazın vaktinde
+“el-Bâzü'l-Eşheb” (boz şahin) lakaplı Bağdatlı Şâfiî âlim. :: İbn Süreyc رحمة الله عليه
+Şâfiî mezhebini nakletmenin iki yolu, Iraklıların yolu ile bu âlimlerin yoludur. :: Horasanlılar
+İmam Nevevî'nin رحمة الله عليه hac menâsiki üzerine kitabı. :: el-Îzâh fî Menâsiki'l-Hac
+İbn Kāsım el-Gazzî رحمة الله عليه, Metnü Ebî Şücâ''a bu şerhi yazdı. :: Fethu'l-Karîbi'l-Mücîb
+Metnü Ebî Şücâ' bu adla da bilinir. :: Gâyetü'l-İhtisâr (et-Takrîb)
+Zekeriyyâ el-Ensârî'nin رحمة الله عليه Minhâcü't-Tâlibîn'den yaptığı özet. :: Menhecü't-Tullâb
+Zekeriyyâ el-Ensârî'nin رحمة الله عليه kendi Menhecü't-Tullâb'ına yazdığı şerh. :: Fethu'l-Vehhâb
+İmam Şâfiî'ye رحمة الله عليه Bağdat'ta verilen “sünnetin yardımcısı” anlamındaki unvan. :: Nâsırü's-Sünne
+Şâfiî mezhebinde “el-azhar” terimi, bu kişinin iki görüşünden kuvvetli olanını gösterir. :: İmam Şâfiî رحمة الله عليه
+“Şeyhülislam” diye anılan Şâfiî âlim Zekeriyyâ el-Ensârî رحمة الله عليه, kendi Menhec'ine bu şerhi yazdı. :: Fethu'l-Vehhâb
+## 400
+Şâfiî mezhebinde ferce (avret yerine) avuç içiyle dokunmak bunu yapar. :: Abdesti bozar
+Şâfiî mezhebinde cuma namazı için o yerde oturan en az bu kadar erkek gerekir. :: 40
+Şâfiî mezhebinde fitre bu şekilde verilir. :: Beldenin temel gıdasından (para olarak değil)
+Şâfiî mezhebinde yalnızca denizde yaşayan hayvanları yemenin, muteber görüşe göre hükmü. :: Helal (hepsi)
+Şâfiî âlim İmâmü'l-Haremeyn el-Cüveynî رحمة الله عليه mezhep fıkhına dair bu büyük eseri yazdı. :: Nihâyetü'l-Matlab
+İmam Gazâlî رحمة الله عليه, büyükten küçüğe bu üç Şâfiî kitabı yazdı. :: el-Basît, el-Vasît ve el-Vecîz
+Şâfiî âlim Râfiî رحمة الله عليه, el-Vecîz'e bu şerhi yazdı. :: Fethu'l-Azîz (eş-Şerhu'l-Kebîr)
+İmam Nevevî'nin رحمة الله عليه Minhâcü't-Tâlibîn'i, Râfiî'nin رحمة الله عليه bu kitabının özetidir. :: el-Muharrer
+İmam Nevevî'nin رحمة الله عليه Ravzatü't-Tâlibîn'i bu eseri özetler. :: Fethu'l-Azîz (Râfiî)
+Güney Hindistan ve Güneydoğu Asya'da çok okunan Fethu'l-Muîn'i yazan Şâfiî âlim. :: Zeynüddin el-Melîbârî رحمة الله عليه
+Şâfiî şerhi Fethu'l-Karîb bu kısa metni açıklar. :: Metnü Ebî Şücâ'
+Şâfiî mezhebinde hayzın en uzun süresi. :: 15 gün
+Hatîb eş-Şirbînî'nin رحمة الله عليه Metnü Ebî Şücâ''a yazdığı şerh. :: el-İknâ' fî Halli Elfâzi Ebî Şücâ'
+Bekrî ed-Dimyâtî'nin رحمة الله عليه Fethu'l-Muîn üzerine yazdığı, Güneydoğu Asya'da çok okunan hâşiye. :: İ'ânetü't-Tâlibîn
+Suyûtî'nin رحمة الله عليه fıkıh kaideleri ve benzer meseleler üzerine Şâfiî kitabı. :: el-Eşbâh ve'n-Nezâir
+İbn Hacer el-Heytemî'nin رحمة الله عليه Hadramî metni el-Mukaddimetü'l-Hadramiyye'ye yazdığı şerh. :: el-Minhâcü'l-Kavîm
+Tuhfetü'l-Muhtâc'ın iki meşhur hâşiyesi İbn Kāsım el-Abbâdî ile bu âlimin رحمة الله عليهما kaleminden çıkmıştır. :: Abdülhamîd eş-Şirvânî
+Celâleddin el-Mahallî'nin رحمة الله عليه Minhâcü't-Tâlibîn'e yazdığı şerh. :: Kenzü'r-Râğıbîn
+Mahallî şerhine yazdıkları hâşiyeler tek kitap hâlinde birlikte basılan iki âlim. :: Kalyûbî ve Umeyre رحمة الله عليهما
+Şâfiî mezhebinde vitirde kunut, Ramazan'ın bu kısmında okunur. :: İkinci yarısında
+Şâfiî mezhebinde ikinci secdeden sonra kalkmadan önce kısa bir an oturmak olan sünnete bu ad verilir. :: Celse-i istirâhat
+Minhâcü't-Tâlibîn'de “en-nass” kelimesi bunu gösterir. :: Bizzat İmam Şâfiî'nin رحمة الله عليه sözü (nassı)
+Metnü Ebî Şücâ''da namazın rükünleri (erkân) bu kadar sayılır. :: 18
+el-Ümm'ü rivayet eden İmam Şâfiî'nin رحمة الله عليه talebesi. :: Rebî' b. Süleyman el-Murâdî رحمة الله عليه
+İmam Şâfiî'ye رحمة الله عليه ders veren ve gençken fetva vermesine izin veren Mekke müftüsü. :: Müslim b. Hâlid ez-Zencî رحمة الله عليه
+İmam Şâfiî'nin رحمة الله عليه ardından ders halkasını devralan ve mihne sırasında hapiste vefat eden talebesi. :: Büveytî رحمة الله عليه
+İmam Şâfiî'nin رحمة الله عليه eski mezhebini Bağdat'tan rivayet eden talebesi. :: Za'ferânî رحمة الله عليه
+## 500
+Şâfiî kitaplarında “el-esah” terimi bunu gösterir. :: Diğeri de kuvvetli olan iki görüşten daha sahih olanı
+Şâfiî kitaplarında “es-sahîh” terimi bunu gösterir. :: Diğeri zayıf olan iki görüşten doğru olanı
+Şâfiî mezhebinde, imamın kaidelerinden hüküm çıkaran sonraki âlimlerin görüşlerine bu ad verilir. :: Vücûh (ashâbın görüşleri)
+Şâfiî âlim Bucayrimî رحمة الله عليه, Hatîb eş-Şirbînî'nin رحمة الله عليه bu şerhine hâşiye yazdı. :: el-İknâ'
+Nevevî'nin رحمة الله عليه el-Mecmû'unun şerh ettiği, Ebû İshâk eş-Şîrâzî'nin رحمة الله عليه Şâfiî kitabı. :: el-Mühezzeb
+Şâfiî âlim Mâverdî رحمة الله عليه, Muhtasarü'l-Müzenî'ye bu büyük şerhi yazdı. :: el-Hâvi'l-Kebîr
+Şâfiî âlim Bâcûrî رحمة الله عليه, kısa metin el-Gâye ve't-Takrîb'e yazılan bu şerhe meşhur bir hâşiye yazdı. :: Fethu'l-Karîb (İbn Kāsım el-Gazzî)
+“Küçük Şâfiî” diye anılan Mısırlı Şâfiî âlim. :: Şemseddin er-Remlî رحمة الله عليه
+Şâfiî âlimlerin büyük Tabakāt'ını yazan, Takıyyüddin es-Sübkî'nin رحمة الله عليه oğlu. :: Tâceddin es-Sübkî رحمة الله عليه
+Kifâyetü'l-Ahyâr'ı yazan Şamlı Şâfiî âlim. :: Takıyyüddin el-Hısnî رحمة الله عليه
+Hadramut'ta ve Güneydoğu Asya'da okunan kısa Şâfiî metin Sefînetü'n-Necâ'yı bu âlim yazdı. :: Sâlim b. Sümeyr el-Hadramî رحمة الله عليه
+Şâfiî el kitabı Umdetü's-Sâlik'i bu âlim yazdı. :: İbnü'n-Nakîb el-Mısrî رحمة الله عليه
+Ebû İshâk eş-Şîrâzî رحمة الله عليه, el-Mühezzeb'in yanında bu kısa Şâfiî kitabı da yazdı. :: et-Tenbîh
+Minhâcü't-Tâlibîn'de “el-mezheb” kelimesi, bunlardan ikisinin kuvvetli olanını gösterir. :: Mezhebi nakletme yolları (turuk)
+İbnü'r-Rif'a'nın رحمة الله عليه Gazâlî'nin رحمة الله عليه el-Vasît'ine yazdığı büyük şerh. :: el-Matlabü'l-Âlî
+İbnü'r-Rif'a'nın رحمة الله عليه et-Tenbîh'e yazdığı şerh. :: Kifâyetü'n-Nebîh
+İsnevî'nin رحمة الله عليه Râfiî ile Nevevî'nin رحمة الله عليهما eserlerindeki hataları gösteren kitabı. :: el-Mühimmât
+Nevevî'nin رحمة الله عليه Minhâc'ının özetlediği, Râfiî'nin رحمة الله عليه kısa kitabı. :: el-Muharrer
+Şâfiî âlim Saîd Bâ'işn رحمة الله عليه, el-Mukaddimetü'l-Hadramiyye'ye bu şerhi yazdı. :: Büşra'l-Kerîm
+Hadramutlu Şâfiî âlim, el-Mukaddimetü'l-Hadramiyye'nin müellifi. :: Abdullah Bâfadl رحمة الله عليه
+Tâceddin es-Sübkî'nin رحمة الله عليه, Mahallî'nin رحمة الله عليه şerh ettiği kısa usûl-i fıkıh kitabı. :: Cem'u'l-Cevâmi'
+İmam Şâfiî'ye رحمة الله عليه Mekke-i Mükerreme'de hadis okutan, İmam Ahmed'in رحمة الله عليه de hocası olan âlim. :: Süfyân b. Uyeyne رحمة الله عليه
+İmam Nevevî'nin رحمة الله عليه yarım kalan el-Mecmû'unu kısmen bu âlim tamamladı. :: Takıyyüddin es-Sübkî رحمة الله عليه

@@ -5,8 +5,9 @@ interface PackFile {
   name: string
   nameAr?: string
   nameUr?: string
+  nameTr?: string
   respect?: boolean
-  levels: { q: string; a: string; qAr?: string; aAr?: string; qUr?: string; aUr?: string; kind?: 'H' | 'D' | 'F'; src?: string; img?: string; credit?: string; sch?: string; qk?: string }[][]
+  levels: { q: string; a: string; qAr?: string; aAr?: string; qUr?: string; aUr?: string; qTr?: string; aTr?: string; kind?: 'H' | 'D' | 'F'; src?: string; img?: string; credit?: string; sch?: string; qk?: string }[][]
   modes?: Partial<Record<ItemMode, ModeItem[]>>
 }
 
@@ -22,6 +23,7 @@ export function packToCategory(p: PackFile): Category {
     name: p.name,
     nameAr: p.nameAr,
     ...(p.nameUr ? { nameUr: p.nameUr } : {}),
+    ...(p.nameTr ? { nameTr: p.nameTr } : {}),
     builtIn: true,
     ...(p.respect ? { respect: true } : {}),
     levels: p.levels.map((lvl, li) => lvl.map(({ qk, ...x }, qi): Question => ({ id: `${p.id}-${li}-${qk ?? qi}`, ...x }))),
@@ -60,12 +62,15 @@ export interface Night {
   name: string
   nameAr?: string
   nameUr?: string
+  nameTr?: string
   about: string
   aboutAr?: string
   aboutUr?: string
+  aboutTr?: string
   cats: string[]
   teams?: string[]
   teamsAr?: string[]
+  teamsTr?: string[]
   /** An honorific sign shown in place of an icon (Blessed Mawlid Night shows ﷺ). */
   sign?: string
   /** A school night plays by this school of fiqh (h Hanafi, m Maliki, s Shafi'i, b Hanbali). */

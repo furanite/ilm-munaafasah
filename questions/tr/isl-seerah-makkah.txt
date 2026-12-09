@@ -1,0 +1,139 @@
+# Turkish for isl-seerah-makkah.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Siyer-i Nebî: Mekke dönemi
+## 100
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ doğduğu şehir. :: Mekke-i Mükerreme
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ doğduğu yıl bu adla bilinir. :: Fil Yılı
+En meşhur görüşe göre Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ doğduğu ay. :: Rebîülevvel
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ, O ﷺ doğmadan önce vefat eden babası. :: Abdullah b. Abdülmuttalib
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ annesi. :: Âmine binti Vehb
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ çölde süt annesi. :: Hz. Halîme es-Sa'diyye ﵂
+Annesi vefat ettikten sonra Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ bakan dedesi. :: Abdülmuttalib
+Sevgilimiz ve Efendimiz Hz. Muhammed'i ﷺ büyütüp koruyan amcası. :: Ebû Tâlib
+Mekkelilerin, dürüstlüğü sebebiyle Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ verdiği unvan. :: el-Emîn (Güvenilir)
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ ilk hanımı, asil bir tüccar kadın. :: Hz. Hatice binti Huveylid ﵂
+İlk vahyin geldiği yaş. :: 40
+Müslüman olan ilk erkek (hür yetişkin erkek). :: Hz. Ebû Bekir es-Sıddîk ﵁
+Müslüman olan ilk çocuk. :: Hz. Ali b. Ebû Tâlib ﵁
+Müslüman olan ilk kadın. :: Hz. Hatice ﵂
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ kabilesi. :: Kureyş
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ Kureyş içindeki boyu. :: Hâşimoğulları
+Mekke'de imanı yüzünden işkence gören ilk müezzin. :: Hz. Bilâl b. Rebâh ﵁
+Mekke'den Kudüs'e yapılan gece yolculuğu. :: İsrâ
+Göklere yükseliş. :: Mi'rac
+Medine'ye göç. :: Hicret
+İlk vahyi getiren melek ﵇. :: Hz. Cebrail ﵇
+Kur'ân-ı Kerîm'in ilk inen kelimesi. :: İkra' (Oku)
+İlk âyetleri ilk vahiy olan sûre. :: Alak sûresi
+Kur'ân-ı Kerîm'in inmeye başladığı ay. :: Ramazan
+Kur'ân'da adıyla kınanan, Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ amcası. :: Ebû Leheb
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ en küçük kızı. :: Hz. Fâtımatü'z-Zehrâ ﵂
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, babasını doğumundan önce kaybettiği için böyle büyüdü (Duhâ 93:6). :: Yetim
+Mi'racda namazlar elli vakitten bu sayıya indirildi. :: 5
+## 200
+Yaygın tahmine göre Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ bu yılda doğdu. :: h. ö. 53 (m. 570)
+Annesi vefat ettiğinde Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ bu yaştaydı. :: 6
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ annesinin Medine dönüşü yolda vefat ettiği yer. :: Ebvâ
+Dedesi Abdülmuttalib vefat ettiğinde Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ bu yaştaydı. :: 8
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ gençliğinde bunları güderek çalıştı. :: Koyun
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Hz. Hatice ﵂ ile evlendiğinde bu yaştaydı. :: 25
+Hz. Hatice'nin ﵂ ticaret kervanında Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ ile Şam'a giden hizmetkârı. :: Meysere
+Hz. Hatice'nin ﵂ amcasının oğlu olan, gelen vahyin Hz. Musa'ya ﵇ gelenle aynı olduğunu söyleyen Hıristiyan âlim (mealen). :: Varaka b. Nevfel
+Vahyin kesilmesinden sonra Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ "Beni örtün" dedi (mealen) ve bu sûre indi. :: Müddessir sûresi
+Yaklaşık bu kadar yıl İslâm'a davet gizli yapıldı. :: 3
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ Kureyş'i açıktan davet ettiği tepe. :: Safâ
+İlk Müslümanların gizlice toplandığı Mekke'deki ev. :: Dârü'l-Erkam
+Ammâr b. Yâsir'in ﵁ annesi, İslâm'ın ilk şehidi. :: Hz. Sümeyye ﵂
+İlk Müslümanların hicret ettiği ülke. :: Habeşistan
+Onları koruyan, adaletli Hıristiyan Habeş kralı. :: Necâşî (Ashame), sonradan Müslüman oldu
+Necâşî'nin huzurunda Müslümanlar adına konuşan sahâbî. :: Hz. Ca'fer b. Ebû Tâlib ﵁
+Hz. Ca'fer'in ﵁ Necâşî'ye okuduğu sûre. :: Meryem sûresi
+Hâşimoğullarına uygulanan boykot yaklaşık bu kadar yıl sürdü. :: 3
+Hâşimoğullarının kuşatıldığı vadi. :: Şi'b-i Ebî Tâlib
+"Hüzün Yılı" bu ikisinin kaybından dolayı bu adı almıştır. :: Hz. Hatice ﵂ ve Ebû Tâlib
+Kur'ân'da "odun hamalı" diye anılan Ebû Leheb'in karısı. :: Ümmü Cemîl (Ervâ binti Harb)
+Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ ailesini davet etmesini emreden "En yakın akrabanı uyar" (meali) âyeti bu sûrededir. :: Şuarâ sûresi (26:214)
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ bir zamanlar evlat edindiği, ilk Müslümanlardan olan azatlı. :: Hz. Zeyd b. Hârise ﵁
+Kocası Hz. Osman ﵁ ile Habeşistan'a giden, Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ kızı. :: Hz. Rukiyye ﵂
+Tâif'in kabilesi. :: Sakîf
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ ile Tâif'e giden sahâbî. :: Hz. Zeyd b. Hârise ﵁
+Mi'racda görülen Sidre ağacını anlatan sûre. :: Necm sûresi
+Mi'racda görülen, "en son sınırdaki" ağaç (meali). :: Sidretü'l-Müntehâ
+İsrâ'yı hemen tasdik edip "es-Sıddîk" unvanını alan sahâbî. :: Hz. Ebû Bekir ﵁
+Hicret gecesi Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ yatağında yatan sahâbî. :: Hz. Ali b. Ebû Tâlib ﵁
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ ile Hz. Ebû Bekir'in ﵁ üç gece saklandığı mağara. :: Sevr Mağarası
+İslâm'da inşa edilen ilk mescid. :: Kubâ Mescidi
+Hicret bu yılda gerçekleşti. :: h. 1 (m. 622)
+Hz. Bilâl'i ﵁ satın alarak azat eden sahâbî. :: Hz. Ebû Bekir ﵁
+Hz. Ömer'den ﵁ kısa süre önce Müslüman olan ve "Allah'ın Arslanı" denen, Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ amcası. :: Hz. Hamza b. Abdülmuttalib ﵁
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ İsrâ gecesi bu mescidde mübarek peygamberlere ﵈ namaz kıldırdı. :: Mescid-i Aksâ
+Kâbe yeniden inşa edilirken Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ bu taşın yerine konması konusundaki anlaşmazlığı çözdü. :: Hacerü'l-Esved
+Hicreti İslâmî takvimin başlangıcı yapan halife. :: Hz. Ömer b. Hattâb ﵁
+## 300
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ halkını davet etmek için gidip taşlandığı şehir. :: Tâif
+Tâif'te Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ üzüm ikram eden Ninovalı Hıristiyan genç. :: Addâs
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ İsrâ'da bindiği binek. :: Burak
+Mi'racda Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ namazların azaltılmasını istemesini tavsiye eden mübarek peygamber ﵇. :: Hz. Musa ﵇
+Birinci Akabe biatini Yesribli bu kadar kişi yaptı. :: 12
+Birinci biatten sonra Yesriblilere dini öğretmek için gönderilen sahâbî. :: Hz. Mus'ab b. Umeyr ﵁
+İkinci Akabe biatini yaklaşık bu kadar erkek ve iki kadın yaptı. :: 73
+Yesrib'in iki kabilesi. :: Evs ve Hazrec
+Kureyş'in Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ karşı tuzak kurmak için toplandığı ev. :: Dârü'n-Nedve
+"Üzülme, Allah bizimle beraberdir" (meali) âyeti bu sûrededir. :: Tevbe sûresi (9:40)
+Hz. Ebû Bekir'in ﵁ "Zâtü'n-nitâkayn" (iki kuşaklı) denen kızı. :: Hz. Esmâ binti Ebû Bekir ﵂
+Hicret yolculuğu için tutulan kılavuz. :: Abdullah b. Uraykıt
+Hicrette Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ ile Hz. Ebû Bekir'i ﵁ takip eden ve atının ayakları kuma gömülen süvari. :: Hz. Sürâka b. Mâlik ﵁
+Vahyin kesilmesinden sonra inen sûre: "Rabbin seni terk etmedi" (meali). :: Duhâ sûresi
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ davetinden vazgeçerse mal ve hükümdarlık teklif eden, cevap olarak Fussılet sûresini dinleyen Kureyşli yaşlı. :: Utbe b. Rebîa
+Kureyş bir mucize istedi ve bu ikiye yarıldı (Kamer 54:1). :: Ay
+Kureyş, Yesrib hahamlarının tavsiyesiyle mağara gençlerini, Zülkarneyn'i ve bunu sordu. :: Ruh
+Ashâb-ı Kehf kıssasıyla cevap veren sûre. :: Kehf sûresi
+Tâif dönüşünde Nahle'de bunlardan bir grup Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ okuduğu Kur'ân'ı dinledi. :: Cinler
+İbn İshak'a رحمة الله عليه göre Abdullah b. Mes'ûd'un ﵁ Kâbe'nin yanında yüksek sesle okuduğu sûre. :: Rahmân sûresi
+## 400
+Hz. Bilâl'e ﵁ kızgın kumlar üzerinde işkence eden efendisi. :: Ümeyye b. Halef
+Hz. Bilâl'in ﵁ işkence altında tekrarladığı söz. :: Ehad, ehad (Bir, Bir)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ İslâm'ın iki kişiden biriyle güçlenmesi için dua etti: Hz. Ömer b. Hattâb ﵁ veya bu kişi. :: Amr b. Hişâm (Ebû Cehil)
+Hz. Ömer ﵁ kız kardeşinin evinde bu sûreyi duyduktan sonra Müslüman oldu. :: Tâhâ sûresi
+Kur'ân'ın güzelliğini itiraf ettikten sonra ona sihir diyen ve Müddessir sûresinin hakkında bahsettiği Kureyş lideri. :: Velîd b. Mugîre
+Müslümanları Habeşistan'dan geri getirmek için gönderilen, sonradan sahâbî olan Kureyş elçisi. :: Hz. Amr b. Âs ﵁
+Habeşistan'a hicret peygamberliğin bu yılında oldu. :: 5. yıl
+Boykot belgesini Allah'ın adı hariç bunlar yedi. :: Termitler (arza)
+Tâif'ten sonra Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ Mekke'ye yeniden girmesi için himaye veren Mekke reisi. :: Mut'im b. Adî
+Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ dağlar meleğinin ﵇ Tâif halkını ezmesi teklif edildi; O ﷺ bunun yerine bunu umdu. :: Onların neslinden Allah'a ibadet edenler çıkmasını
+Mi'racda Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ süt ve şarap sunuldu, O ﷺ bunu seçti. :: Süt
+Savaş biati içermediği için Birinci Akabe biatine bu ad da verilir. :: Bey'atü'n-Nisâ
+Yaygın görüşe göre Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ Kubâ'ya haftanın bu gününde ulaştı. :: Pazartesi
+Her gece Sevr Mağarası'na haber getiren, Hz. Ebû Bekir'in ﵁ oğlu. :: Abdullah b. Ebû Bekir (رِضْوَانُ اللَّهِ عَلَيْهِمَا)
+İzlerini gizlemek için koyun otlatan, Hz. Ebû Bekir'in ﵁ azatlısı. :: Hz. Âmir b. Füheyre ﵁
+Kureyş'in Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ ile Hz. Ebû Bekir'i ﵁ yakalamak için koyduğu ödül. :: Her biri için 100 deve
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ secdedeyken sırtına deve işkembesi koyan Kureyşli. :: Ukbe b. Ebû Muayt
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ secdedeyken Onun ﷺ sırtından deve işkembesini kaldıran kızı. :: Hz. Fâtıma ﵂
+Yesrib'de Mus'ab b. Umeyr'i ﵁ misafir eden Ensârî. :: Hz. Es'ad b. Zürâre ﵁
+Mus'ab ﵁ vasıtasıyla Müslüman olup boyu Abdüleşheloğullarını da İslâm'a getiren Evs reisi. :: Hz. Sa'd b. Muâz ﵁
+Kureyş, Sevgilimiz ve Efendimiz Hz. Muhammed'i ﷺ öldürmek için her boydan bir genç seçti; böylece bu boy intikam alamayacaktı. :: Hâşimoğulları (Abdümenâfoğulları)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ hicret gecesi evinden çıkarken bu sûreden okuyarak dışarıdaki adamlara toprak serpti. :: Yâsîn sûresi (36:9)
+Müslümanlığını Kâbe'de yüksek sesle ilan edip bu yüzden dövülen Gıfârlı sahâbî. :: Hz. Ebû Zer el-Gıfârî ﵁
+## 500
+Sonradan İbn Hişâm'ın رحمة الله عليه düzenlediği, en eski büyük siyer eseri es-Sîre'yi yazan âlim. :: İbn İshak رحمة الله عليه
+İbn Hişâm رحمة الله عليه bu yılda vefat etti. :: h. 218 (m. 833) (213 diyenler de var)
+Süheylî'nin رحمة الله عليه İbn Hişâm'ın Sîre'sine yazdığı Endülüslü şerh. :: er-Ravzü'l-Ünüf
+Kadı İyâz'ın رحمة الله عليه Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ hakları ve vasıfları üzerine kitabı. :: eş-Şifâ
+Halebî'nin رحمة الله عليه Osmanlı topraklarında çok okunan Siyer-i Nebî eseri. :: es-Sîretü'l-Halebiyye
+Kastallânî'nin رحمة الله عليه Siyer-i Nebî ve Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ faziletleri üzerine kitabı. :: el-Mevâhibü'l-Ledünniyye
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ çocukken Onda ﷺ peygamberlik alametlerini tanıyan Busralı Hıristiyan rahip. :: Bahîrâ
+Mekke'de mazluma yardım için yapılan, Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ de katıldığı fazilet antlaşması. :: Hılfü'l-Fudûl
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ Hacerü'l-Esved anlaşmazlığını, her boyun kaldırabilmesi için taşı bunun üzerine koyarak çözdü. :: Bir örtü (hırka)
+Kureyş Kâbe'yi yeniden inşa ettiğinde Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ yaşı. :: 35
+Şakk-ı sadr (göğsün yarılması) ilk olarak Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ bu süt annenin yanındayken oldu. :: Hz. Halîme es-Sa'diyye ﵂
+İbn İshak'a رحمة الله عليه göre Mekke'de Kur'ân'ı açıktan yüksek sesle okuyan ilk Müslüman. :: Hz. Abdullah b. Mes'ûd ﵁
+Birinci biatten bir yıl önce altı adamı Akabe'de Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ ile görüşen Medineli kabile. :: Hazrec
+İbn İshak'ın رحمة الله عليه rivayetine göre İkinci Akabe biatinde ilk el veren Ensâr lideri. :: Hz. Berâ b. Ma'rûr ﵁
+İkinci biatte seçilen temsilci (nakîb) sayısı. :: 12
+Hicretten kısa süre sonra Müslüman olan Medineli Yahudi âlimi. :: Hz. Abdullah b. Selâm ﵁
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ Medine'de ilk misafir olduğu sahâbî. :: Hz. Ebû Eyyûb el-Ensârî ﵁
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ, Onun ﷺ kalacağı yeri seçen devesi. :: Kasvâ
+Ebû Tâlib'in Sevgilimiz ve Efendimiz Hz. Muhammed'i ﷺ savunduğu, kafiye harfinden adını alan uzun şiiri. :: Lâmiyye
+Hâşimoğullarına yapılan boykotu sona erdirme çabasına öncülük eden Kureyşli. :: Hişâm b. Amr
+Kulaklarını pamukla tıkayan, sonra Kur'ân'ı duyup Müslüman olan Devs reisi. :: Hz. Tufeyl b. Amr ed-Devsî ﵁
+İbn İshak'ın رحمة الله عليه rivayetine göre İkinci Akabe biatine Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ ile birlikte gelen amcası. :: Hz. Abbas b. Abdülmuttalib ﵁
+İbn İshak رحمة الله عليه yaklaşık bu yılda vefat etti. :: h. 150 civarı (m. 767) (rivayetler 150 ile 153 arası)

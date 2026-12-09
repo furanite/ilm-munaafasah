@@ -1,0 +1,133 @@
+# Turkish for isl-school-hanafi.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Hanefî Mezhebi
+## 100
+Mezhebine Hanefî mezhebi denilen imam. :: İmam-ı Âzam Ebû Hanîfe رحمة الله عليه
+İmam-ı Âzam Ebû Hanîfe'nin رحمة الله عليه asıl adı. :: Nu'mân b. Sâbit رحمة الله عليه
+İmam-ı Âzam Ebû Hanîfe'nin رحمة الله عليه yaşayıp ders verdiği Irak şehri. :: Kûfe
+"İmam-ı Âzam" (en büyük imam) unvanı bu mezhep kurucusuna verilir. :: İmam-ı Âzam Ebû Hanîfe رحمة الله عليه
+Ebû Hanîfe'nin رحمة الله عليه "İmâmeyn" (Sâhibeyn) diye anılan iki büyük talebesi. :: İmam Ebû Yûsuf ve İmam Muhammed eş-Şeybânî رحمة الله عليهما
+Başkenti İstanbul olan ve mahkemeleri asırlarca Hanefî mezhebine göre hüküm veren büyük devlet. :: Osmanlı Devleti
+Kudûrî'nin رحمة الله عليه, kısaca "el-Kitâb" diye anılan Hanefî eseri. :: Muhtasarü'l-Kudûrî
+Hanefî mezhebinde yatsıdan sonra kılınan bu gece namazı sadece sünnet değil, vâcibtir. :: Vitir
+Hanefî mezhebinde cemaatle kılarken imamın arkasındaki kişi bunu okumaz. :: Fâtiha (hiçbir kıraat)
+Hanefî mezhebinde namazda eller sadece bu anda kaldırılır. :: İftitah tekbiri (tekbîr-i iftitâh)
+Başkenti Ankara olan bu ülkedeki Müslümanların çoğu Hanefî mezhebine uyar. :: Türkiye
+Başkenti İslâmâbâd olan bu ülkedeki Müslümanların çoğu Hanefî mezhebine uyar. :: Pakistan
+Başkenti Kâbil olan bu ülkedeki Müslümanların çoğu Hanefî mezhebine uyar. :: Afganistan
+Hanefî mezhebinde abdestin farzlarının sayısı. :: 4
+Hanefî mezhebinde gusülün farzlarının sayısı: ağza su vermek, buruna su vermek ve bütün bedeni yıkamak. :: 3
+Hanefî mezhebinde teravih bu kadar rekâttır. :: 20
+Hanefî mezhebinde Fâtiha'dan sonra "Âmin" bu şekilde söylenir. :: Gizlice (sessizce)
+Hanefî mezhebinde erkekler kıyamda ellerini bu noktaya bağlar. :: Göbeğin altına
+Başkenti Dakka olan bu ülkedeki Müslümanların çoğu Hanefî mezhebine uyar. :: Bangladeş
+Başkenti Taşkent olan bu ülkedeki Müslümanların çoğu Hanefî mezhebine uyar. :: Özbekistan
+Başkenti Saraybosna olan bu ülkedeki Müslümanların çoğu Hanefî mezhebine uyar. :: Bosna-Hersek
+## 200
+İmam-ı Âzam Ebû Hanîfe رحمة الله عليه bu yıl doğdu. :: h. 80 (m. 699)
+İmam-ı Âzam Ebû Hanîfe رحمة الله عليه bu şehirde vefat etti. :: Bağdat
+İmam-ı Âzam Ebû Hanîfe رحمة الله عليه bu yıl vefat etti. :: h. 150 (m. 767)
+İmam-ı Âzam Ebû Hanîfe'nin رحمة الله عليه Kûfe'de yaklaşık on sekiz yıl fıkıh okuduğu hocası. :: Hammâd b. Ebû Süleyman رحمة الله عليه
+Hârûnürreşîd رحمة الله عليه döneminde kadılkudât (baş kadı) olan, Ebû Hanîfe'nin رحمة الله عليه talebesi. :: İmam Ebû Yûsuf رحمة الله عليه
+İmam Ebû Yûsuf'un رحمة الله عليه Hârûnürreşîd رحمة الله عليه için devlet gelirleri hakkında yazdığı kitap. :: Kitâbü'l-Harâc
+Ebû Yûsuf ve Muhammed'den رحمة الله عليهما sonra Ebû Hanîfe'nin رحمة الله عليه tanınmış üçüncü talebesi. :: Züfer b. Hüzeyl رحمة الله عليه
+Hanefî mezhebinde abdestte başın bu kadarını meshetmek farzdır. :: Başın dörtte biri
+Hanefî mezhebinde kadına dokunmak bunu yapmaz. :: Abdesti bozmaz
+Hanefî mezhebinde bedenden akan kanın abdeste etkisi. :: Abdesti bozar
+Hanefî mezhebinde iki bayram namazının hükmü. :: Vâcib
+Hanefî mezhebinde yolcunun öğle, ikindi ve yatsıyı iki rekât kılması sadece caiz değil, budur. :: Vâcib (asıl olan kısaltmaktır)
+Hanefî mezhebinde buğdaydan verilen fıtır sadakasının miktarı. :: Yarım sâ'
+Hanefî mezhebinde yolcu en az bu uzunluktaki bir yolculukta namazı kısaltır. :: Orta yürüyüşle üç günlük yol
+İmam-ı Âzam Ebû Hanîfe رحمة الله عليه, bu Abbâsî halifesinin teklif ettiği kadılık görevini reddetti. :: Ebû Ca'fer el-Mansûr رحمة الله عليه
+Hanefî mezhebinde iftitah tekbirinden sonraki duanın başlangıç sözleri. :: Sübhânekellâhümme ve bi-hamdik
+Hanefî mezhebinde erkekler namazın her iki oturuşunda bu şekilde oturur. :: İftirâş (sol ayak üzerine, sağ ayak dik)
+Hanefî mezhebinde kametin her cümlesi, ezan gibi bu kadar söylenir. :: İki kez
+Hanefî mezhebinde vitir vâcib olduğu için, kılınamayan vitir namazının hükmü. :: Kazâ edilmesi gerekir
+Hanefî mezhebinde nisaba sahip mukim kişi için Kurban Bayramı'nda kurban kesmenin hükmü. :: Vâcib
+İmam-ı Âzam Ebû Hanîfe'den رحمة الله عليه ders alan, hadîs, cihad ve zühdüyle meşhur Mervli âlim. :: Abdullah b. Mübârek رحمة الله عليه
+İmam-ı Âzam Ebû Hanîfe'nin رحمة الله عليه görüşüne göre cuma için imamdan başka en az bu kadar erkek gerekir. :: 3
+Hanefî mezhebinde öğle gibi gizli okunan namazda imam okurken arkasındaki kişi bunu yapar. :: Susar (okumaz)
+Hanefî mezhebinde en az mehir miktarı. :: 10 dirhem
+Hanefî mezhebinde kadının taktığı altın ziynet eşyasına yine de bu düşer. :: Zekât
+Hanefî mezhebinde deniz hayvanlarından sadece bu türü yemek helaldir. :: Balık
+Hanefî mezhebinde vitir tek selâmla bu kadar rekâttır. :: 3
+Hanefî mezhebinde öğlenin ilk sünneti tek selâmla bu kadar rekâttır. :: 4
+Hanefî mezhebinde namazın bir vâcibini unutarak terk etmek bununla telafi edilir. :: Sehiv secdesi
+Hanefîlerin itikadda mezhebine uyduğu Semerkantlı Hanefî imam. :: İmam Ebû Mansûr el-Mâtürîdî رحمة الله عليه
+Hanefî âlimi Tahâvî'nin رحمة الله عليه yazdığı kısa akaid metni. :: el-Akîdetü't-Tahâviyye
+## 300
+Hanefî eseri el-Hidâye'yi yazan âlim. :: Burhâneddin el-Merğînânî رحمة الله عليه
+İmam Muhammed eş-Şeybânî'nin رحمة الله عليه mezhebin temel rivayetlerini taşıyan altı kitabına bu ad verilir. :: Zâhirü'r-rivâye
+Hâşiyesi Reddü'l-Muhtâr, mezhepte fetvanın temel kaynağı olan Dımaşklı Hanefî âlim. :: İbn Âbidîn رحمة الله عليه
+İbn Âbidîn'in رحمة الله عليه Reddü'l-Muhtâr hâşiyesi, Haskefî'nin رحمة الله عليه bu kitabını şerheder. :: ed-Dürrü'l-Muhtâr
+Hindistan'da Bâbürlü hükümdarı Evrengzîb رحمة الله عليه döneminde derlenen Hanefî fetva mecmuası. :: el-Fetâva'l-Hindiyye (el-Fetâva'l-Âlemgîriyye)
+Hanefî mezhebinde abdestte niyetin hükmü. :: Sünnet (şart değil)
+Hanefî mezhebinde rükû ve secdeli bir namazda sesli gülmek abdeste bunu yapar. :: Bozar (namazı da bozar)
+Hanefî mezhebinde namazda Fâtiha okumanın farzdan aşağı olan hükmü. :: Vâcib
+Hanefî mezhebinde kunut, bütün yıl boyunca bu namazda rükûdan önce okunur. :: Vitir
+Hanefî mezhebinde sehiv secdesi bu noktada yapılır. :: Bir selâmdan sonra
+Hanefî mezhebinde her bayram rekâtındaki zâid tekbirlerin sayısı. :: 3
+Hanefî mezhebinde fıtır sadakası yiyecek yerine bu şekilde verilebilir. :: Parayla (kıymeti)
+Hanefî mezhebinde hayzın en kısa süresi. :: 3 gün
+Hanefî mezhebinde hayzın en uzun süresi. :: 10 gün
+Hanefî mezhebinde namazda okunan teşehhüd, bu sahâbînin öğrettiği teşehhüddür. :: Hz. Abdullah b. Mes'ûd ﵁
+Hanefî mezhebinde zengin olsa bile bu kişinin malına zekât düşmez. :: Çocuk (veya akıl hastası)
+Hanefî mezhebinde hür kadın namazda yüzü, elleri ve bunlar dışında bütün bedenini örter. :: Ayakları
+Hanefî mezhebinde vitirde genellikle okunan kunut duası bu sözlerle başlar. :: Allâhümme innâ nesteînüke
+Hanefî mezhebinde vitir kunutundan önce bu yapılır. :: Tekbir alınır ve eller kaldırılır
+İmam Muhammed eş-Şeybânî'nin رحمة الله عليه es-Siyerü'l-Kebîr kitabı bu konuyu ele alır. :: Savaş ve barışta devletler arası ilişkiler (siyer)
+el-Hidâye, Merğînânî'nin رحمة الله عليه kendi kısa kitabına yazdığı şerhtir; bu kitap. :: Bidâyetü'l-Mübtedî
+Zeylaî رحمة الله عليه Tebyînü'l-Hakâik'i bu metne şerh olarak yazdı. :: Kenzü'd-Dekâik
+İbn Nüceym رحمة الله عليه el-Bahrü'r-Râik'i bu metne şerh olarak yazdı. :: Kenzü'd-Dekâik
+İmam-ı Âzam Ebû Hanîfe رحمة الله عليه geçimini bu ticaretle sağladı. :: Kumaş (ipek ve haz) ticareti
+Şürünbülâlî'nin رحمة الله عليه, talebelerin çoğu zaman ilk okuduğu kısa Hanefî fıkıh kitabı. :: Nûru'l-Îzâh
+İmam-ı Âzam Ebû Hanîfe رحمة الله عليه bu sahâbîyi gördüğü için tâbiînden رحمة الله عليهم sayılır. :: Hz. Enes b. Mâlik ﵁
+İmam-ı Âzam Ebû Hanîfe'ye رحمة الله عليه nispet edilen kısa akaid kitabı. :: el-Fıkhu'l-Ekber
+Hanefî mezhebinde farz ile sünnet arasında bulunan, içinde bir miktar şüphe olan delille sabit hüküm. :: Vâcib
+Hanefî âlimi Tahâvî رحمة الله عليه bu ülkedendi. :: Mısır
+Açık bir nas aksini söylemedikçe hükmün halkın âdetine göre olabileceği Hanefî ilkesi bu kaynağa dayanır. :: Örf (âdet)
+## 400
+Hanefî mezhebinde Ebû Hanîfe'nin رحمة الله عليه görüşüne göre ikindi vakti, bir cismin gölgesi bu uzunluğa ulaşınca girer. :: Kendi boyunun iki katı (fey-i zevâl hariç)
+Hanefî mezhebinde iki namazı bir vakitte birleştirmek sadece hacda bu iki yerde caizdir. :: Arafat ve Müzdelife
+Hanefî mezhebinde cuma sadece bu tür yerde kılınır. :: Şehir veya kasaba (mısır)
+Hanefî mezhebinde akıllı ve ergen bir kadın, velisi olmadan bunu kendisi yapabilir. :: Kendi nikâhını kıyabilir
+Hanefî mezhebinde Ebû Hanîfe'nin رحمة الله عليه görüşüne göre namazda kıraatin sahih olması için gereken en az miktar. :: Bir âyet
+Hanefî mezhebinde sabah namazını bu vakitte kılmak daha faziletlidir. :: Ortalık aydınlanınca (isfâr)
+Kenzü'd-Dekâik'i yazan Hanefî âlim. :: Ebü'l-Berekât en-Nesefî رحمة الله عليه
+Hanefî âlimi İbnü'l-Hümâm رحمة الله عليه el-Hidâye'ye bu şerhi yazdı. :: Fethu'l-Kadîr
+Serahsî'nin رحمة الله عليه hapishanede yazdırdığı otuz ciltlik Hanefî eseri. :: el-Mebsût
+Kâsânî'nin رحمة الله عليه hükümleri açık bir düzenle sıralamasıyla tanınan Hanefî eseri. :: Bedâiu's-Sanâi'
+Fıkıh kaideleri kitabı el-Eşbâh ve'n-Nezâir'i yazan Mısırlı Hanefî âlim. :: İbn Nüceym رحمة الله عليه
+Hanefî mezhebinde sürekli kanaması olan gibi özür sahibinin abdesti bu anda sona erer. :: Namaz vakti çıkınca
+Abdülganî el-Meydânî رحمة الله عليه el-Lübâb'ı bu Hanefî kitabına şerh olarak yazdı. :: Muhtasarü'l-Kudûrî
+h. 1293 (m. 1876) yılında tamamlanan, Hanefî fıkhına dayanan Osmanlı medenî kanunu. :: Mecelle-i Ahkâm-ı Adliyye (Mecelle)
+Fahreddin Kâdîhan'ın رحمة الله عليه Hanefî fetva mecmuası. :: Fetâvâ-yı Kâdîhan
+İbn Âbidîn'in رحمة الله عليه fetva verme usulü hakkındaki şerhli manzumesi. :: Ukûdü Resmi'l-Müftî
+İbn Âbidîn'in رحمة الله عليه örfün hükümleri nasıl şekillendirdiğine dair risalesi. :: Neşrü'l-Arf
+Hanefî mezhebinde dört rekâtlı namazdaki ilk oturuşun hükmü. :: Vâcib
+Hanefî mezhebinde namazı "es-selâm" lafzıyla bitirmenin hükmü. :: Vâcib (farz değil)
+İmam Muhammed eş-Şeybânî'nin رحمة الله عليه el-Asl kitabı bu adla da bilinir. :: el-Mebsût
+İbn Âbidîn'in رحمة الله عليه el-Bahrü'r-Râik üzerine yazdığı hâşiyenin adı. :: Minhatü'l-Hâlik
+Usûl-i fıkıhta çoğu zaman ilk okunan, Şâşlı müellifinin adını taşıyan kısa Hanefî metni. :: Usûlü'ş-Şâşî
+Tenbîhü'l-Gâfilîn'i yazan, "İmâmü'l-Hüdâ" diye anılan Semerkantlı Hanefî âlim. :: Ebü'l-Leys es-Semerkandî رحمة الله عليه
+Hanefî eseri el-İhtiyâr, müellifinin kendi kısa metnine yazdığı şerhtir; bu metin. :: el-Muhtâr (İbn Mevdûd el-Mevsılî)
+Haskefî'nin رحمة الله عليه ed-Dürrü'l-Muhtâr'ı, Timurtâşî'nin رحمة الله عليه bu metnini açıklar. :: Tenvîrü'l-Ebsâr
+## 500
+Genel bir kıyası daha kuvvetli bir delil için terk etmek olan ve Hanefî mezhebiyle yakından ilişkili olan bu akıl yürütme yöntemi. :: İstihsân
+Hanefî mezhebinde bu âlimin Merâki'l-Felâh üzerine hâşiyesi ibadetlerde temel bir kaynaktır. :: Tahtâvî رحمة الله عليه
+Merâki'l-Felâh, Şürünbülâlî'nin رحمة الله عليه bu kısa metnine kendi yazdığı şerhtir. :: Nûru'l-Îzâh
+Osmanlı kadılarının çokça kullandığı Hanefî eseri Mülteka'l-Ebhur'u yazan âlim. :: İbrahim el-Halebî رحمة الله عليه
+Hanefî mezhebinde "zâhirü'r-rivâye" rivayetlerini el-Kâfî adlı tek kitapta toplayan âlim. :: Hâkim eş-Şehîd رحمة الله عليه
+Hanefî mezhebinde kaza namazları bu sayıya ulaşıncaya kadar vakit namazıyla aralarında tertibe uymak gerekir. :: 6
+Hanefî kitaplarında "Şeyhayn" (iki şeyh) bu ikisini ifade eder. :: İmam-ı Âzam Ebû Hanîfe ve İmam Ebû Yûsuf رحمة الله عليهما
+Hanefî kitaplarında "Tarafeyn" (iki uç) bu ikisini ifade eder. :: İmam-ı Âzam Ebû Hanîfe ve İmam Muhammed رحمة الله عليهما
+Fahrü'l-İslâm'ın رحمة الله عليه, Keşfü'l-Esrâr'da şerhedilen Hanefî usûl kitabı. :: Usûlü'l-Pezdevî
+el-Menâr adlı Hanefî usûl-i fıkıh metnini yazan âlim. :: Ebü'l-Berekât en-Nesefî رحمة الله عليه
+Kâsânî رحمة الله عليه Bedâiu's-Sanâi'i hocasının bu kitabına şerh olarak yazdı. :: Tuhfetü'l-Fukahâ (Alâeddin es-Semerkandî)
+Meşhur rivayete göre Kâsânî'nin رحمة الله عليه Bedâiu's-Sanâi' şerhi, hocasının fakîhe kızı Fâtıma es-Semerkandiyye رحمة الله عليها ile evlenirken bu oldu. :: Onun mehri
+el-Hidâye müellifi Merğînânî رحمة الله عليه, Orta Asya'daki bu vadide bulunan Merğînân'dandı. :: Fergana
+Kenzü'd-Dekâik, Ebü'l-Berekât en-Nesefî'nin رحمة الله عليه kendi uzun kitabının özetidir; bu kitap. :: el-Vâfî
+Osmanlı şeyhülislâmı Molla Hüsrev رحمة الله عليه bu Hanefî eserini şerhiyle birlikte yazdı. :: Dürerü'l-Hükkâm Şerhu Gureri'l-Ahkâm
+Kadızâde رحمة الله عليه, İbnü'l-Hümâm'ın رحمة الله عليه yarım kalan Fethu'l-Kadîr'ini bu adla tamamladı. :: Netâicü'l-Efkâr
+İmam-ı Âzam Ebû Hanîfe'nin رحمة الله عليه talebelerine bıraktığı rivayet edilen kısa nasihat ve akaid risalesi. :: el-Vasiyye
+Hanefî mezhebinde namazın bir vâcibini kasten terk etmek namazı bu hâle getirir. :: Sahih ama eksik olur, iade edilmesi gerekir
+Hanefî âlimi Aliyyü'l-Kārî رحمة الله عليه Mişkâtü'l-Mesâbîh'e bu şerhi yazdı. :: Mirkâtü'l-Mefâtîh

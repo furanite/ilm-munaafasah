@@ -1,0 +1,131 @@
+# Turkish for isl-hadith.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Hadîs kitapları ve râvîleri
+## 100
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ sözlerini, fiillerini ve onayladığı şeyleri bildiren rivayet. :: Hadîs
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ Müslümanların izlediği yolu. :: Sünnet
+İmam Buhârî'nin رحمة الله عليه yazdığı en meşhur hadîs kitabı. :: Sahîh-i Buhârî
+İmam Müslim'in رحمة الله عليه yazdığı, en meşhur ikinci sahîh kitap. :: Sahîh-i Müslim
+İki Sahîh birlikte bu adla anılır. :: Sahîhayn
+Altı temel hadîs kitabının birlikte adı. :: Kütüb-i Sitte
+İmam Nevevî'nin رحمة الله عليه derlediği kırk hadîs kitabı. :: el-Erbaûn en-Neveviyye (Kırk Hadîs)
+Sahîh-i Buhârî'nin ilk hadîsi bu konudadır. :: Niyet (ameller niyetlere göredir)
+En çok hadîs rivayet eden sahâbî. :: Hz. Ebû Hüreyre ﵁
+En çok hadîs rivayet eden mü'minlerin annesi. :: Hz. Âişe ﵂
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, en hayırlınızın bunu öğrenen ve öğreten olduğunu buyurdu (mealen). :: Kur'ân-ı Kerîm
+İslâm, îman ve ihsanı soran meleğin ﵇ hadîsi onun adıyla anılır. :: Hz. Cebrail ﵇
+İmam Mâlik'in رحمة الله عليه hadîs kitabı. :: el-Muvatta'
+Büyük Müsned'i derleyen imam. :: İmam Ahmed b. Hanbel رحمة الله عليه
+"Sâlihlerin Bahçeleri" anlamındaki Riyâzü's-Sâlihîn'i derleyen âlim. :: İmam Nevevî رحمة الله عليه
+Sevgilimiz ve Efendimiz Hz. Muhammed'i ﷺ mü'min olarak görüp mü'min olarak vefat eden kişiye Arapçada verilen ad. :: Sahâbî
+Sahâbeden (رِضْوَانُ اللَّهِ عَلَيْهِمْ) sonraki nesil. :: Tâbiîn رحمة الله عليهم
+Bir hadîsi taşıyan râvîler zinciri. :: İsnad
+İmam Buhârî رحمة الله عليه Orta Asya'daki bu şehirde doğdu. :: Buhara
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Müslümanın, dilinden ve bundan diğer Müslümanların emin olduğu kişi olduğunu buyurdu. :: Eli
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Allah'ın bedenlerinize ve suretlerinize değil, bunlara baktığını buyurdu (mealen). :: Kalplerinize ve amellerinize
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Allah kimin hayrını dilerse onu bunda fakih kılar buyurdu (mealen). :: Din
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, ilim tahsili için yola çıkana Allah'ın buraya giden yolu kolaylaştıracağını buyurdu (mealen). :: Cennet
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ: "Benden ___ bile olsa tebliğ edin" buyurdu (mealen). :: Bir âyet
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, ilim öğrenmenin bu kişiye farz olduğunu buyurdu (mealen). :: Her Müslüman
+Hz. Ebû Hüreyre ﵁ "kedicik babası" anlamındaki künyesini bunu sevmesinden aldı (mealen). :: Küçük bir kedi
+## 200
+İmam Ahmed'in رحمة الله عليه öğrencisi olan ve h. 275 (m. 889) yılında vefat eden es-Sünen sahibi. :: Ebû Dâvûd es-Sicistânî رحمة الله عليه
+Buhârî'nin رحمة الله عليه öğrencisi olan ve h. 279 (m. 892) yılında vefat eden el-Câmi' (es-Sünen) sahibi. :: İmam Tirmizî رحمة الله عليه
+h. 303 (m. 915) yılında vefat eden el-Müctebâ (es-Sünenü's-Suğrâ) sahibi. :: İmam Nesâî رحمة الله عليه
+h. 273 (m. 887) yılında vefat eden Kazvinli es-Sünen sahibi. :: İbn Mâce رحمة الله عليه
+Dört Sünen; Ebû Dâvûd رحمة الله عليه, Tirmizî رحمة الله عليه, Nesâî رحمة الله عليه ve bu âlimin Sünen'leridir. :: İbn Mâce رحمة الله عليه
+İbn Hacer el-Askalânî'nin رحمة الله عليه meşhur Sahîh-i Buhârî şerhi. :: Fethu'l-Bârî
+İmam Nevevî'nin رحمة الله عليه Sahîh-i Müslim şerhi. :: el-Minhâc (Şerhu Sahîhi Müslim)
+İbn Hacer'in رحمة الله عليه ahkâm hadîslerine dair kısa kitabı. :: Bulûğu'l-Merâm
+Yaklaşık on yıl Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ hizmet eden sahâbî. :: Hz. Enes b. Mâlik ﵁
+İkinci halifenin oğlu olan ve sünnete sıkı bağlılığıyla tanınan sahâbî. :: Abdullah b. Ömer (رِضْوَانُ اللَّهِ عَلَيْهِمَا)
+Babası Uhud'da şehid düşen, pek çok hadîs rivayet eden ensardan sahâbî. :: Câbir b. Abdullah (رِضْوَانُ اللَّهِ عَلَيْهِمَا)
+Asıl adı Sa'd b. Mâlik olan, pek çok hadîs rivayet eden ensardan sahâbî. :: Hz. Ebû Saîd el-Hudrî ﵁
+Riyâzü's-Sâlihîn ve el-Erbaûn bu şehirde yazıldı. :: Dımaşk (Şam)
+İmam Buhârî'nin رحمة الله عليه edebe dair kitabı. :: el-Edebü'l-Müfred
+Tirmizî'nin رحمة الله عليه Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ vasıflarına ve ahlâkına dair kitabı. :: eş-Şemâilü'l-Muhammediyye
+Nevevî'nin رحمة الله عليه kırk hadîsi aslında bu kadar hadîs içerir. :: 42
+Sahîh-i Müslim'deki Hz. Cebrail ﵇ hadîsini rivayet eden sahâbî. :: Hz. Ömer b. Hattâb ﵁
+Sahîh-i Buhârî'nin son hadîsi, dile hafif, mîzanda ağır olan bu iki sözü anlatır. :: Sübhânallâhi ve bi-hamdihî, Sübhânallâhi'l-azîm
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ "Helâk edici yedi şeyden sakının" buyurdu; ilk sayılan budur (mealen). :: Şirk (Allah'a ortak koşmak)
+## 300
+"Sizden biri kendisi için istediğini kardeşi için de istemedikçe gerçek mü'min olamaz" hadîsini (mealen) rivayet eden sahâbî. :: Hz. Enes b. Mâlik ﵁
+"Ameller niyetlere göredir" hadîsini (mealen) rivayet eden halife. :: Hz. Ömer b. Hattâb ﵁
+"İslâm beş şey üzerine bina edilmiştir" hadîsini (mealen) rivayet eden sahâbî. :: Abdullah b. Ömer (رِضْوَانُ اللَّهِ عَلَيْهِمَا)
+Sahîh-i Buhârî'nin tam adı bu kelimelerle başlar. :: el-Câmiu'l-Müsnedü's-Sahîh
+İmam Buhârî رحمة الله عليه Sahîh'ini yaklaşık bu kadar yılda derledi. :: 16
+Rivayete göre İmam Buhârî رحمة الله عليه Sahîh'ine her hadîsi yazmadan önce bunu kılardı (mealen). :: İki rekât namaz (gusülden sonra)
+Yaygın modern baskıda Sahîh-i Müslim'in hadîslerini numaralandıran âlim. :: Muhammed Fuâd Abdülbâkî رحمة الله عليه
+İmam Nevevî'nin رحمة الله عليه nebevî dualar ve zikirlere dair hadîs kitabı. :: el-Ezkâr
+Hâkim'in رحمة الله عليه, iki Sahîh'in şartlarına uyduğuna hükmettiği hadîsleri eklediği kitabı. :: el-Müstedrek ale's-Sahîhayn
+el-Müstedrek'i Telhîs'inde inceleyen âlim. :: Zehebî رحمة الله عليه
+Şâfiî âlim Beyhakî'nin رحمة الله عليه büyük Sünen'i. :: es-Sünenü'l-Kübrâ
+Üç Mu'cem'i (büyük, orta, küçük) derleyen âlim. :: Taberânî رحمة الله عليه
+Dârimî'nin رحمة الله عليه Sünen'inin diğer adı. :: el-Müsned (Müsnedü'd-Dârimî)
+h. 7 (m. 628) yılında, Hayber yılında Medine'ye gelen, Yemen'deki Devs kabilesinden sahâbî. :: Hz. Ebû Hüreyre ﵁
+Hanefî âlim Bedreddin el-Aynî'nin رحمة الله عليه Sahîh-i Buhârî şerhi. :: Umdetü'l-Kārî
+Kastallânî'nin رحمة الله عليه Sahîh-i Buhârî şerhi. :: İrşâdü's-Sârî
+İbn Abdilber'in رحمة الله عليه Muvatta' üzerine meşhur Mâlikî şerhi. :: et-Temhîd
+Muvatta'ın bugün en çok kullanılan, Yahyâ b. Yahyâ el-Leysî رحمة الله عليه rivayeti bu topraklardan geldi. :: Endülüs
+Yaygın sayıma göre Hz. Ebû Hüreyre'den ﵁ sonra en çok rivayeti olan sahâbî. :: Abdullah b. Ömer (رِضْوَانُ اللَّهِ عَلَيْهِمَا)
+Buhârî'den رحمة الله عليه önceki dönemde Şâfiî رحمة الله عليه, Allah'ın Kitabı'ndan sonra bundan daha sahîh bir kitap olmadığını söyledi. :: İmam Mâlik'in Muvatta'ı
+İmam Müslim رحمة الله عليه Horasan'daki bu şehirde doğdu. :: Nîşâbur
+"Helâl de bellidir, haram da bellidir" hadîsini (mealen) rivayet eden sahâbî. :: Nu'mân b. Beşîr (رِضْوَانُ اللَّهِ عَلَيْهِمَا)
+Hadîslerin resmen yazıya geçirilmesini emreden ve h. 101 (m. 720) yılında vefat eden Emevî halifesi. :: Ömer b. Abdülazîz رحمة الله عليه
+et-Telhîsü'l-Habîr'i yazan, Mısır'ın Şâfiî hadîs hâfızı. :: İbn Hacer el-Askalânî رحمة الله عليه
+## 400
+Ebû Hanîfe ve Mâlik'in رحمة الله عليهما öğrencisinin yaptığı, Muvatta'ın Hanefî rivayeti. :: Muvatta'u Muhammed (eş-Şeybânî رحمة الله عليه)
+Hattâbî'nin رحمة الله عليه meşhur Sünen-i Ebû Dâvûd şerhi. :: Me'âlimü's-Sünen
+Hanefî âlim Tahâvî'nin رحمة الله عليه ahkâm hadîslerine dair kitabı. :: Şerhu Me'âni'l-Âsâr
+Zeylaî'nin رحمة الله عليه el-Hidâye'deki hadîslerin kaynaklarını gösteren büyük Hanefî eseri. :: Nasbu'r-Râye
+İbn Hacer'in رحمة الله عليه sahâbe (رِضْوَانُ اللَّهِ عَلَيْهِمْ) hakkındaki kitabı. :: el-İsâbe fî Temyîzi's-Sahâbe
+İbn Hacer'in رحمة الله عليه râvîlere dair, Tehzîbü'l-Kemâl'in özeti olan kitabı. :: Tehzîbü't-Tehzîb
+Kütüb-i Sitte râvîlerine dair Tehzîbü'l-Kemâl'i yazan âlim. :: Mizzî رحمة الله عليه
+Zehebî'nin رحمة الله عليه tenkit edilen râvîlere dair kitabı. :: Mîzânü'l-İ'tidâl
+İbn Hacer'in رحمة الله عليه Kütüb-i Sitte'nin her râvîsi hakkında tek satırlık hükmünü veren kitabı. :: Takrîbü't-Tehzîb
+İmam Buhârî'nin رحمة الله عليه râvîlerin tarihine dair kitabı. :: et-Târîhu'l-Kebîr
+İmam Ahmed'in رحمة الله عليه büyük Müsned'i yaklaşık bu kadar hadîs içerir. :: Yaklaşık 27.000 ile 30.000 arası
+Kütüb-i Sitte'nin hadîslerini ve fazlasını Câmiu'l-Usûl'de toplayan âlim. :: İbnü'l-Esîr (Mecdüddin) رحمة الله عليه
+Beğavî'nin رحمة الله عليه, önceki kitapların hadîslerini konulara göre düzenlediği meşhur Şâfiî hadîs derlemesi. :: Mesâbîhu's-Sünne
+Hatîb et-Tebrîzî'nin رحمة الله عليه, Mesâbîhu's-Sünne'nin genişletilmiş hâli. :: Mişkâtü'l-Mesâbîh
+Aliyyü'l-Kārî'nin رحمة الله عليه Mişkâtü'l-Mesâbîh üzerine meşhur Hanefî şerhi. :: Mirkātü'l-Mefâtîh
+Suyûtî'nin رحمة الله عليه kısa hadîsleri alfabetik sırayla verdiği kitabı. :: el-Câmiu's-Sağîr
+Münâvî'nin رحمة الله عليه el-Câmiu's-Sağîr şerhi. :: Feyzü'l-Kadîr
+Kādî İyâz'ın رحمة الله عليه Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ hakları ve vasıflarına dair kitabı. :: eş-Şifâ
+Kādî İyâz رحمة الله عليه Fas'taki bu şehrin kadısıydı. :: Sebte (Ceuta)
+İbn Hacer el-Heytemî'nin رحمة الله عليه el-Erbaûn en-Neveviyye şerhi. :: el-Fethu'l-Mübîn
+Nevevî'nin رحمة الله عليه Kırk Hadîs'inin son hadîsi bu konudaki bir kudsî hadîstir. :: Bağışlanma ("Ey Âdemoğlu, Bana dua ettiğin sürece")
+İbn Hacer'in رحمة الله عليه sayımına göre Sahîh-i Buhârî'de tekrarsız olarak yaklaşık bu kadar muttasıl hadîs vardır. :: Yaklaşık 2.600 (2.602)
+Yalnız sahîh hadîslerden oluşan kısa bir kitap dileğiyle Buhârî'yi رحمة الله عليه Sahîh'ini yazmaya yönelten hocası. :: İshak b. Râhûye رحمة الله عليه
+İbn Mâce'nin رحمة الله عليه Sünen'ini Kütüb-i Sitte arasında ilk sayan âlim. :: İbn Tâhir el-Makdisî رحمة الله عليه
+Beyhakî'nin رحمة الله عليه îmanın şubelerine dair kitabı. :: Şuabü'l-Îmân
+Beyhakî'nin رحمة الله عليه nübüvvet delillerine dair kitabı. :: Delâilü'n-Nübüvve
+Heysemî'nin رحمة الله عليه Müsned ve Mu'cemlerdeki, Kütüb-i Sitte dışındaki hadîsleri topladığı kitabı. :: Mecmau'z-Zevâid
+Münzirî'nin رحمة الله عليه iyiliğe teşvik eden ve kötülükten sakındıran hadîsler kitabı. :: et-Terğîb ve't-Terhîb
+İmam Buhârî رحمة الله عليه bu yılda vefat etti. :: h. 256 (m. 870)
+İmam Müslim رحمة الله عليه bu yılda vefat etti. :: h. 261 (m. 875)
+İbn Hacer el-Askalânî رحمة الله عليه bu yılda vefat etti. :: h. 852 (m. 1449)
+İmam Nevevî رحمة الله عليه bu yılda vefat etti. :: h. 676 (m. 1277)
+Yaygın sayıma göre Sahîh-i Buhârî'deki tekrarlarla birlikte hadîs sayısı. :: Yaklaşık 7.563
+## 500
+h. 161 (m. 778) yılında vefat eden, "hadîste mü'minlerin emîri" (Emîrü'l-Mü'minîn fi'l-Hadîs) diye anılan hadîs imamı. :: Süfyân es-Sevrî رحمة الله عليه
+h. 160 (m. 776) yılında vefat eden, "hadîste mü'minlerin emîri" diye anılan Basralı âlim (mealen). :: Şu'be b. Haccâc رحمة الله عليه
+Ömer b. Abdülazîz'in رحمة الله عليه hadîsleri resmen toplamakla görevlendirdiği tâbiî. :: İbn Şihâb ez-Zührî رحمة الله عليه
+Buhârî'nin رحمة الله عليه senedlerin en sahîhi saydığı "Mâlik, Nâfi'den, o da İbn Ömer'den" (رِضْوَانُ اللَّهِ عَلَيْهِمَا) zincirinin adı. :: Altın zincir (Silsiletü'z-Zeheb)
+Hemmâm b. Münebbih'in رحمة الله عليه Hz. Ebû Hüreyre'den ﵁ aldığı erken dönem yazılı hadîs sayfası. :: Sahîfetü Hemmâm b. Münebbih رحمة الله عليه
+Hadîsleri "es-Sâdıka" adlı bir sayfaya yazan sahâbî. :: Abdullah b. Amr b. Âs (رِضْوَانُ اللَّهِ عَلَيْهِمَا)
+İbn Ebû Hâtim'in رحمة الله عليه râvîleri övme ve tenkit etmeye dair kitabı. :: el-Cerh ve't-Ta'dîl
+Abdürrezzâk es-San'ânî'nin رحمة الله عليه erken dönem derlemesi. :: el-Musannef
+h. 235 (m. 849) yılında vefat eden Kûfeli âlimin büyük Musannef'i. :: İbn Ebû Şeybe رحمة الله عليه
+İbn Huzeyme'nin رحمة الله عليه Sahîh'i bu şehirde derlendi. :: Nîşâbur
+İbn Balabân'ın tertip ettiği, aslı Büstlü bu âlime ait Sahîh. :: İbn Hibbân رحمة الله عليه
+Hatîb el-Bağdâdî'nin رحمة الله عليه Bağdat'ın ve âlimlerinin tarihine dair kitabı. :: Târîhu Bağdâd
+İbn Asâkir'in رحمة الله عليه Dımaşk'ın ve âlimlerinin büyük tarihi. :: Târîhu Medîneti Dımaşk
+Halk arasında yaygın hadîslere dair el-Makāsıdü'l-Hasene'yi yazan, İbn Hacer'in رحمة الله عليه öğrencisi. :: Sehâvî رحمة الله عليه
+Aclûnî'nin رحمة الله عليه, insanların hadîs sandığı sözlere dair kitabı. :: Keşfü'l-Hafâ
+Tâcü'l-Arûs'un müellifi olan ve Ebû Hanîfe'nin رحمة الله عليه delillerine dair Ukûdü'l-Cevâhiri'l-Münîfe'yi de yazan Kahireli Hanefî âlim. :: Murtazâ ez-Zebîdî رحمة الله عليه
+Meşhur Hanefî hadîs kitabı Kitâbü'l-Âsâr'ı Ebû Hanîfe'den رحمة الله عليه bu iki öğrencisi rivayet etti. :: Ebû Yûsuf ve Muhammed eş-Şeybânî رحمة الله عليهما
+İbnü'l-Esîr رحمة الله عليه Câmiu'l-Usûl'de Sünen-i İbn Mâce yerine bu kitabı altıncı saydı. :: el-Muvatta'
+Muttakī el-Hindî'nin رحمة الله عليه Suyûtî'nin رحمة الله عليه eserlerinden düzenlediği büyük derleme. :: Kenzü'l-Ummâl
+Beğavî'nin رحمة الله عليه sünnete dair şerhli hadîs kitabı. :: Şerhu's-Sünne
+Abdullah b. Mübârek'in رحمة الله عليه dünyadan yüz çevirmeye (zühd) dair hadîs kitabı. :: Kitâbü'z-Zühd
+Yaygın sayıma göre Hz. Ebû Hüreyre ﵁ yaklaşık bu kadar hadîs rivayet etti. :: 5.374

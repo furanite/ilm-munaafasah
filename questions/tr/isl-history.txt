@@ -1,0 +1,168 @@
+# Turkish for isl-history.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: İslâm Tarihi
+## 100
+Hicrî takvim bu olayla başlar. :: Hicret
+Hicrî takvim bu gök cismine göre işler. :: Ay
+Hicrî yıldaki ay sayısı. :: 12
+Hicrî yılın ilk ayı. :: Muharrem
+Oruç ayı. :: Ramazan
+Haram ayların sayısı. :: 4
+Hulefâ-yi Râşidîn'den sonra Şam'dan hüküm süren hanedan. :: Emevîler
+Bağdat'tan hüküm süren hanedan. :: Abbâsîler
+Abbâsî halifesi Mansûr'un رحمة الله عليه h. 145 (m. 762) yılında kurduğu şehir. :: Bağdat
+İspanya'daki Müslüman ülkesi. :: Endülüs
+h. 92 (m. 711) yılında İspanya'ya geçen Müslüman komutan. :: Târık b. Ziyâd رحمة الله عليه
+Adını Târık b. Ziyâd'dan رحمة الله عليه alan kayalık. :: Cebelitarık (Cebel-i Târık)
+h. 583 (m. 1187) yılında Kudüs'ü kurtaran Eyyûbî sultanı. :: Selâhaddîn-i Eyyûbî رحمة الله عليه
+Selâhaddîn'e رحمة الله عليه Kudüs'ün yolunu açan savaş. :: Hıttîn Savaşı
+İstanbul'dan hüküm süren devlet. :: Osmanlı Devleti
+h. 857 (m. 1453) yılında Konstantinopolis'i fetheden Osmanlı sultanı. :: Fâtih Sultan Mehmed رحمة الله عليه
+Meşhur "Hikmet Evi" bu şehirdeydi (anlamı). :: Bağdat (Beytü'l-Hikme)
+Adaletiyle tanınan, bazen beşinci râşid halife diye anılan Emevî halifesi. :: Ömer b. Abdülazîz رحمة الله عليه
+Bir hicrî ay 29 ya da bu kadar gün sürer. :: 30
+Bâbürlü hükümdarı Şah Cihan'ın رحمة الله عليه Agra'da yaptırdığı beyaz mermer türbe. :: Tac Mahal
+Hulefâ-yi Râşidîn'in sayısı. :: 4
+Hicrî takvimi başlatan, Hulefâ-yi Râşidîn'in ikincisi. :: Hz. Ömer b. Hattâb ﵁
+Hz. Amr b. Âs'ın ﵁ Nil kenarında kurduğu Mısır şehri. :: Fustât
+Büyük camisiyle meşhur, Endülüs Emevîlerinin başkenti. :: Kurtuba
+Eyyûbîlerden sonra Mısır ve Suriye'yi yöneten Türk asıllı köle askerlerin hanedanı. :: Memlükler
+h. 857 (m. 1453) yılında Osmanlı başkenti olan şehir. :: İstanbul (Konstantinopolis)
+Hükümdarları Tac Mahal'i ve Kızıl Kale'yi yaptıran Hindistan'daki Müslüman devlet. :: Bâbürlü Devleti
+Hicrî 8. asırda Çin'i, Hindistan'ı ve Mali'yi gezen Faslı seyyah. :: İbn Battûta رحمة الله عليه
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ hicret ettiği, Müslümanların ilk başkenti olan şehir. :: Medine-i Münevvere
+Yaklaşık h. 14 (m. 635) yılında ordugâh şehri olarak kurulan, sonra büyük bir nahiv merkezi olan Irak şehri. :: Basra
+Yermük'te orduyu yöneten, "Allah'ın Kılıcı" diye anılan sahâbî. :: Hz. Hâlid b. Velîd ﵁
+## 200
+Dört haram ay. :: Muharrem, Receb, Zilkade, Zilhicce
+Emevî Devleti h. 41 (m. 661) yılında bu halifeyle başladı. :: Muâviye b. Ebû Süfyân (رِضْوَانُ اللَّهِ عَلَيْهِمَا)
+Hz. Hasan'ın ﵁ barış yaptığı h. 41 yılına verilen ad. :: Âmü'l-Cemâa (Birlik Yılı)
+Kaçıp kurtulan ve Endülüs Emevî Devleti'ni kuran Emevî şehzadesi. :: Abdurrahman ed-Dâhil رحمة الله عليه
+Endülüs Emevîlerinin başkenti. :: Kurtuba
+Kurtuba Ulu Camii'nin inşasını başlatan hükümdar. :: Abdurrahman ed-Dâhil رحمة الله عليه
+Moğollar Bağdat'ı bu yılda yağmaladı. :: h. 656 (m. 1258)
+h. 658 (m. 1260) yılında Memlüklerin Moğolları yendiği savaş. :: Aynicâlût
+Aynicâlût'ta orduyu yöneten Memlük sultanı. :: Seyfeddin Kutuz رحمة الله عليه
+h. 897 (m. 1492) yılında düşen, Endülüs'teki son Müslüman krallığı. :: Gırnata
+Gırnata hükümdarlarının sarayı. :: Elhamra
+Kubbetü's-Sahra'yı yaptıran Emevî halifesi. :: Abdülmelik b. Mervân رحمة الله عليه
+Şam Emevî Camii'ni yaptıran Emevî halifesi. :: Velîd b. Abdülmelik رحمة الله عليه
+h. 170-193 (m. 786-809) yılları arasında hüküm süren, hikâyelerle meşhur Abbâsî halifesi. :: Hârûnürreşîd رحمة الله عليه
+Beytü'l-Hikme'yi destekleyen Abbâsî halifesi. :: Me'mûn
+Bir kadın tarafından kurulan, dünyanın en eskilerinden olan Fas'taki İslâmî üniversite. :: Karaviyyîn
+h. 245 (m. 859) yılında Karaviyyîn'i kuran hanım. :: Fâtıma el-Fihriyye رحمة الله عليها
+Kahire'nin büyük camii ve üniversitesi. :: Ezher
+"Kanûnî" diye anılan Osmanlı sultanı. :: Kanûnî Sultan Süleyman رحمة الله عليه
+Selâhaddîn'in رحمة الله عليه medfun olduğu şehir. :: Şam
+Yaklaşık h. 1026 (m. 1617) yılında tamamlanan, altı minareli büyük İstanbul camii. :: Sultanahmet Camii (Mavi Cami)
+h. 15 (m. 636) yılında Suriye'de Müslümanların Bizans'ı yendiği savaş. :: Yermük Savaşı
+Yaklaşık h. 15 (m. 636) yılında Irak'ta Müslümanların İranlıları yendiği savaş. :: Kādisiyye Savaşı
+Kādisiyye'de Müslümanlara komuta eden sahâbî. :: Hz. Sa'd b. Ebû Vakkās ﵁
+Kudüs, anahtarlarını teslim almaya gelen bu halife zamanında Müslümanlara açıldı. :: Hz. Ömer b. Hattâb ﵁
+Yaklaşık h. 20 (m. 641) yılında Mısır'ın fethine komuta eden sahâbî ve Mısır valisi. :: Hz. Amr b. Âs ﵁
+h. 1094 (m. 1683) yılında bu şehrin ikinci Osmanlı kuşatması başarısız oldu. :: Viyana
+Eyyûbî hanedanı adını Selâhaddîn'in رحمة الله عليه babasından alır. :: Necmeddin Eyyûb رحمة الله عليه
+Abbâsî ihtilali doğudaki bu bölgede başladı. :: Horasan
+Tarih ve toplum üzerine el-Mukaddime'yi yazan âlim. :: İbn Haldûn رحمة الله عليه
+Mihnede sebat gösteren ve kırbaçlanan imam. :: İmam Ahmed b. Hanbel رحمة الله عليه
+Devletin adını aldığı Osmanlı kurucusu. :: I. Osman (Osman Gazi) رحمة الله عليه
+Tac Mahal'i yaptıran Bâbürlü hükümdarı. :: Şah Cihan رحمة الله عليه
+"el-Bidâye ve'n-Nihâye"yi yazan âlim. :: İbn Kesîr رحمة الله عليه
+"Algoritma" kelimesine adını veren Hârizmli âlim. :: Hârizmî رحمة الله عليه
+"Tıbbın Kanunu" asırlarca okutulan Müslüman hekim (anlamı). :: İbn Sînâ
+Abbâsî halifesi Müsta'sım رحمة الله عليه bu yılda Moğollar tarafından öldürüldü. :: h. 656 (m. 1258)
+## 300
+Müslüman donanması, Hz. Osman ﵁ döneminde Bizans'a karşı ilk büyük deniz zaferini bu savaşta kazandı. :: Zâtü's-Savârî
+Târîhu'r-Rusül ve'l-Mülûk'ü yazan tarih âlimi. :: İbn Cerîr et-Taberî رحمة الله عليه
+İbn Haldûn رحمة الله عليه bu şehirde doğdu. :: Tunus
+İbn Haldûn'un رحمة الله عليه devletleri kuran grup dayanışması fikri. :: Asabiyet
+Yaklaşık 30 yıl seyahat eden Tancalı seyyah ve kadı. :: İbn Battûta رحمة الله عليه
+Hac yolculuğuna dair meşhur bir Rihle yazan Endülüslü seyyah. :: İbn Cübeyr رحمة الله عليه
+h. 93 (m. 712) yılında Sind'i fetheden Emevî komutanı. :: Muhammed b. Kāsım es-Sekafî رحمة الله عليه
+Belâzürî'nin ülkelerin fethine dair kitabı. :: Fütûhu'l-Büldân
+Nizâmiye medreselerini kuran Selçuklu veziri. :: Nizâmülmülk رحمة الله عليه
+h. 463 (m. 1071) yılında Selçukluların Bizans'a karşı kazandığı zafer. :: Malazgirt Savaşı
+Malazgirt'te zafer kazanan Selçuklu sultanı. :: Alparslan رحمة الله عليه
+Suriye'yi birleştiren, Selâhaddîn'in رحمة الله عليه amcası Şîrkûh'un efendisi olan Zengî hükümdarı. :: Nûreddin Zengî رحمة الله عليه
+İbnü'l-Esîr'in رحمة الله عليه büyük tarih kitabı. :: el-Kâmil fi't-Târîh
+Zehebî'nin رحمة الله عليه büyüklerin hayatlarına dair kitabı. :: Siyerü A'lâmi'n-Nübelâ
+İbn Hallikân'ın رحمة الله عليه meşhur şahsiyetlerin vefatlarına dair kitabı. :: Vefeyâtü'l-A'yân
+el-Fetâva'l-Hindiyye'yi (el-Âlemgîriyye) hazırlatan Bâbürlü hükümdarı. :: Evrengzîb Âlemgîr رحمة الله عليه
+Kutbüddin Aybek'in yaptırdığı, Delhi Sultanlığı'nın meşhur minaresi. :: Kutub Minar
+h. 724 (m. 1324) yılındaki hac yolculuğuyla meşhur Mali kralı. :: Mansa Musa رحمة الله عليه
+Yazmaları ve âlimleriyle tanınan Mali şehri. :: Timbuktu
+Haçlılar Kudüs'ü bu yılda aldı. :: h. 492 (m. 1099)
+Selâhaddîn رحمة الله عليه bu yılda vefat etti. :: h. 589 (m. 1193)
+Üçüncü Haçlı Seferi'nde Selâhaddîn'in رحمة الله عليه karşısına çıkan İngiliz kralı. :: Arslan Yürekli Richard (I. Richard)
+İstanbul'dan hemen önceki Osmanlı başkenti. :: Edirne (Adrianopolis)
+Emevî III. Abdurrahman رحمة الله عليه h. 316 (m. 929) yılında bu unvanı aldı. :: Halife (Emîrü'l-Mü'minîn)
+III. Abdurrahman'ın رحمة الله عليه Kurtuba yakınında kurduğu saray şehri. :: Medînetü'z-Zehrâ
+Eyyûbî sultanı el-Melikü'l-Kâmil bu büyük sultanın yeğeniydi. :: Selâhaddîn-i Eyyûbî رحمة الله عليه
+Üç kez tahta çıkan ve Kahire'de birçok eser yaptıran, Kalavun'un رحمة الله عليه oğlu Memlük sultanı. :: Nâsır Muhammed b. Kalavun رحمة الله عليه
+h. 28 (m. 649) yılında Kıbrıs'a yapılan ilk Müslüman deniz seferine komuta eden sahâbî Şam valisi. :: Hz. Muâviye b. Ebû Süfyân ﵁
+Müslüman Sicilya'nın başkenti olan Sicilya şehri. :: Palermo (Balerm)
+h. 212 (m. 827) yılından itibaren Sicilya'yı alan Kuzey Afrikalı Müslüman hanedan. :: Ağlebîler
+Yeni başkent olarak Sâmerrâ'yı kuran Abbâsî halifesi. :: Mu'tasım
+Başkenti Konya olan Anadolu Selçuklu devleti. :: Türkiye Selçukluları (Rum Selçukluları)
+Nûreddin Zengî'nin رحمة الله عليه kurduğu Şam'daki büyük hastane. :: Bîmâristân-ı Nûrî
+Ukbe b. Nâfi'in üs olarak kurduğu Kuzey Afrika şehri. :: Kayrevân
+## 400
+h. 37 (m. 657) yılında hakem tayininde anlaşılan savaş. :: Sıffîn
+Kur'ân'ın mahlûk olduğu meselesindeki "mihne"nin (imtihan) başladığı dönemin Abbâsî halifesi. :: Me'mûn
+Mihneye son veren Abbâsî halifesi. :: Mütevekkil
+Kahire'yi kuran Fâtımî Devleti bu inanca mensuptu. :: İsmâilî Şîîlik
+Kahire bu yılda kuruldu. :: h. 358 (m. 969)
+Selâhaddîn رحمة الله عليه Mısır'daki Fâtımî hâkimiyetine bu yılda son verdi. :: h. 567 (m. 1171)
+Makrîzî'nin رحمة الله عليه Kahire'nin semtleri ve tarihine dair kitabı. :: el-Hıtat
+Endülüs'ün büyük tarihi Nefhu't-Tîb'i yazan Tilimsânlı âlim. :: Makkarî رحمة الله عليه
+h. 479 (m. 1086) yılındaki Zellâka Savaşı'nı bu Murâbıt lideri kazandı. :: Yûsuf b. Tâşfîn رحمة الله عليه
+Murâbıtların Arapça adı. :: el-Murâbıtûn
+Muvahhidlerin Arapça adı. :: el-Muvahhidûn
+h. 609 (m. 1212) yılında Endülüs'teki Müslüman hâkimiyetini zayıflatan savaş. :: Las Navas de Tolosa (el-Ikāb)
+h. 923 (m. 1517) yılında Mısır'ı Memlüklerden alan Osmanlı sultanı. :: Yavuz Sultan Selim (I. Selim) رحمة الله عليه
+Osmanlı saltanatının kaldırıldığı yıl. :: h. 1341 (m. 1922)
+Osmanlı hilâfetinin kaldırıldığı yıl. :: h. 1342 (m. 1924)
+Bâbürlü hanedanını h. 932 (m. 1526) yılında kuran hükümdar. :: Bâbür رحمة الله عليه
+h. 932 (m. 1526) yılında Bâbürlü hâkimiyetini kuran savaş. :: Birinci Pânipat Savaşı
+Bâbürlü tahtını kaybedip sonra yeniden kazanan, Bâbür'ün رحمة الله عليه oğlu. :: Hümâyun رحمة الله عليه
+h. 922 (m. 1516) yılında I. Selim'in رحمة الله عليه Suriye'de Memlükleri yendiği savaş. :: Mercidâbık
+Pireneler'e ulaşan ve Arapların Belâtü'ş-Şühedâ dediği savaşta şehit düşen Emevî komutanı. :: Abdurrahman el-Gâfikī رحمة الله عليه
+Belâtü'ş-Şühedâ (Tours/Poitiers) Savaşı bu yılda yapıldı. :: h. 114 (m. 732)
+Başkenti Sâmerrâ'ya taşıyan Abbâsî halifesi bu halifenin kardeşiydi. :: Me'mûn
+h. 932 (m. 1526) yılında Mohaç'ta zafer kazanan Osmanlı sultanı. :: Kanûnî Sultan Süleyman رحمة الله عليه
+Mali'den sonra gelen, başkenti Gao olan Batı Afrika Müslüman devleti. :: Songay (Songay İmparatorluğu)
+h. 902 (m. 1497) yılında hacca giden ve ilmi yayan Songay hükümdarı. :: Askiya Muhammed رحمة الله عليه
+Timbuktulu Abdurrahman es-Sa'dî'nin رحمة الله عليه yazdığı Batı Afrika tarihi. :: Târîhu's-Sûdân
+Hükümdarı Uluğ Bey'in رحمة الله عليه rasathane kurduğu Orta Asya Müslüman devleti. :: Timurlular
+Keşfü'z-Zunûn'u ve Takvîmü't-Tevârîh'i yazan Osmanlı âlimi. :: Hacı Halife (Kâtib Çelebi) رحمة الله عليه
+Abbâsî Devleti bu yılda kuruldu. :: h. 132 (m. 750)
+İbn Battûta'nın رحمة الله عليه seyahatnamesi. :: Tuhfetü'n-Nuzzâr (er-Rihle)
+Konstantinopolis'i fetheden Osmanlı sultanı bu sultanın oğluydu. :: II. Murad رحمة الله عليه
+## 500
+Selâhaddîn'in رحمة الله عليه kadısı da olan biyografi yazarı. :: Bahâeddin İbn Şeddâd رحمة الله عليه
+Halifelere dair "Târîhu'l-Hulefâ"yı yazan âlim. :: Celâleddin es-Süyûtî رحمة الله عليه
+Abbâsî hilâfeti h. 656 yılından sonra bu şehirde sembolik olarak devam etti. :: Kahire
+h. 690 (m. 1291) yılında Akkâ'da Haçlılara karşı son zaferi kazanan Memlük sultanı. :: Eşref Halil رحمة الله عليه
+Memlük sultanı Baybars رحمة الله عليه, Kutuz رحمة الله عليه ile birlikte Aynicâlût'ta zafer kazandı ve sonra bu unvanı aldı. :: ez-Zâhir
+Semerkant'taki rasathaneyi kuran Timurlu hükümdar. :: Uluğ Bey رحمة الله عليه
+Osmanlı âlimi Hacı Halife'nin رحمة الله عليه yazdığı kitap kataloğu. :: Keşfü'z-Zunûn
+Filozofun dedesi olan Endülüslü kadı İbn Rüşd el-Cedd رحمة الله عليه bu mezhebin büyük bir fakihiydi. :: Mâlikî
+Hindistan'a seferler düzenleyen ve h. 421 (m. 1030) yılında vefat eden Gazneli sultan. :: Gazneli Mahmud رحمة الله عليه
+Gazne sarayında bulunan ve Hindistan hakkında yazan âlim-bilgin. :: Bîrûnî
+Sicilya Kralı Roger için dünya haritası yapan Müslüman coğrafyacı. :: İdrîsî
+Optik Kitabı'nı yazan Basralı çok yönlü Müslüman âlim. :: İbnü'l-Heysem رحمة الله عليه
+et-Tasrîf'i yazan Endülüslü cerrah. :: Zehrâvî
+Süleymaniye Camii'nin Osmanlı mimarı. :: Mimar Sinan
+Nizâmülmülk'ün رحمة الله عليه yaptırdığı ve h. 459 (m. 1067) yılında açılan Bağdat medresesi. :: Nizâmiye
+Endülüslü âlim İbn Hayyân'ın رحمة الله عليه yazdığı büyük Endülüs tarihi. :: el-Muktebes
+Hatîb el-Bağdâdî'nin رحمة الله عليه Abbâsî başkenti ve âlimlerine dair kitabı. :: Târîhu Bağdâd
+İbn Asâkir'in رحمة الله عليه Şam tarihi. :: Târîhu Medîneti Dımaşk
+İbn Tağrîberdî'nin رحمة الله عليه Mısır ve Kahire hükümdarlarına dair kitabı. :: en-Nücûmü'z-Zâhire
+İbn İyâs'ın رحمة الله عليه Osmanlı fethine kadar Mısır tarihine dair kitabı. :: Bedâiu'z-Zühûr
+Memlük sultanı Kansu Gavri'nin رحمة الله عليه Mercidâbık'ta düştüğü yıl. :: h. 922 (m. 1516)
+Osmanlılar tarafından Bâbüzzüveyle'de asılan son Memlük sultanı. :: Tomanbay (el-Eşref Tumanbay) رحمة الله عليه
+İbnü'l-Cevzî'nin رحمة الله عليه hükümdarların ve milletlerin tarihine dair kitabı. :: el-Muntazam
+el-İhâta'nın müellifi, aynı zamanda tarihçi olan Gırnatalı Endülüslü vezir ve şair. :: Lisânüddin İbnü'l-Hatîb
+## odd
+Emevî | Abbâsî | Osmanlı | Bizans :: Bizans: diğerleri Müslüman hilâfetleriydi
+Kurtuba | Gırnata | İşbiliye | Fas :: Fas: diğerleri Endülüs'tedir
+Bedir Gazvesi | Uhud Gazvesi | Hendek Gazvesi | Hıttîn Savaşı :: Hıttîn Savaşı: h. 583 (m. 1187) yılındaydı; diğerleri Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ hayattayken

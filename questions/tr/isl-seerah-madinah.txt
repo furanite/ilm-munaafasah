@@ -1,0 +1,128 @@
+# Turkish for isl-seerah-madinah.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Siyer-i Nebî: Medine yılları
+## 100
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ hicret ettiği, önceki adı Yesrib olan şehir. :: Medine-i Münevvere
+Muhacirleri bağırlarına basan Medineli Müslümanlar. :: Ensâr (yardımcılar)
+Mekke'den hicret eden Müslümanlar. :: Muhâcirûn (göç edenler)
+h. 2 (m. 624) yılında yapılan İslâm'ın ilk büyük savaşı. :: Bedir Savaşı
+h. 3 (m. 625) yılında Medine yakınındaki dağın eteğinde yapılan savaş. :: Uhud Savaşı
+Müslümanların Medine'nin etrafına hendek kazdığı savaş. :: Hendek Savaşı
+Hendek kazılmasını öneren sahâbî. :: Selmân-ı Fârisî ﵁
+h. 6 (m. 628) yılında Kureyş ile yapılan antlaşma. :: Hudeybiye Antlaşması
+Mekke'nin fethi bu yılda oldu. :: h. 8 (m. 630)
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ Muhacirler ile Ensâr'ı kardeş yapmasının adı. :: Muâhât (kardeşlik)
+Namazda yönelinen kıble buna çevrildi. :: Kâbe
+Veda Haccı bu yılda yapıldı. :: h. 10 (m. 632)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ bu yılda vefat etti. :: h. 11 (m. 632)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ bu yaşta vefat etti. :: 63
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ bu hanımının odasında vefat etti. :: Hz. Âişe ﵂
+Sevgilimiz ve Efendimiz Hz. Muhammed'den ﷺ sonraki ilk halife. :: Hz. Ebû Bekir es-Sıddîk ﵁
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ Uhud'da şehit düşen amcası. :: Hz. Hamza ﵁
+İslâm'ın ilk müezzini. :: Bilâl-i Habeşî (Bilâl b. Rebâh) ﵁
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ "O bizi sever, biz de onu severiz" (manen) buyurduğu dağ. :: Uhud
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ Hz. Fâtıma'dan ﵂ olan iki torunu. :: Hz. Hasan ve Hz. Hüseyin (رِضْوَانُ اللَّهِ عَلَيْهِمَا)
+Kıble değişmeden önce Müslümanlar namazda bu şehre yönelirdi. :: Beytü'l-Makdis (Kudüs)
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ, Hz. Ömer'in ﵁ kızı olan hanımı. :: Hz. Hafsa ﵂
+## 200
+Bedir'deki Müslümanların yaklaşık sayısı. :: Yaklaşık 313
+Bedir'de öldürülen, Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ en azılı düşmanı olan Kureyş lideri. :: Ebû Cehil
+Bedir bu ayda oldu. :: Ramazan
+Kur'ân-ı Kerîm'de Bedir'e verilen ad, "ayırt etme günü" (meali). :: Yevmü'l-Furkân
+Uhud'da okçulara bu tepede kalmaları emredildi. :: Okçular Tepesi (Cebel-i Rumât)
+Uhud'da arkadan saldıran, sonradan büyük bir sahâbî olan Kureyş komutanı. :: Hâlid b. Velîd ﵁
+Hudeybiye Antlaşması'nın bu kadar yıl sürmesi kararlaştırıldı. :: 10
+Hudeybiye'de ağacın altında yapılan biat. :: Bey'atü'r-Rıdvân
+Biatten önce elçi olarak Mekke'ye gönderilen sahâbî. :: Hz. Osman b. Affân ﵁
+Antlaşma şartlarını Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ ile kararlaştıran Kureyş elçisi. :: Süheyl b. Amr ﵁
+h. 7 (m. 628) yılında fethedilen Yahudi kale şehri. :: Hayber
+Hayber'de sancak verilen sahâbî. :: Hz. Ali b. Ebû Tâlib ﵁
+h. 8 (m. 629) yılında üç komutanın sırayla şehit düştüğü savaş. :: Mûte Savaşı
+Mûte'deki üç komutan. :: Zeyd b. Hârise, Hz. Ca'fer, Abdullah b. Revâha (رِضْوَانُ اللَّهِ عَلَيْهِمْ)
+Mûte'den sonra "Seyfullah" (Allah'ın Kılıcı) diye anılan sahâbî. :: Hâlid b. Velîd ﵁
+Mekke'nin fethinden sonra Tâif yakınındaki vadide yapılan savaş. :: Huneyn Savaşı
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ h. 9 (m. 630) yılındaki son seferi. :: Tebük
+Pek çok kabilenin İslâm'ı kabul etmeye geldiği heyetler yılı. :: h. 9 (m. 630-631)
+Veda Hutbesi'nin okunduğu yer. :: Arafat
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ buraya defnedildi. :: Hz. Âişe'nin ﵂ odasına
+Kıble, Müslümanlar Medine'de bu kadar ay Kudüs'e yöneldikten sonra değişti. :: 16 veya 17
+Uhud Savaşı'nın yapıldığı ay. :: Şevval
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, haccıyla birleştirdiği umre dışında bütün umrelerini ﷺ bu ayda yaptı. :: Zilkade
+Antlaşmanın izin verdiği üzere Hudeybiye'den sonraki yıl yapılan umre. :: Umretü'l-Kazâ
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ Medine'de doğan ve bebekken vefat eden oğlu. :: Hz. İbrahim ﵇ (Onun ﷺ oğlu)
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ bizzat kendisinin ﷺ Medine şehrinde inşa ettiği ilk mescit. :: Mescid-i Nebevî
+Müslüman olmadan önce Uhud'da Hz. Hamza'yı ﵁ şehit eden sahâbî. :: Vahşî b. Harb ﵁
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ mühür yüzüğünde yazan sözler. :: Muhammed Resûlullah ﷺ
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ vefat ettiği ay. :: Rebîülevvel
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ vefat ettiği gün. :: Pazartesi
+"Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ ibadet eden bilsin ki O ﷺ vefat etmiştir..." (manen) diyerek Âl-i İmrân 3:144'ü okuyan sahâbî. :: Hz. Ebû Bekir ﵁
+Hendek Savaşı'nın Kur'ân-ı Kerîm'deki diğer adı. :: Ahzâb (müttefik ordular)
+## 300
+Mescidde fakir sahâbîlerin (رِضْوَانُ اللَّهِ عَلَيْهِمْ) kaldığı üstü örtülü bölüm. :: Suffe
+Medine'deki toplulukların haklarını belirleyen antlaşma. :: Medine Sözleşmesi (Sahîfe)
+Bedir'de öldürülen Kureyşlilerin sayısı. :: 70
+Uhud'da şehit düşen Müslümanların sayısı. :: Yaklaşık 70
+Uhud'dan önce ordunun üçte birini geri çeken münafık lider. :: Abdullah b. Übey
+Uhud'da Sevgilimiz ve Efendimiz Hz. Muhammed'i ﷺ kılıçla savunan kadın sahâbî. :: Nesîbe bint Kâ'b (Ümmü Umâre) ﵂
+Hendek'teki müttefik ordu yaklaşık bu kadardı. :: 10.000
+Hendek sırasında antlaşmasını bozan Yahudi kabilesi. :: Benî Kurayza
+Benî Kurayza hakkındaki hükmü kabul edilen sahâbî. :: Sa'd b. Muâz ﵁
+Bedir'den sonra Medine'den çıkarılan ilk Yahudi kabilesi. :: Benî Kaynukâ
+h. 4 (m. 625) yılında Sevgilimiz ve Efendimiz Hz. Muhammed'i ﷺ öldürmeyi planladıktan sonra sürülen Yahudi kabilesi. :: Benî Nadîr
+Benî Nadîr'in sürgünü hakkında inen sûre. :: Haşr sûresi
+Mekke'nin fethindeki Müslüman ordusu yaklaşık bu kadardı. :: 10.000
+Mekke'nin fethinde Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, bu kişinin evine girenin güvende olduğunu buyurdu. :: Ebû Süfyân ﵁
+Fetihte Kâbe'nin etrafından kaldırılan putların sayısı. :: 360
+Putlar devrilirken okunan âyet: "Hak geldi, bâtıl yok oldu" (meali). :: İsrâ 17:81
+Kâbe'nin üstünde ezan okuyan sahâbî. :: Hz. Bilâl ﵁
+Meşhur bir rivayete göre Hz. Ebû Bekir ﵁ bütün malını verdiğinde malının yarısını veren sahâbî. :: Hz. Ömer b. Hattâb ﵁
+Tebük ordusunun büyük bir kısmını donatan sahâbî. :: Hz. Osman b. Affân ﵁
+Bedir'deki Kureyş ordusu yaklaşık bu kadardı. :: 1.000
+Bedir esirlerinden bazıları on Müslüman çocuğa bunu öğreterek hürriyetlerini kazanabiliyordu. :: Okuma yazma
+Uhud'daki Kureyş ordusu yaklaşık bu kadardı. :: 3.000
+Uhud'da tepeye yerleştirilen okçuların sayısı. :: 50
+Uhud'da okçuların komutanı olan sahâbî. :: Abdullah b. Cübeyr ﵁
+Uhud'da şehit düşene kadar Müslümanların sancağını taşıyan sahâbî. :: Mus'ab b. Umeyr ﵁
+Ramazan orucu bu yılda farz kılındı. :: h. 2 (m. 624)
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ vefatından sonra Ensâr'ın toplandığı ve Hz. Ebû Bekir'in ﵁ seçildiği yer. :: Benî Sâide Sakîfesi
+## 400
+Tebük'ten geri kalan ve Tevbe sûresinde affedilen üç sahâbî (رِضْوَانُ اللَّهِ عَلَيْهِمْ). :: Kâ'b b. Mâlik, Mürâre b. Rebî', Hilâl b. Ümeyye (رِضْوَانُ اللَّهِ عَلَيْهِمْ)
+Geri kalan üç kişinin kıssasını uzun rivayetiyle anlatan sahâbî. :: Kâ'b b. Mâlik ﵁
+Tebük'ten geri kalan üç kişiyle kaç gün konuşulmadı? :: 50
+Bedir'deki Kureyş ticaret kervanını yöneten ve sonradan Müslüman olan kişi. :: Ebû Süfyân ﵁
+Bedir'de Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ komuta etmesi için yapılan gölgelik. :: Arîş
+Bedir'de suyun yakınında konaklamayı öneren sahâbî. :: Hubâb b. Münzir ﵁
+Ordu Bedir'deyken vefat eden, Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ kızı. :: Hz. Rukiyye ﵂
+Hz. Rukiyye'den ﵂ sonra Hz. Osman'ın ﵁ evlendiği ve onun "Zinnûreyn" diye anılmasına vesile olan kız. :: Hz. Ümmü Gülsüm ﵂
+Hudeybiye'de zincirler içinde gelen ve antlaşma gereği geri verilen sahâbî. :: Ebû Cendel ﵁
+Hudeybiye'den sonra sahilde bir grup kurup Kureyş kervanlarına saldıran sahâbî. :: Ebû Basîr ﵁
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ Hudeybiye'den sonra hükümdarlara mektuplar gönderdi; Bizans imparatoru buydu. :: Herakleios (Hirakl)
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ mektubunu yırtan İran hükümdarı. :: Hüsrev (Kisrâ)
+Cevap olarak hediyeler gönderen Mısır hükümdarı. :: Mukavkıs
+Mektubu Herakleios'a götüren sahâbî. :: Dıhye el-Kelbî ﵁
+Herakleios'un Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ hakkında sorguladığı Kureyş lideri. :: Ebû Süfyân ﵁
+Huneyn'de Müslümanlar önce buna sevindiler, sonra dağıldılar. :: Sayılarının çokluğuna
+Huneyn'de Ensâr'ı toparlamak için onlara seslenen sahâbî. :: Hz. Abbas b. Abdülmuttalib ﵁
+h. 9 (m. 631) yılında hac emîri tayin edilen sahâbî. :: Hz. Ebû Bekir ﵁
+Bedir'de "Biz, Hz. Musa'nın ﵇ kavminin dediği gibi 'Sen ve Rabbin gidin' demeyiz" diyen sahâbî (manen). :: Mikdâd b. Amr ﵁
+Bedir'de Ebû Cehil'i vuran iki genç Ensârî sahâbî (رِضْوَانُ اللَّهِ عَلَيْهِمَا) aynı adı taşıyordu. :: Muâz (رِضْوَانُ اللَّهِ عَلَيْهِمَا)
+Tebük ordusu yaklaşık bu kadardı. :: 30.000
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ Medine'de kıldığı ilk cuma namazı, Kubâ'dan gelirken bu kabilenin yanında kılındı. :: Benî Sâlim b. Avf
+## 500
+h. 9 yılında Berâe (Tevbe) sûresinin başını ilan etmek için Hz. Ebû Bekir'in ﵁ ardından gönderilen sahâbî. :: Hz. Ali b. Ebû Tâlib ﵁
+Yemen'de Kur'ân öğreten ve kendisine "Nasıl hüküm vereceksin?" diye sorulan sahâbî (manen). :: Muâz b. Cebel ﵁
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ hazırladığı ve Onun ﷺ vefatından sonra Hz. Ebû Bekir'in ﵁ yola çıkardığı son ordu. :: Üsâme b. Zeyd'in (رِضْوَانُ اللَّهِ عَلَيْهِمَا) ordusu
+Üsâme ﵁ orduyu komuta ettiğinde yaklaşık bu yaştaydı. :: Yaklaşık 18 (rivayetler 17 ile 20 arası)
+Hudeybiye'deki Müslümanlar yaklaşık bu kadardı. :: 1.400
+Hudeybiye Antlaşması, Kureyş'in müttefiklerinin bu kabileye saldırmasıyla bozuldu. :: Huzâa
+Huzâa'ya saldıran Kureyş müttefiki kabile. :: Benî Bekir
+Mekke'ye yürüyüşü Kureyş'e haber vermek için mektup yazan ve Bedir ehlinden olduğu için affedilen sahâbî. :: Hâtıb b. Ebû Beltea ﵁
+Hâtıb'ın ﵁ mektubu hakkında inen, "Benim de düşmanım, sizin de düşmanınız olanları dost edinmeyin" (meali) diye başlayan sûre. :: Mümtehine sûresi
+Müttefik orduları gözetlemek için gece tek başına çıkan sahâbî. :: Huzeyfe b. Yemân ﵁
+Bir görüşe göre teyemmüm âyetinin indiği sefer. :: Benî Mustalik (Müreysî')
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ bildirdiğine göre vefatıyla Arş'ın titrediği sahâbî (manen). :: Sa'd b. Muâz ﵁
+Hz. Abbas ﵁ ve diğerleriyle birlikte Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ gasline öncülük eden sahâbî. :: Hz. Ali b. Ebû Tâlib ﵁
+Adını sahâbîlerin (رِضْوَانُ اللَّهِ عَلَيْهِمْ) yaralı ayaklarına sardıkları bez parçalarından alan sefer. :: Zâtü'r-Rikâ'
+h. 4 (m. 625) yılında yaklaşık yetmiş Kur'ân okuyucusunun şehit edildiği kuyu. :: Bi'r-i Maûne
+Recî'den sonra esir edilen ve Kureyş onu şehit etmeden önce iki rekât namaz kılan sahâbî. :: Hubeyb b. Adî ﵁
+Kâ'b b. Mâlik ﵁ ile konuşulmazken bu ülkenin kralı ona yanına gelmesi için mektup yazdı. :: Gassân
+Abdullah b. Übey'in, samimi bir sahâbî olup babasına karşı duran oğlu. :: Abdullah b. Abdullah b. Übey ﵁

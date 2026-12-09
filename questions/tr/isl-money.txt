@@ -1,0 +1,184 @@
+# Turkish for isl-money.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Fıkıh: Mal ve Ticaret
+## 100
+Alım satım gibi insanlar arasındaki ilişkilerin fıkhı. :: Muâmelât
+İslâm'da haram kılınan faiz. :: Ribâ
+Satışın Arapçası. :: Bey'
+"Ölçü ve tartıda eksiklik yapanların vay haline!" (meali) diye başlayan sûre. :: Mutaffifîn sûresi
+Mal haksız yere alınamaz, ancak bununla yapılan ticaretle alınabilir. :: Karşılıklı rıza
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, doğru ve güvenilir tüccarın bunlarla beraber olacağını buyurdu (mana olarak). :: Mübarek peygamberler ﵈, sıddıklar ve şehitler
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, bizi aldatanın bu olmadığını buyurdu (mana olarak). :: Bizden
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, bir yığın bunun içinde kuru olanın altına gizlenmiş ıslak yiyecek buldu. :: Hububat (yiyecek)
+Borcun yazılması bu âyette emredilir. :: Bakara 2:282
+Borç bu şekilde geri ödenmelidir. :: Aynı miktarda (fazlalık şartı olmadan)
+İslâm'da haram kılınan kumar. :: Meysir (kımar)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, alırken, satarken ve bunu isterken kolaylık gösterene Allah'ın rahmet etmesini diledi. :: Alacağını
+Darlık içindeki borçluya bu verilmelidir. :: Mühlet (ek süre)
+Darlık içindeki borçlunun borcunu bağışlamak böyledir. :: Sizin için daha hayırlıdır
+Rüşvetin Arapçası. :: Rişve
+Haram yoldan elde edilen mal. :: Haram mal
+Başkası için korunan emanet. :: Emanet (vedîa)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, bunları koruduğu için el-Emîn diye tanınırdı. :: Emanetler (insanların malları)
+Kur'ân-ı Kerîm'in borçların yazılmasına dair en uzun âyeti. :: Müdâyene âyeti (2:282)
+Ribâyı bırakmayanlar, Allah'tan ve Resûlü Sevgilimiz ve Efendimiz Hz. Muhammed'den ﷺ bununla uyarılır (meali). :: Savaş
+Medyen halkına ölçü ve tartıyı tam yapmalarını söyleyen mübarek peygamber ﵇. :: Hz. Şuayb ﵇
+Kur'ân-ı Kerîm buyurur: "Ölçtüğünüz zaman tam ölçün ve ___ tartın" (meali). :: Doğru teraziyle
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, helalin de haramın da açık olduğunu, ikisinin arasında bunların bulunduğunu buyurdu (meali). :: Şüpheli şeyler
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, gerçek zenginliğin mal çokluğu değil bu olduğunu buyurdu. :: Gönül zenginliği
+Kur'ân-ı Kerîm buyurur: "Mallarınız ve çocuklarınız ancak ___" (meali). :: Bir imtihandır (fitne)
+Kur'ân-ı Kerîm buyurur: "Mal ve oğullar dünya hayatının ___" (meali). :: Süsüdür (zînet)
+Cuma sûresine göre bu namaza çağrıldığınızda alışverişi bırakın. :: Cuma namazı
+Cuma sûresi, Cuma namazından sonra "yeryüzüne dağılın ve ___ arayın" der (meali). :: Allah'ın lütfunu (fazlını)
+Kış ve yaz ticaret yolculuklarından bahseden sûre. :: Kureyş sûresi
+Satış icap ve bununla yapılır. :: Kabul
+Dinar bu madenden bir sikkeydi. :: Altın
+Dirhem bu madenden bir sikkeydi. :: Gümüş
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, müminin ruhunun bu ödenene kadar askıda kaldığını buyurdu. :: Borcu
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, yeminin malı sattırabileceğini ama bunu sildiğini buyurdu. :: Bereketi
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, alıcı ve satıcı doğru söyler ve bunu yaparsa alışverişlerinin bereketli olacağını buyurdu (meali). :: Açık konuşurlar (kusur gizlemezler)
+Kur'ân-ı Kerîm buyurur: "Mallarınızı aranızda ___ yemeyin" (meali). :: Haksız yollarla (bâtıl ile)
+Kur'ân-ı Kerîm, yetimlerin mallarını haksız yere yiyenlerin karınlarına bunu doldurduklarını bildirir (meali). :: Ateş
+Peygamberlikten önce Hz. Hatice'nin ﵂ mallarını kâr payı karşılığında Şam'a götüren bu asil tüccar. :: Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ
+## 200
+Ribâ hadisinde sayılan altı şey: altın, gümüş, buğday, arpa, hurma ve bu. :: Tuz
+Altını altınla satmak eşit ve böyle olmalıdır. :: Peşin (elden ele)
+Değişimde fazlalık ribâsına bu ad verilir. :: Ribe'l-fadl
+Gecikme ribâsına bu ad verilir. :: Ribe'n-nesîe
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ ribâyı alana, verene, yazana ve bunlara lanet etti. :: İki şahidine
+Vasıfları belirlenmiş bir malı şimdi ödeyip sonra teslim almak. :: Selem
+Mobilya gibi bir şeyin yapılmasını sipariş etmek. :: İstisnâ'
+Maliyetin üzerine belirtilen bir kâr ekleyerek satmak. :: Murâbaha
+Birinin sermaye koyup diğerinin çalıştığı ortaklık. :: Mudârebe (kırâd)
+Herkesin sermaye koyduğu ortaklık. :: Müşâreke (şirket)
+Kiralamak veya ücretle tutmak. :: İcâre
+Bir borca karşılık teminat olarak verilen şey. :: Rehin
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, zırhı bunun karşılığında bir Yahudinin yanında rehinliyken vefat etti. :: Arpa
+Başkasının borcu için verilen teminat. :: Kefâlet
+Bir borcu başka birine devretmek. :: Havâle
+Sahip olmadığı bir şeyi satmak böyledir. :: Caiz değildir
+Bir akitte aşırı belirsizlik. :: Garar
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ meyveyi bundan önce satmayı yasakladı. :: İyice olgunlaşmadan (âfetten kurtulmadan)
+Henüz akit meclisindeyken satışı bozma hakkı. :: Hıyâr-ı meclis
+Gizli bir kusuru bulunan malı iade etme hakkı. :: Hıyâr-ı ayb
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, zenginin borcunu ödemeyi geciktirmesinin bu olduğunu buyurdu. :: Zulüm
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ sık sık günahtan ve bundan Allah'a sığınırdı. :: Borç (el-mağrem)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ borçtan neden sığındığını açıkladı: borçlu konuşunca bunu yapar, söz verince de sözünden döner. :: Yalan söyler
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, şehidin bu hariç her şeyinin bağışlanacağını buyurdu. :: Borç
+Kur'ân-ı Kerîm buyurur: "Anaparanız sizindir; haksızlık etmeyin ve ___" (meali). :: Haksızlığa uğramayın
+Kur'ân-ı Kerîm, ribâ yiyenlerin bunun çarpıp çarpıttığı kimse gibi kalkacaklarını bildirir (meali). :: Şeytan
+Kur'ân-ı Kerîm borç için iki erkek şahit ister, ya da bir erkek ve bunu. :: İki kadın
+"Ne ticaretin ne de alışverişin Allah'ı anmaktan alıkoymadığı adamlar" (meali) bu sûrededir. :: Nûr sûresi (24:37)
+Allah ve Resûlü Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ şarabın, leşin, domuzun ve bunların satışını haram kıldı. :: Putlar
+Altını gümüşle veya parayı parayla değiştirmeye bu ad verilir. :: Sarf
+Sizin yerinize alım satım yapması için birini tayin etmek. :: Vekâlet
+Bir şeyi ücretsiz olarak kullanmaya vermek. :: Âriyet
+Birinin malını zorla almak. :: Gasp
+Kur'ân-ı Kerîm buyurur: "Allah'ın sizin için geçim vasıtası kıldığı ___ akılsızlara vermeyin" (meali). :: Mallarınızı
+Hz. Ömer ﵁, çarşımızda bunu öğrenmemiş kimsenin satış yapmamasını söyledi. :: Fıkıh (ticaretin hükümleri)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, satın alınan yiyeceği bunu yapmadan satmayı yasakladı. :: Teslim almak (kabz)
+"Zarar vermek de, zarara zararla karşılık vermek de yoktur" (meali) şeklindeki meşhur ilke. :: Lâ darar ve lâ dırâr
+Kur'ân-ı Kerîm buyurur: "Yolculukta olur da yazıcı bulamazsanız, ___ alınır" (meali). :: Teslim edilmiş bir rehin
+## 300
+Hanefî ve Mâlikî mezheplerinde hıyâr-ı meclis böyledir. :: Kabul edilmez (anlaşınca satış bağlayıcıdır)
+Şâfiî ve Hanbelî mezheplerinde hıyâr-ı meclis böyledir. :: Kabul edilir
+Hanefî mezhebinde üç güne kadar belirlenen süre içinde satışı bozma hakkı. :: Hıyâr-ı şart
+Hanefî mezhebinde görmeden alınan malı gördükten sonra satışı bozma hakkı. :: Hıyâr-ı rü'yet
+Hanefî mezhebinde altı maldaki ribânın illeti budur. :: Aynı cinsle birlikte ölçü (hacim veya tartı)
+Şâfiî mezhebinde dört yiyecekteki ribânın illeti budur. :: Yiyecek olmak
+Şâfiî mezhebinde altın ve gümüşteki ribânın illeti. :: Para olmak (semeniyyet)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ: Cinsler farklıysa böyle olmak şartıyla dilediğiniz gibi satın, buyurdu. :: Peşin (elden ele)
+Bir sâ' iyi hurmayı iki sâ' düşük hurmaya satmak böyledir. :: Ribâdır (caiz değil)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, düşük hurmayı parayla satıp sonra bunu yapmayı tavsiye etti. :: O parayla iyi hurma almayı
+Hadiste yasaklanan "bir satışta iki satış"a bu ad verilir. :: Bey'ateyn fî bey'a
+Veresiye satıp sonra peşin olarak daha ucuza geri almak şeklindeki hileli satış. :: Bey'u'l-îne
+Şâfiî mezhebinde bey'u'l-îne böyledir. :: Geçerli ama mekruh
+Hanefî, Mâlikî ve Hanbelî mezheplerinde bey'u'l-îne böyledir. :: Caiz değil (veya şiddetle mekruh)
+Mudârebe kâr ortaklığında zarara bu taraf katlanır. :: Sermaye sahibi
+Mudârebede çalışan bunu alır. :: Kârdan kararlaştırılan bir pay
+Arazi satıldığında komşunun veya ortağın önce satın alma hakkı. :: Şuf'a
+Hanefî mezhebinde şuf'a hakkı ortağa ve ayrıca bu kişiye aittir. :: Komşuya
+Şâfiî mezhebinde şuf'a hakkı yalnızca bu kişiye aittir. :: Ortağa (paydaşa)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, borçlu olarak vefat eden bir adamın cenaze namazını bu olana kadar kıldırmazdı. :: Biri borcu üstlenene kadar
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ genç bir deveye karşılık daha iyisini ödedi ve insanların en hayırlısının bunda en iyi olanlar olduğunu buyurdu. :: Borç ödemekte
+"İnsanların mallarında artsın diye verdiğiniz ribâ Allah katında artmaz" (meali) bu âyettir. :: Rûm 30:39
+Bir ticaret kervanı gelince insanlar hutbe okuyan Sevgilimiz ve Efendimiz Hz. Muhammed'i ﷺ ayakta bırakıp gitti; bu sûre bunu kınar. :: Cuma sûresi (62:11)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, bir karış toprağı haksız yere alanın kıyamet günü boynuna bunun geçirileceğini buyurdu (meali). :: Yedi kat yer
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Allah'ın kıyamet günü yüzlerine bakmayacağı üç kişiden birinin malını bununla sattığını buyurdu (meali). :: Yalan yemin
+Hz. Yusuf'un ﵇ münadisi kadeh için bir deve yükü vaat edip "Ben ona ___" dedi (meali); bu kefâletin delilidir. :: Kefilim (za'îm)
+Huneyn'den önce Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ bu kişiden teminatlı ödünç olarak zırh aldı. :: Hz. Safvân b. Ümeyye ﵁
+Söz söylemeden sadece malı ve bedeli teslim ederek yapılan satış. :: Bey'u'l-muâtât
+Hanefî mezhebinde bey'u'l-muâtât böyledir. :: Geçerli (küçük ve büyük şeylerde)
+Küçüklük, akıl hastalığı veya sefahat sebebiyle kişinin kendi malında tasarrufunu kısıtlamak. :: Hacr
+Allah'ın alışverişi helal, ribâyı haram kıldığını bildiren âyet (meali). :: Bakara 2:275
+Fiyatları yükseltmek için yiyecek stoklamak. :: İhtikâr
+Selem belli ölçü, belli tartı ve bu şartla caiz kılındı. :: Belli bir vade
+## 400
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, şehirlinin bu kişi adına satış yapmasını yasakladı. :: Çölde yaşayan (bedevi)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, bunları pazara varmadan karşılamayı yasakladı. :: Tüccar kervanları (telakki'r-rükbân)
+Satın alma niyeti olmadan fiyatı artırmak. :: Neceş
+Başkasının satışı üzerine satış yapmak. :: Bey' alâ bey'i ahîh
+Satılan malın atılan bir taşla belirlendiği satış. :: Bey'u'l-hasât
+Hayvanın karnındaki yavrunun yavrusunu satmak. :: Bey'u habeli'l-habele
+Borcu borçla satmak. :: Bey'u'l-kâli' bi'l-kâli'
+Alıcının fahiş şekilde aldatılması halinde bozulabilen, fiyatı belirtilmiş satış. :: Gabn-i fâhiş
+Hanefî mezhebinde bâtıl değil, kusurlu olan satış. :: Bey'-i fâsid
+Hiçbir hükmü olmayan, geçersiz satış. :: Bey'-i bâtıl
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, alıcı ve satıcının bunu yapmadıkça seçim hakkının devam ettiğini buyurdu (mana olarak). :: Ayrılmak
+"Kazanç, tazmin sorumluluğuna bağlıdır" (meali) şeklindeki meşhur ilke. :: el-Harâc bi'd-damân
+Osmanlı devletinin muâmelâta dair Hanefî kanunnamesi. :: Mecelle-i Ahkâm-ı Adliyye
+Mecelle'nin ilk kaidelerinden "İşler maksatlarına göredir" (meali). :: el-Umûru bi-makāsıdihâ
+"Örf ve âdet hakemdir" (meali) kaidesi. :: el-Âdetü muhakkemetün
+"Meşakkat kolaylığı getirir" (meali) kaidesi. :: el-Meşakkatü teclibü't-teysîr
+"Şüpheyle kesinlik ortadan kalkmaz" (meali) kaidesi. :: el-Yakînu lâ yezûlü bi'ş-şekk
+Hanefî mezhebinde Ebû Hanîfe'ye رحمة الله عليه göre hür ve ergin bir müsrif böyledir. :: Hacr altına alınmaz
+Ebû Hanîfe'nin رحمة الله عليه iki talebesine göre böyle bir müsrif bu şekilde olabilir. :: Hacr altına alınır (fetva onlara göredir)
+h. 77 (m. 696) yılında resim yerine yazı bulunan ilk tamamen İslâmî altın sikkeleri bastıran halife. :: Abdülmelik b. Mervân رحمة الله عليه
+Şâfiî mezhebinde esas görüş satış için söz şartı koşar; bu sonraki Şâfiî imam teslimin yeterli olduğunu söyledi. :: Nevevî رحمة الله عليه
+Hanefî mezhebinde kusur bulan alıcı malı iade edebilir ya da bu fiyatla tutabilir. :: Tam fiyatla (rıza olmadan indirim yok)
+Akitte tek fiyat kesinleşirse, peşin fiyattan yüksek veresiye satış dört mezhebe göre böyledir. :: Caizdir
+Ağaçta satılan meyvenin âfetle zarar görmesine verilen, zararı satıcıya ait Mâlikî adı. :: Cevâih (üçte bir veya fazlası telef olunca)
+İmam-ı Âzam Ebû Hanîfe رحمة الله عليه geçimini bunun ticaretiyle sağlardı. :: İpekli kumaş (hez)
+## 500
+Mecelle'yi yazan heyete başkanlık eden Osmanlı Hanefî âlimi. :: Ahmed Cevdet Paşa رحمة الله عليه
+Hanefî âlim Ali Haydar رحمة الله عليه Mecelle'ye bu şerhi yazdı. :: Dürerü'l-hükkâm
+Takıyyüddin'in oğlu Tâceddin es-Sübkî رحمة الله عليه fıkıh kaidelerine dair bu isimde bir kitap yazdı. :: el-Eşbâh ve'n-nezâir
+Beş büyük fıkıh kaidesinden zararla ilgili olanı. :: ed-Dararu yüzâl (zarar giderilir)
+Taze hurmayı kuru hurmaya satma konusunda "Taze hurma kuruyunca eksilir mi?" (meali) hadisini rivayet eden sahâbî. :: Hz. Sa'd b. Ebû Vakkās ﵁
+Fakirler için az miktarda caiz kılınan, ağaçtaki taze hurmanın kuru hurmayla satışı. :: Bey'u'l-arâyâ
+Hadiste arâyâ için konan sınır. :: 5 vesktan az
+Medinelilerin meyve için bir veya iki yıl önceden ödeme yaptığını rivayet eden sahâbî. :: Abdullah b. Abbâs (رِضْوَانُ اللَّهِ عَلَيْهِمَا)
+Hanefî mezhebinde işçi gibi bir kişiyi tutma şeklindeki icâreye bu ad verilir. :: Ecîr-i hâs (özel işçi)
+Terzi gibi herkese çalışan işçiye bu ad verilir. :: Ecîr-i müşterek (ortak işçi)
+Ebû Hanîfe'ye رحمة الله عليه göre Hanefî mezhebinde ecîr-i müşterek, kusuru olmadan kaybolan mallar için böyledir. :: Sorumlu değildir
+İnsanların mallarını korumak için terzi gibi ortak işçileri sorumlu tutan sahâbî. :: Hz. Ali b. Ebû Tâlib ﵁
+Ortakların sermayeyle değil, itibar ve krediyle çalıştığı ortaklık. :: Şirket-i vücûh
+İki terzi gibi ortakların emeklerini birleştirdiği ortaklık. :: Şirket-i a'mâl (ebdân)
+Şâfiî mezhebinde geçerli olan tek ortaklık budur. :: Şirket-i inân (sermayeli)
+Hanefîlerin caiz gördüğü, sermaye, emek ve sorumlulukta tam eşitlik bulunan ortaklık. :: Şirket-i mufâvaza
+Meşhur bir rivayette hazineden Hz. Ömer'in ﵁ oğullarına verdiği ödüncün mudârebeye (kırâd) çevrildiği sahâbî. :: Hz. Ebû Mûsâ el-Eş'arî ﵁
+Bir dinarla iki koyun alıp birini bir dinara satan, bir koyun ve bir dinarla dönen ve Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ "Allah alışverişini bereketli kılsın" dediği sahâbî (meali). :: Hz. Urve el-Bârikî ﵁
+İmam-ı Âzam Ebû Hanîfe'nin رحمة الله عليه ortağı kusurlu bir elbiseyi söylemeden sattı; Ebû Hanîfe رحمة الله عليه bedelin tamamıyla bunu yaptı. :: Hepsini sadaka olarak verdi
+Gazâlî'nin رحمة الله عليه İhyâ'sında ticarete dair bölümün adı. :: Kitâbü âdâbi'l-kesb ve'l-maâş
+Osmanlı devletinin küçük gümüş sikkesi. :: Akçe
+Hanefî mezhebinde ribânın illeti, bir sâ' buğdayı iki sâ' buğdayla satmayı elden ele olsa bile böyle yapar. :: Ribâ (haram)
+Hanefî mezhebinde elmalar ölçüyle satılmadığı için bir elmayı iki elmaya satmak böyledir. :: Caizdir
+Mâlikî mezhebinde yiyeceklerdeki ribânın illeti, onların böyle olabilen temel gıda olmasıdır. :: Saklanabilen (iktiyât ve iddihâr)
+Hanefî mezhebinde eksik bir şartın satışı bâtıl değil fâsid yapması kuralı bu üçüncü kategoriyi doğurur. :: Fâsid (sahih ile bâtıl arası)
+Mecelle bu yıllarda yayımlandı. :: h. 1286-1293 (m. 1869-1876)
+Mecelle'deki madde sayısı. :: 1.851
+## tf
+Aynı yerde teslim edilse bile altını farklı ağırlıkta altınla satmak. :: Helal değil (altın altınla eşit ağırlıkta ve elden ele olmalıdır)
+Borç alanın aldığından fazlasını ödemesi şartıyla verilen borç. :: Helal değil (borçta şart koşulan fazlalık ribâdır)
+Bir malı şimdi alıp belli ve sabit bir fiyatı bir ay sonra ödemek. :: Helal (vadeli satış caizdir)
+Belli cinsten belli miktarda buğday için şimdi tam ödeme yapıp ileride belli bir tarihte teslim almak. :: Helal (bu selemdir)
+Piyango bileti satın almak. :: Helal değil (meysir, yani kumardır)
+Bir malı satarken kusurunu gizlemek. :: Helal değil (bu aldatmadır)
+Ortaklardan biri sermayeyi verir, diğeri çalışır ve kârı anlaşılan bir oranda paylaşırlar. :: Helal (bu mudârebedir)
+Çalışana kârdan sabit 1.000 riyal vaat edilen bir mudârebe. :: Helal değil (her iki tarafın kârı sabit bir miktar değil, bir pay olmalıdır)
+## case
+Târık, Faysal'a 1.000 riyal borç verir ve "Bir yıl sonra bana 1.100 öde" der. :: Ribâ: Faysal yalnızca 1.000 borçludur; fazladan 100 haramdır.
+Faysal arabasını Târık'a 12 aylık taksitle 30.000 riyale satar; fiyat anlaştıklarında kesinleşir. :: Geçerli: vadeli fiyat belli ve sabit olunca caizdir.
+Nâsır 100 çuval pirinç satın alır ve onları teslim almadan Mâcid'e satar. :: Caiz değil: yiyecek tekrar satılmadan önce teslim alınmalıdır.
+Sâmî, külçeler daha saf olduğu için 10 gram altın takıyı elden ele 12 gram altın külçeyle değiştirir. :: Ribâ: altın altınla, kalitesi ne olursa olsun, eşit ağırlıkta olmalıdır.
+Râşid bir çiftçiye şimdi ödeme yaparak "hasattan sonra biraz hurma" ister; cinsini, miktarını ve tarihini belirtmez. :: Bu haliyle geçersiz: selem için belli cins, miktar ve teslim tarihi gerekir.
+Hâmid, kârdan pay karşılığında ticaret yapması için Mâcid'e 50.000 riyal verir. Mâcid'in kusuru olmadan ticaret 5.000 zarar eder. :: Zarara sermaye sahibi katlanır; Mâcid yalnızca emeğini kaybeder.

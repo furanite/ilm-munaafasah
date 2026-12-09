@@ -49,10 +49,13 @@ function blankQ<T extends Question | ModeItem>(q: T): T {
   delete (out as ModeItem).cat
   delete (out as ModeItem).catAr
   delete (out as ModeItem).catUr
+  delete (out as ModeItem).catTr
   delete (out as Question).qAr
   delete (out as Question).aAr
   delete (out as Question).qUr
   delete (out as Question).aUr
+  delete (out as Question).qTr
+  delete (out as Question).aTr
   delete out.img
   delete (out as ModeItem).v
   delete (out as ModeItem).k
@@ -63,6 +66,7 @@ function noAnswer<T extends Question | ModeItem>(q: T): T {
   const out = { ...q, a: HIDDEN } as T
   delete (out as Question).aAr
   delete (out as Question).aUr
+  delete (out as Question).aTr
   delete (out as ModeItem).v
   return out
 }
@@ -122,6 +126,7 @@ export function publicGame(game: Game, screen: Screen, live: Live | null): Game 
           open.q = cut(item.q)
           if (item.qAr) open.qAr = cut(item.qAr)
           if (item.qUr) open.qUr = cut(item.qUr)
+          if (item.qTr) open.qTr = cut(item.qTr)
         }
         return open
       }),

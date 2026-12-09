@@ -234,7 +234,7 @@ export const UR = {
   },
 }
 
-type Deep<T> = { [K in keyof T]?: T[K] extends (...a: never[]) => unknown ? T[K] : T[K] extends readonly unknown[] ? T[K] : T[K] extends object ? Deep<T[K]> : T[K] }
+export type Deep<T> = { [K in keyof T]?: T[K] extends (...a: never[]) => unknown ? T[K] : T[K] extends readonly unknown[] ? T[K] : T[K] extends object ? Deep<T[K]> : T[K] }
 
 /** Lays the Urdu words over the English, so anything not yet translated still shows. */
 export function overlay<T extends object>(base: T, over: Deep<T>): T {

@@ -62,7 +62,7 @@ function fitPlan(plan: TourStep[], offered: RoundMode[]): TourStep[] {
 const stepKey = (r: TourStep) => (r.kind === 'mode' ? `mode:${r.mode}` : r.kind)
 const keyStep = (k: string): TourStep => (k.startsWith('mode:') ? { kind: 'mode', mode: k.slice(5) as RoundMode } : { kind: k as TourStep['kind'] })
 
-const DEFAULT_TEAMS = { en: ['Team 1', 'Team 2', 'Team 3'], ar: ['الفريق ١', 'الفريق ٢', 'الفريق ٣'], ur: ['ٹیم 1', 'ٹیم 2', 'ٹیم 3'] }
+const DEFAULT_TEAMS = { en: ['Team 1', 'Team 2', 'Team 3'], ar: ['الفريق ١', 'الفريق ٢', 'الفريق ٣'], ur: ['ٹیم 1', 'ٹیم 2', 'ٹیم 3'], tr: ['Takım 1', 'Takım 2', 'Takım 3'] }
 
 
 const blankDetails = (): TeamDetails => ({ members: Array.from({ length: 4 }, () => ({ name: '', role: '' })), captain: null, fact: '' })
@@ -133,7 +133,7 @@ export default function Setup({ t, lang, index, indexError, custom, pools, onBac
     const cats = n.cats.filter((id) => have.has(id)).slice(0, 6)
     setPicked(cats)
     setNightNote(cats.length < n.cats.length ? t.nightMissing : '')
-    const names = lang === 'ar' && n.teamsAr ? n.teamsAr : n.teams
+    const names = lang === 'ar' && n.teamsAr ? n.teamsAr : lang === 'tr' && n.teamsTr ? n.teamsTr : n.teams
     if (names) {
       setTeams(names.slice(0, 4))
       setDetails((all) => names.slice(0, 4).map((_, i) => all[i] ?? blankDetails()))
@@ -309,7 +309,7 @@ export default function Setup({ t, lang, index, indexError, custom, pools, onBac
                 <button key={n.id} className="night" aria-pressed={night === n.id} onClick={() => applyNight(n)} data-night={n.id}>
                   <NightIcon n={n} />
                   <b dir="auto">{nameOf(n, lang)}</b>
-                  <small dir="auto">{(lang === 'ar' && n.aboutAr) || (lang === 'ur' && n.aboutUr) || n.about}</small>
+                  <small dir="auto">{(lang === 'ar' && n.aboutAr) || (lang === 'ur' && n.aboutUr) || (lang === 'tr' && n.aboutTr) || n.about}</small>
                 </button>
               ))}
             </div>
@@ -391,7 +391,7 @@ export default function Setup({ t, lang, index, indexError, custom, pools, onBac
         ))}
         {teams.length < 4 && (
           <button className="ghost" style={{ alignSelf: 'start' }} onClick={() => {
-            setTeams([...teams, `${lang === 'ar' ? 'الفريق' : lang === 'ur' ? 'ٹیم' : 'Team'} ${num(teams.length + 1, lang)}`])
+            setTeams([...teams, `${lang === 'ar' ? 'الفريق' : lang === 'ur' ? 'ٹیم' : lang === 'tr' ? 'Takım' : 'Team'} ${num(teams.length + 1, lang)}`])
             setDetails([...details, blankDetails()])
           }}>
             + {t.addTeam}

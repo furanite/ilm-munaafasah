@@ -1,0 +1,261 @@
+# Turkish for isl-quran.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Kur'ân-ı Kerîm
+## 100
+Kur'ân-ı Kerîm'deki sûrelerin sayısı. :: 114
+Kur'ân-ı Kerîm'in açılış sûresi. :: Fâtiha sûresi
+Kur'ân-ı Kerîm'in en uzun sûresi. :: Bakara sûresi
+Vahyi Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ getiren melek ﵇. :: Hz. Cebrail ﵇
+Kur'ân-ı Kerîm'in indirilmeye başlandığı ay. :: Ramazan
+Kur'ân-ı Kerîm'in indirildiği, bin aydan daha hayırlı gece. :: Kadir Gecesi
+Kur'ân-ı Kerîm'in indirildiği dil. :: Arapça
+Kur'ân-ı Kerîm bu kadar cüze ayrılır. :: 30
+Besmele ile başlamayan tek sûre. :: Tevbe sûresi (Berâe)
+Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ ilk vahyin geldiği mağara. :: Hira mağarası
+İlk inen kelime; anlamı "Oku!" :: İkra'
+Adını Hz. İsa'nın ﵇ annesinden alan sûre. :: Meryem sûresi
+Adı "Mağara" anlamına gelen sûre. :: Kehf sûresi
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ Kur'ân'ın üçte birine denk olduğunu bildirdiği kısa sûre (mealen). :: İhlâs sûresi
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ Kur'ân'ın en büyük âyeti dediği âyet (mealen). :: Âyetü'l-Kürsî (2:255)
+Kendi kıssasını "kıssaların en güzeli" diye niteleyen sûre (meali). :: Yûsuf sûresi
+Kur'ân-ı Kerîm'in tamamını ezberlemiş kimse. :: Hâfız
+Kur'ân-ı Kerîm'in en kısa sûresi. :: Kevser sûresi
+Mushaf'taki son sûre. :: Nâs sûresi
+Adını büyük bir balığın yuttuğu mübarek peygamberden ﵇ alan sûre. :: Yûnus sûresi
+Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ indirilen mukaddes kitap. :: Kur'ân-ı Kerîm
+Kur'ân-ı Kerîm'in iki kapak arasında yazılı nüshası. :: Mushaf
+Kur'ân-ı Kerîm'in bölümlerinden her birine verilen ad. :: Sûre
+"Bismillâhirrahmânirrahîm" ifadesine verilen ad. :: Besmele
+Adını inekten alan sûre. :: Bakara sûresi
+Adını İmrân ailesinden alan sûre. :: Âl-i İmrân sûresi
+Adını kadınlardan alan sûre. :: Nisâ sûresi
+Adını karıncadan alan sûre. :: Neml sûresi
+Adını örümcekten alan sûre. :: Ankebût sûresi
+Adını Hz. İbrahim'den ﵇ alan sûre. :: İbrâhîm sûresi
+Adını Hz. Nuh'tan ﵇ alan sûre. :: Nûh sûresi
+Adını Rumlardan (Romalılardan) alan sûre. :: Rûm sûresi
+Adını nurdan (ışıktan) alan sûre. :: Nûr sûresi
+Adını cinlerden alan sûre. :: Cin sûresi
+Adını kalemden alan sûre. :: Kalem sûresi
+Adını fecirden (tan vaktinden) alan sûre. :: Fecr sûresi
+"De ki: İnsanların Rabbine sığınırım" diye başlayan sûre (meali). :: Nâs sûresi
+"De ki: Sabahın Rabbine sığınırım" diye başlayan sûre (meali). :: Felak sûresi
+"Allah'ın yardımı ve fetih geldiğinde" diye başlayan sûre (meali). :: Nasr sûresi
+"Şüphesiz biz sana Kevser'i verdik" diye başlayan sûre (meali). :: Kevser sûresi
+"Asra yemin olsun" diye başlayan sûre (meali). :: Asr sûresi
+30. cüz, halk arasında ilk kelimesiyle anılır. :: Amme cüzü
+Amme cüzünün ilk sûresi. :: Nebe' sûresi
+Namazın her rekâtında okunan sûre. :: Fâtiha sûresi
+Fâtiha'dan sonra söylenen "Âmin" kelimesinin anlamı. :: Allah'ım, kabul et
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, en hayırlınızın Kur'ân'ı öğrenen ve bunu yapan olduğunu buyurdu (mealen). :: Onu öğreten
+Kur'ân-ı Kerîm'i doğru telaffuz kurallarıyla okumaya verilen ad. :: Tecvid
+Kur'ân-ı Kerîm'in mânalarını açıklamaya verilen ad. :: Tefsir
+Kur'ân-ı Kerîm'in yaklaşık 23 yıl boyunca parça parça indirilmesine verilen ad. :: Tenzîl (indiriliş)
+Kur'ân-ı Kerîm, Allah'ın onu bu şekilde koruma altına aldığını bildirir. :: Onu muhafaza etmek
+Mushaf'taki ikinci sûre. :: Bakara sûresi
+Kur'ân'daki her bir cümleye verilen ve "işaret, delil" anlamına da gelen Arapça kelime. :: Âyet
+Amme cüzünde, bütün insanları kuşatacak olan dehşetli olaydan söz eden sûre. :: Gāşiye sûresi
+İsrailoğullarına kesmeleri emredilen inek kıssasını anlatan sûre. :: Bakara sûresi
+Adını Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ mübarek isminden alan sûre. :: Muhammed sûresi
+Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ "Ben sizin taptıklarınıza tapmam" demesinin emredildiği sûre (meali). :: Kâfirûn sûresi
+Bir grup cinnin Kur'ân'ı dinleyip iman ettiğini anlatan sûre. :: Cin sûresi
+"Tâ Hâ" ile başlayan sûre. :: Tâhâ sûresi
+"Yâ Sîn" ile başlayan sûre. :: Yâsîn sûresi
+## 200
+Fâtiha sûresindeki âyetlerin sayısı. :: 7
+Her cüz bunlardan ikiye ayrılır ve toplam 60 eder. :: Hizb
+Hicretten önce inen sûrelere verilen ad. :: Mekkî
+Hicretten sonra inen sûrelere verilen ad. :: Medenî
+Hz. Süleyman'ın ﵇ mektubunda geçen besmeleyi bir âyetin içinde barındıran sûre. :: Neml sûresi
+Adını arıdan alan sûre. :: Nahl sûresi
+Korunmak için okunan son iki sûrenin ortak adı. :: Muavvizeteyn
+Kur'ân'ın toplanmasına başkanlık eden ve vahiy kâtiplerinin önde geleni olan sahâbî. :: Zeyd b. Sâbit ﵁
+Yemâme Savaşı'ndan sonra Kur'ân'ı tek bir cilt hâlinde toplattıran halife. :: Hz. Ebû Bekir es-Sıddîk ﵁
+Mushaf'ın standart nüshalarını vilayetlere gönderten halife. :: Hz. Osman b. Affân ﵁
+Yemâme'de pek çok hâfız şehit düşünce Hz. Ebû Bekir'i ﵁ Kur'ân'ı toplamaya teşvik eden sahâbî. :: Hz. Ömer b. Hattâb ﵁
+Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ düşmanlık eden amcasının adını anan sûre. :: Mesed sûresi (Leheb)
+Adını fil ordusundan alan sûre. :: Fîl sûresi
+Adını Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ kabilesinden alan sûre. :: Kureyş sûresi
+Adı "Fetih" anlamına gelen ve Hudeybiye dönüşünde inen sûre. :: Fetih sûresi
+Dinde zorlama olmadığını bildiren âyet. :: Bakara 2:256
+Kur'ân-ı Kerîm'in indirildiği yaklaşık yıl sayısı. :: Yaklaşık 23
+"Muhammed" isminin Kur'ân-ı Kerîm'de geçme sayısı; bu, Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ ismidir. :: 4
+Hz. İsa'nın ﵇ Ahmed adında bir resulü müjdelediği sûre. :: Saf sûresi
+Mushaf'taki üçüncü sûre. :: Âl-i İmrân sûresi
+Mushaf'taki dördüncü sûre. :: Nisâ sûresi
+Yâsîn sûresinin sıra numarası. :: 36
+Kehf sûresinin sıra numarası. :: 18
+Mülk sûresinin sıra numarası. :: 67
+Rahmân sûresinin sıra numarası. :: 55
+Meryem sûresinin sıra numarası. :: 19
+İhlâs sûresindeki âyetlerin sayısı. :: 4
+Mülk sûresindeki âyetlerin sayısı. :: 30
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, otuz âyetlik bir sûrenin bir adama bağışlanıncaya kadar şefaat ettiğini buyurdu (mealen). :: Mülk sûresi
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, cuma günü bu sûreyi okuyana iki cuma arası nur olacağını buyurdu (mealen). :: Kehf sûresi
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, bu sûrenin ilk on âyetini ezberleyenin Deccal'den korunacağını buyurdu (mealen). :: Kehf sûresi
+Allah'ın Kur'ân'ı öğrettiğini ve insanı yarattığını bildiren sûre. :: Rahmân sûresi
+O günde insanları üç grup olarak anlatan sûre: öne geçenler, sağdakiler ve soldakiler. :: Vâkıa sûresi
+Kadir Gecesi'ni anlatan sûre. :: Kadr sûresi
+Son Gün'ün büyük sarsıntısını anlatan sûre. :: Zilzâl sûresi
+Âmâ sahâbî Abdullah b. Ümm-i Mektûm'un ﵁ gelişiyle başlayan sûre. :: Abese sûresi
+Hz. Meryem'in ﵍ âlemlerin kadınlarına üstün kılındığını bildiren sûre. :: Âl-i İmrân sûresi
+Adını cennete ya da cehenneme sevk edilen "zümreler"den (gruplardan) alan sûre. :: Zümer sûresi
+Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ verilen bir mucize olan ayın yarılmasından söz eden sûre. :: Kamer sûresi
+Kur'ân'ın öğüt almak için kolaylaştırıldığının dört kez tekrarlandığı sûre. :: Kamer sûresi
+Adını "duman"dan alan sûre. :: Duhân sûresi
+Adını "kum tepeleri"nden alan sûre. :: Ahkāf sûresi
+Adını Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ "odaları"ndan alan sûre. :: Hucurât sûresi
+Adını "gruplar"dan (müttefik ordulardan) alan sûre. :: Ahzâb sûresi
+Adını "söküp çıkaranlar"dan (melekler ﵈) alan sûre (meali). :: Nâziât sûresi
+Adını "saf saf dizilenler"den alan sûre (meali). :: Sâffât sûresi
+"Tebâreke" ile başlayan ve birçok kimsenin kabir azabından korunmak için gece okuduğu sûre. :: Mülk sûresi
+"Berâe" diye de anılan sûre. :: Tevbe sûresi
+"Nur âyeti"nin bulunduğu sûre (meali). :: Nûr sûresi
+"O hâlde Rabbinizin hangi nimetlerini yalanlarsınız?" âyetini tekrarlayan sûre (meali). :: Rahmân sûresi
+Adını Âd kavmine gönderilen mübarek peygamberden ﵇ alan sûre. :: Hûd sûresi
+Fâtiha sûresinin "Kitabın anası" anlamına gelen bir adı. :: Ümmü'l-Kitâb
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, gece okuyana bu âyetlerin yeteceğini buyurdu (mealen). :: Bakara sûresinin son iki âyeti
+Müzzemmil sûresinde emredilen, ağır ağır ve düzgün okuyuş. :: Tertîl
+Adını "hayvanlar"dan (sağmal hayvanlardan) alan sûre. :: En'âm sûresi
+## 300
+Bakara sûresindeki âyetlerin sayısı. :: 286
+"Hâ Mîm" ile başlayan sûrelerin sayısı. :: 7 (Havâmîm)
+Elif Lâm Mîm gibi bazı sûrelerin başında bulunan ayrı harflere verilen ad. :: el-Hurûfü'l-Mukattaa
+Ayrı harflerle (hurûf-ı mukattaa) başlayan sûrelerin sayısı. :: 29
+Adını demirden alan sûre. :: Hadîd sûresi
+Hz. İsa'nın ﵇ havarilerine gökten indirilen sofradan söz eden sûre. :: Mâide sûresi
+Ashâb-ı Kehf'i, Hz. Musa ﵇ ile Hz. Hızır'ı ﵇ ve Zülkarneyn'i anlatan sûre. :: Kehf sûresi
+Adını gece yolculuğundan (İsrâ) alan sûre. :: İsrâ sûresi
+İlk âyetleri ilk inen âyetler olan sûre. :: Alak sûresi
+Kur'ân-ı Kerîm'de adı en çok geçen mübarek peygamber ﵇. :: Hz. Musa ﵇
+Kur'ân-ı Kerîm'de adı geçen tek kadın. :: Hz. Meryem ﵍
+Kur'ân-ı Kerîm'de adı geçen tek sahâbî. :: Zeyd b. Hârise ﵁
+Bedir Savaşı'nı geniş olarak anlatan sûre. :: Enfâl sûresi
+Hendek Savaşı'nı anlatan sûre. :: Ahzâb sûresi
+Hz. Âişe'yi ﵂ iftiradan beraat ettiren sûre. :: Nûr sûresi
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ "ez-Zehrâvân" (iki parlak sûre) dediği iki sûre (meali). :: Bakara ve Âl-i İmrân
+Hikmet sahibi bir babanın oğluna öğüt verdiği sûre. :: Lokmân sûresi
+Kocası hakkında derdini anlatan bir kadınla başlayan sûre. :: Mücâdele sûresi
+Hendek ashabını (Ashâbü'l-Uhdûd) anlatan sûre. :: Bürûc sûresi
+Amme cüzünde Âd, Semûd ve Firavun kavimlerini, sütunlarıyla İrem'i anlatan sûre. :: Fecr sûresi
+Amme cüzünde Hz. Salih'in ﵇ devesini anlatan sûre. :: Şems sûresi
+Ölçü ve tartıda eksiklik yapanları uyaran sûre. :: Mutaffifîn sûresi
+Diri diri gömülen kız çocuğuna hangi günah yüzünden öldürüldüğünün sorulacağını bildiren sûre. :: Tekvîr sûresi
+Fakirleri dışarıda bırakmayı planlayan bahçe sahiplerini anlatan sûre. :: Kalem sûresi
+Adını Firavun'un kavminden mümin bir adamdan alan ve Gāfir diye de anılan sûre. :: Mü'min sûresi (Gāfir)
+"Hâ Mîm es-Secde" diye de anılan sûre. :: Fussilet sûresi
+"ed-Dehr" diye de anılan sûre. :: İnsân sûresi
+"el-İnşirâh" diye de anılan sûre. :: Şerh (İnşirâh) sûresi
+"el-Leheb" diye de anılan sûre. :: Mesed sûresi
+Sebe' melikesini ve hüdhüd kuşunu anlatan sûre. :: Neml sûresi
+Kārûn'u ve hazinelerini anlatan sûre. :: Kasas sûresi
+Sebe' halkını ve yıkılan seddi anlatan sûre. :: Sebe' sûresi
+Tâlût'u, Câlût'u ve genç Hz. Davud'u ﵇ anlatan sûre. :: Bakara sûresi
+Hâbil ile Kābil'i (Hz. Âdem'in ﵇ iki oğlunu) anlatan sûre. :: Mâide sûresi
+Hz. Yunus'u ﵇ ve kabak bitkisini anlatan sûre. :: Sâffât sûresi
+Hz. İbrahim'e ﵇ oğlunu kurban etmesinin emredildiğini anlatan sûre. :: Sâffât sûresi
+Hz. Eyyub'un ﵇ ayağıyla yere vurmasını anlatan sûre. :: Sâd sûresi
+"Bugün size dininizi kemale erdirdim" âyetinin bulunduğu sûre (meali). :: Mâide sûresi
+"Allah ve melekleri ﵈ Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ salât eder" âyetinin bulunduğu sûre (meali). :: Ahzâb sûresi
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ "peygamberlerin ﵈ sonuncusu" olduğunu bildiren âyetin bulunduğu sûre (meali). :: Ahzâb sûresi
+Hicab hakkında "dış örtülerini üzerlerine alsınlar" (celâbîb) âyetinin bulunduğu sûre. :: Ahzâb sûresi
+Ramazan orucunu emreden sûre. :: Bakara sûresi
+Abdesti adım adım anlatan sûre. :: Mâide sûresi
+Haccı "gücü yetenlere" farz kılan sûre (meali). :: Âl-i İmrân sûresi
+Kıbleyi Mescid-i Haram'a çeviren sûre. :: Bakara sûresi
+## 400
+Kâtipler ihtilaf ettiğinde Hz. Osman ﵁ onlara bu kabilenin lehçesiyle yazmalarını söyledi. :: Kureyş
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ Kur'ân'ı kendilerinden öğrenmeyi tavsiye ettiği dört kişiden ilk saydığı sahâbî (mealen). :: Abdullah b. Mes'ûd ﵁
+Hz. Ömer'den ﵁ sonra Kur'ân'ın toplanmış sahifelerini muhafaza eden mü'minlerin annesi. :: Hz. Hafsa bint Ömer ﵂
+Meşhur yedi kurrâyı seçen ve h. 324 (m. 936) yılında vefat eden âlim. :: İbn Mücâhid رحمة الله عليه
+Bugün en yaygın kıraat olan Hafs rivayeti, bu Kûfeli kurrâdan gelir. :: Âsım رحمة الله عليه
+Kuzey ve Batı Afrika'da yaygın olan Verş rivayeti, bu Medineli kurrâdan gelir. :: Nâfi' رحمة الله عليه
+İbnü'l-Cezerî'nin رحمة الله عليه kabul ettiği mütevâtir kıraatlerin sayısı. :: 10
+Âl-i İmrân 3:7'den alınan, mânası açık âyetler için kullanılan terim. :: Muhkemât
+Âl-i İmrân 3:7'den alınan, birden fazla mânaya ihtimali olan âyetler için kullanılan terim. :: Müteşâbihât
+Miras paylarının çoğunu açıklayan sûre. :: Nisâ sûresi
+Zekât verilebilecek sekiz sınıfı sayan sûre. :: Tevbe sûresi
+Adını Semûd kavminin yaşadığı kayalık bölgeden alan sûre. :: Hicr sûresi
+Adı "Doğruyu yanlıştan ayıran" anlamına gelen ve Kur'ân'ın isimlerinden biri olan sûre. :: Furkān sûresi
+Kûfe sayımına göre Kur'ân-ı Kerîm'deki toplam âyet sayısı. :: 6.236
+Kur'ân'da sonraki bir hükmün öncekinin yerini almasına verilen ad. :: Nesih
+"Kur'ân" kelimesi bu anlamdaki bir kökten gelir. :: Okumak (karae)
+Siyer-i Nebî'de rivayet edildiğine göre Kâbe'nin yanında Rahmân sûresini açıktan okuyup bu yüzden dövülen sahâbî. :: Abdullah b. Mes'ûd ﵁
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ sesini övüp kendisine Hz. Davud ﵇ ailesinin mizmarlarından biri verildiğini söylediği sahâbî (mealen). :: Ebû Mûsâ el-Eş'arî ﵁
+Hadîs-i şerîfe göre okuyuşunu dinlemek için meleklerin ﵈ bir bulut içinde kandiller gibi indiği sahâbî. :: Üseyd b. Hudayr ﵁
+Melekler ﵈ dinlemek için indiğinde Üseyd b. Hudayr'ın ﵁ okuduğu sûre. :: Bakara sûresi
+Bugün en yaygın basılan Mushaf'taki secde yerlerinin sayısı. :: 15
+Hanefî mezhebine göre vâcib olan tilâvet secdelerinin sayısı. :: 14
+Fâtiha sûresinin "tekrarlanan yedi" anlamına gelen bir adı. :: es-Seb'u'l-Mesânî
+Amme cüzünde en çok âyete sahip sûre. :: Nâziât sûresi (46)
+Mushaf'ın başındaki uzun sûrelere verilen ad. :: es-Seb'u't-Tıvâl (yedi uzun sûre)
+Yüz civarında âyeti olan sûrelere verilen ad. :: el-Mi'ûn
+Kāf (veya Hucurât) sûresinden sona kadar olan kısa sûrelere verilen ad. :: el-Mufassal
+Âyetlerin iniş sebeplerine verilen ad. :: Esbâb-ı nüzûl
+Vâhidî'nin رحمة الله عليه nüzul sebeplerine dair meşhur kitabı. :: Esbâbü'n-Nüzûl
+On kıraatin dışında kalan ve namazda okunmayan kıraatlere verilen ad. :: el-Kırââtü'ş-Şâzze
+Yedi kurrâdan, iki râvisi Halef ve Hallâd رحمة الله عليهما olan Kûfeli kurrâ. :: Hamza رحمة الله عليه
+Yedi kurrâdan Basralı olanı. :: Ebû Amr b. el-Alâ رحمة الله عليه
+Yedi kurrâdan Mekkeli olanı. :: İbn Kesîr el-Mekkî رحمة الله عليه
+Yedi kurrâdan Dımaşklı olanı. :: İbn Âmir رحمة الله عليه
+Yedi kurrâdan, aynı zamanda büyük bir nahiv âlimi olan Kûfeli. :: el-Kisâî رحمة الله عليه
+İbn Kesîr'in رحمة الله عليه iki râvisi. :: el-Bezzî ve Kunbül رحمة الله عليهما
+Ebû Amr'ın رحمة الله عليه iki râvisi. :: ed-Dûrî ve es-Sûsî رحمة الله عليهما
+Dûrî'nin Ebû Amr'dan rivayeti رحمة الله عليهما bugün hâlâ bu ülkede okunur. :: Sudan (ve Afrika'nın bazı bölgeleri)
+Sahâbenin (رِضْوَانُ اللَّهِ عَلَيْهِمْ) imlasına uyan ve Osmânî Mushaf'ın yazıldığı yazım şekli. :: er-Resmü'l-Osmânî
+Makbul bir kıraatin üç şartı: sahih sened, Arapçaya uygunluk ve bu. :: Osmânî resme uygunluk
+Hadîs-i şerîfe göre Kur'ân bu kadar harf (vecih) üzere indirildi. :: 7
+Furkān sûresi hakkındaki tartışmaları yedi harf hadisine vesile olan iki sahâbî (رِضْوَانُ اللَّهِ عَلَيْهِمَا). :: Hz. Ömer b. Hattâb ve Hişâm b. Hakîm (رِضْوَانُ اللَّهِ عَلَيْهِمَا)
+Ordular arasındaki kıraat farklılıklarını Hz. Osman'a ﵁ haber veren sahâbî. :: Huzeyfe b. Yemân ﵁
+O ordular bu bölgelerde savaşıyordu. :: Ermenistan ve Azerbaycan
+Hz. Osman'ın ﵁ nüshaları yazdırdığı yaklaşık yıl. :: Yaklaşık h. 25 (m. 645)
+"Her âyetin nerede ve ne hakkında indiğini bilirim" diyen sahâbî (mealen). :: Abdullah b. Mes'ûd ﵁
+Kur'ân âyetlerinin kafiyeyi andıran sonlarına verilen ad. :: Fevâsıl
+Kûfe sayımına göre Yâsîn sûresindeki âyetlerin sayısı. :: 83
+Kûfe sayımına göre Kehf sûresindeki âyetlerin sayısı. :: 110
+Adını O gün "diz çöken" ümmetlerden alan sûre. :: Câsiye sûresi
+## 500
+Nâfi'nin رحمة الله عليه kıraatinin iki râvisi. :: Kālûn ve Verş رحمة الله عليهما
+Âsım'ın رحمة الله عليه kıraatinin iki râvisi. :: Şu'be ve Hafs رحمة الله عليهما
+en-Neşr'i ve el-Mukaddimetü'l-Cezeriyye manzumesini yazan, h. 833 (m. 1429) yılında vefat eden kıraat imamı. :: İbnü'l-Cezerî رحمة الله عليه
+İmam Şâtıbî'nin رحمة الله عليه (vefatı h. 590 / m. 1194) yedi kıraate dair meşhur manzumesi. :: Hırzü'l-Emânî (Şâtıbiyye)
+Yedi kıraate dair et-Teysîr'i yazan, h. 444 (m. 1053) yılında vefat eden Endülüslü âlim. :: Ebû Amr ed-Dânî رحمة الله عليه
+Her âyetinde "Allah" lafzı geçen sûre. :: Mücâdele sûresi
+İbn Abbas'tan (رِضْوَانُ اللَّهِ عَلَيْهِمَا) gelen bir rivayete göre birçok âlimin son inen âyet saydığı âyet. :: Bakara 2:281
+Kur'ân'ın benzerinin getirilemezliğine verilen ad. :: İ'câz
+Hûd sûresinde inkârcılardan onun benzeri bu kadar sûre getirmeleri istenir. :: On
+Bakara sûresinde inkârcılardan onun benzeri bu kadar sûre getirmeleri istenir. :: Bir
+Benî İsrâil sûresi diye de bilinen sûre. :: İsrâ sûresi
+Adını tek bir harften alan iki sûre. :: Sâd ve Kāf
+Her sûredeki âyet sıralamasının, icmâ ile Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ tarafından belirlendiğini ifade eden terim. :: Tevkīfî
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ, Allah'ın Ona ﷺ Beyyine sûresini kendisine okumasını emrettiğini söylediği ve ağlayan sahâbî. :: Übey b. Kâ'b ﵁
+Mushaf'a ilk hareke noktalarını koyduğu kabul edilen, h. 69 (m. 688) yılında vefat eden Basralı nahiv âlimi. :: Ebü'l-Esved ed-Düelî رحمة الله عليه
+Bugünkü hareke işaretlerini (üstün, ötre, esre) koyduğu kabul edilen, h. 2. asır (m. 8. yüzyıl) Basralı âlim. :: Halîl b. Ahmed el-Ferâhîdî رحمة الله عليه
+Medine'de basılan meşhur Mushaf, Hafs رحمة الله عليه rivayetine ve bu âyet sayımına uyar. :: Kûfe sayımı
+Ebû Amr ed-Dânî'nin رحمة الله عليه âyet sayımına dair kitabı. :: el-Beyân fî Addi Âyi'l-Kur'ân
+Suyûtî'nin رحمة الله عليه Kur'ân ilimlerine dair büyük kitabı. :: el-İtkān fî Ulûmi'l-Kur'ân
+Zerkeşî'nin رحمة الله عليه Kur'ân ilimlerine dair kitabı. :: el-Burhân fî Ulûmi'l-Kur'ân
+"Rabbine andolsun ki, seni hakem kılmadıkça iman etmiş olmazlar" âyetinin bulunduğu sûre (meali). :: Nisâ sûresi
+Şâfiî ve Hanbelî sayımına göre iki secde âyeti bulunan sûre. :: Hac sûresi
+Sâd sûresindeki secde, bu mezhepte tilâvet secdesi değil şükür secdesi sayılır. :: Şâfiî mezhebi
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ Necm sûresinde secde etti; orada bulunan herkes secde etti, bu kişi hariç. :: Yaşlı bir adam (alnına toprak kaldırdı)
+Siyer-i Nebî'de rivayet edildiğine göre cinlerin Sevgilimiz ve Efendimiz Hz. Muhammed'i ﷺ Kur'ân okurken dinlediği yer. :: Nahle
+"İki doğunun ve iki batının Rabbi"nden söz eden sûre (meali). :: Rahmân sûresi
+Aralarında bir engel bulunan iki denizden, inci ve mercandan söz eden sûre. :: Rahmân sûresi
+Göklerle yerin bitişikken ayrıldığını bildiren sûre. :: Enbiyâ sûresi
+Ana rahmindeki gelişimi nutfe, alaka ve mudğa şeklinde anlatan sûre. :: Mü'minûn sûresi
+Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ "En yakın akrabanı uyar" denilen sûre (meali). :: Şuarâ sûresi
+Kur'ân'ın müminler için "bir hidayet ve şifa" olduğunun bildirildiği sûre. :: Fussilet sûresi
+"Biz Kitapta hiçbir şeyi eksik bırakmadık" âyetinin bulunduğu sûre (meali). :: En'âm sûresi
+Hz. Musa'nın ﵇ "Rabbim, göğsümü genişlet" dediği sûre (meali). :: Tâhâ sûresi
+"Tâ Sîn Mîm" ile başlayan iki sûreden ilki. :: Şuarâ sûresi
+"Kâf Hâ Yâ Ayn Sâd" ile başlayan sûre. :: Meryem sûresi
+"Elif Lâm Mîm Sâd" ile başlayan sûre. :: A'râf sûresi
+"Elif Lâm Mîm Râ" ile başlayan sûre. :: Ra'd sûresi
+"Hâ Mîm Ayn Sîn Kāf" ile başlayan sûre. :: Şûrâ sûresi
+Ayrı harflerle başlayan sûre başlangıçlarının en uzunu bu kadar harften oluşur. :: 5
+Adını cennetle cehennem arasındaki "yüksek yerler"den alan sûre. :: A'râf sûresi
+Adını "istişare"den alan sûre. :: Şûrâ sûresi
+Adını "tartışan kadın"dan alan sûre (meali). :: Mücâdele sûresi
+Adını "imtihan edilen kadın"dan alan sûre (meali). :: Mümtehine sûresi
+Adını "aldanış ve kazanç"tan alan sûre (meali). :: Teğâbün sûresi
+Adını "ganimetler"den alan sûre (meali). :: Enfâl sûresi

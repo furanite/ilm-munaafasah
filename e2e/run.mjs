@@ -507,15 +507,15 @@ try {
       if (mode !== 'picture') {
         // The same item in Urdu and Arabic: its own translation, not the English.
         const item = await page.evaluate(() => { const g = JSON.parse(localStorage.getItem('gg.game.ilm.v1')); return g.modeRound.items[g.modeState.i] })
-        assert(item.qUr && item.qAr, `${cat} ${mode} item has Arabic and Urdu`)
-        for (const lang of ['ur', 'ar']) {
+        assert(item.qUr && item.qAr && item.qTr, `${cat} ${mode} item has Arabic, Urdu and Turkish`)
+        for (const lang of ['ur', 'tr', 'ar']) {
           await page.evaluate((lang) => { const s = JSON.parse(localStorage.getItem('gg.settings.ilm.v1') || '{}'); localStorage.setItem('gg.settings.ilm.v1', JSON.stringify({ ...s, lang })) }, lang)
           await page.reload()
-          await page.getByRole('button', { name: /resume game|متابعة اللعبة|کھیل جاری رکھیں/i }).first().click()
+          await page.getByRole('button', { name: /resume game|متابعة اللعبة|کھیل جاری رکھیں|oyuna devam et/i }).first().click()
           await page.waitForSelector(sel)
-          // Urdu is only offered in the Munaafasatul Ilm build; the general build stays on English for it.
-          if (lang === 'ur' && (await page.getAttribute('html', 'lang')) !== 'ur') continue
-          const want = (lang === 'ur' ? item.qUr : item.qAr).split(' | ')
+          // Urdu and Turkish are only offered in the Munaafasatul Ilm build; the general build stays on English for them.
+          if (lang !== 'ar' && (await page.getAttribute('html', 'lang')) !== lang) continue
+          const want = (lang === 'ur' ? item.qUr : lang === 'tr' ? item.qTr : item.qAr).split(' | ')
           const shown = mode === 'odd' ? await page.locator(sel).allTextContents() : [await page.textContent(sel)]
           assert(JSON.stringify(shown.map((x) => x.trim())) === JSON.stringify(want.map((x) => x.trim())), `${lang} ${mode} shows ${JSON.stringify(shown)}, wanted ${JSON.stringify(want)}`)
           await page.screenshot({ path: `${SHOTS}/mode-${mode}-${lang}.png` })

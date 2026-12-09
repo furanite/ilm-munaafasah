@@ -85,7 +85,7 @@ export default function Practice({ t, lang, index, custom, pools, onBack }: Prop
 
   const card = deck?.[i]
   const qText = card ? (qOf(card.q, lang)) : ''
-  const versions = card ? [card.q.q, card.q.qAr, card.q.qUr] : []
+  const versions = card ? [card.q.q, card.q.qAr, card.q.qUr, card.q.qTr] : []
   const allText = versions.join('\n')
   useEffect(() => {
     if (!qText) return

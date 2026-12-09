@@ -1,0 +1,163 @@
+# Turkish for isl-akhirah.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Ahiret
+## 100
+Ölümden sonraki hayata verilen ad. :: Ahiret
+Duyularımızın ötesindeki, ancak vahiyle bilinebilen âlem. :: Gayb (görünmeyen âlem)
+Ahirette mükâfat yurdu olan bahçe. :: Cennet
+Ahirette ceza yeri. :: Cehennem
+Ölüm ile kıyamet günü arasındaki hayat. :: Berzah
+Ölülerin diriltileceği gün. :: Kıyamet günü (Yevmü'l-kıyâme)
+Dünyanın sonunda üflenecek boru. :: Sûr
+Amellerin tartılacağı terazi. :: Mîzan
+Cehennemin üzerine kurulan ve herkesin geçeceği köprü. :: Sırat
+Her insana verilecek amel defteri. :: Kitap (amel defteri)
+Müminler amel defterlerini bu ellerinden alır. :: Sağ el
+Dumansız ateşten yaratılan varlıklar. :: Cinler
+Hz. Âdem'e ﵇ secde etmeyi reddeden cin. :: İblis
+Melekler ﵈ bundan yaratıldı. :: Nur
+Kıyametten önce çıkacak olan sahte mesih. :: Deccal
+Âhir zamanda yeniden gelecek olan mübarek peygamber ﵇. :: Hz. İsa ﵇
+Kıyametin yaklaştığını gösteren alametlere verilen ad. :: Eşrâtü's-sâa (kıyamet alametleri)
+Yaygın görüşe göre hesap günü, Sûr'a bu kadar kez üflendikten sonra başlar. :: İki kez
+Ne zaman geleceğini yalnızca Allah'ın bildiği şey. :: Kıyamet saati (es-Sâa)
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ Allah'tan istememizi tavsiye ettiği cennetin en yüksek derecesi (mealen). :: Firdevs
+Kur'ân-ı Kerîm'e göre her nefis neyi tadacaktır? (meali) :: Ölümü
+Ölüm anında ruhları alan melek ﵇. :: Ölüm meleği ﵇ (Melekü'l-mevt)
+Amellerimizi yazan değerli kâtipler. :: Kirâmen kâtibîn ﵈
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ kıyamet günündeki havuzu. :: Havz (Kevser havuzu)
+Kıyamet günü Allah'ın izniyle birinin lehine aracılık etmek. :: Şefaat
+Muhammed sûresine göre cennette su, süt, temiz içecek ve bundan ırmaklar vardır. :: Bal
+Cennet ehli bundan elbiseler giyecek. :: İpek
+Âl-i İmrân sûresine göre cennetin genişliği bunlar kadardır. :: Gökler ve yer
+Fâtiha sûresine göre Allah hangi günün sahibidir? (meali) :: Din (hesap) günü
+Cehennemin yakıtı insanlar ve bunlardır. :: Taşlar
+Zuhruf sûresinde adı geçen, cehennemin bekçisi olan melek ﵇. :: Mâlik ﵇
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, kabirleri ziyaret edin, çünkü size bunu hatırlatır buyurdu. :: Ahireti (ölümü)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, son sözü bu olanın cennete gireceğini buyurdu. :: Lâ ilâhe illallah
+Cennetin güzel gözlü, tertemiz eşleri. :: Hûrü'l-în
+Kulun ibadetlerden ilk hesaba çekileceği şey. :: Namaz
+Kıyamet günü sonunda bütün insanlar için şefaat edecek olan zat. :: Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ
+Yerin ağırlıklarını dışarı çıkarmasını anlatan sûre. :: Zilzâl sûresi
+Adı "kapı çalan büyük felaket" anlamına gelen sûre. :: Kāria sûresi
+## 200
+Kabirde ölüleri sorguya çeken melekler ﵈. :: Münker ve Nekir ﵉
+Kabirdeki üç soru: Rabbin kim, dinin ne ve bu. :: Peygamberin kim (Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ)
+Meâric sûresine göre kıyamet gününün süresi bu kadar yıl olarak bildirilir. :: 50.000
+Büyük bir alamet olarak güneş bu yönden doğacak. :: Batıdan
+Âhir zamanda seddi aşıp çıkacak olan iki kavim. :: Ye'cûc ve Me'cûc
+Ye'cûc ve Me'cûc'e karşı seddi yapan hükümdar. :: Zülkarneyn
+Büyük bir alamet olarak insanlarla konuşacak olan canlı. :: Dâbbetü'l-arz
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ soyundan gelecek ve adaletle hükmedecek olan hidayete erdirilmiş önder. :: Mehdî
+Hz. İsa ﵇, bu şehrin doğusundaki beyaz minarenin yanına inecek. :: Şam (Dımaşk)
+Deccal'in kör olan gözü. :: Sağ gözü
+İlk on âyeti Deccal'den koruyan sûre (mealen). :: Kehf sûresi
+Cennette oruç tutanlara ait kapı. :: Reyyân
+Cennetin kapılarının sayısı. :: 8
+Cehennemin kapılarının sayısı. :: 7
+Cennette Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ verilen nehir. :: Kevser
+Cehennemde meyveleri şeytanların başlarına benzeyen ağaç. :: Zakkum
+Cennet ile cehennem arasındaki sur; aynı zamanda bir sûrenin adı. :: A'râf
+Bütün yaratılmışların bir araya toplanacağı güne verilen ad. :: Yevmü'l-haşr
+Cennet ehlinin en büyük sevinci bu olacak. :: Allah'ı görmek (rü'yetullah)
+Vâkıa sûresi insanları üçe ayırır: öne geçenler, sağdakiler ve bunlar. :: Soldakiler (ashâbü'l-meşeme)
+Sekar'ın başına konan bekçilerin sayısı. :: 19
+Cehennem ehline içirilecek kaynar su. :: Hamîm
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ havuzundan içen bir daha bunu hissetmeyecek. :: Susuzluk
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, dünya ateşinin cehennem sıcaklığının bu kadar parçasından biri olduğunu buyurdu. :: Yetmiş
+Sırat kıldan ince ve bundan keskindir. :: Kılıç
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Deccal'in iki gözü arasında her müminin okuyabileceği bu kelimenin yazılı olduğunu buyurdu (mealen). :: Kâfir
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, kıyamet alametlerinden olarak yalınayak, fakir çobanların bunda yarışacağını bildirdi (mealen). :: Yüksek binalar yapmakta
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, ilmin insanlardan söküp alınmayacağını, bunların vefatıyla kaldırılacağını buyurdu (mealen). :: Âlimler (ulemâ)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Allah'ın kulun tövbesini ruhu buraya gelinceye kadar kabul edeceğini buyurdu (mealen). :: Boğaz (can çekişme anı)
+Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ göre ameller neye göre değerlendirilir? (mealen) :: Sonlarına göre
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, kalbinde bu ağırlıkta iman bulunanın cehennemden çıkarılacağını buyurdu (mealen). :: Hardal tanesi (zerre)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, kabir ehline bu sözle selam vermemizi öğretti. :: Selam size, ey bu diyarın sakinleri
+İnsân sûresinde adı geçen cennet pınarı. :: Selsebîl
+Cennette hizmet eden ve hiç yaşlanmayan gençler. :: Vildânün muhalledûn
+İyilerin amel defterinin saklandığı yer. :: İlliyyîn
+Amel defteri sol eline verilen kişi bunu söyleyecek (meali). :: "Keşke bana kitabım verilmeseydi"
+Son teşehhüdden sonra Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ dört şeyden Allah'a sığınırdı: cehennem azabı, hayat ve ölüm fitnesi, Deccal fitnesi ve bu. :: Kabir azabı
+"Yeryüzündeki her şey yok olacaktır" (meali) âyeti bu sûrededir. :: Rahmân sûresi
+En son sınırdaki sedir ağacı. :: Sidretü'l-Müntehâ
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ havuzu sütten beyaz ve bundan tatlıdır. :: Bal
+Kur'ân'da adı geçen ve imtihan olarak Babil'de sihir öğreten iki melek ﵉. :: Hârût ve Mârût ﵉
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, "lezzetleri yıkanı" çokça anmamızı tavsiye etti (mealen); kastedilen budur. :: Ölüm
+Kendisinden sonra tövbenin artık kabul edilmeyeceği ilk alamet için kullanılan ifade. :: Güneşin batıdan doğması
+Deccal'in giremeyeceği iki şehir. :: Mekke-i Mükerreme ve Medine-i Münevvere
+"Kıyamet yaklaştı ve ay yarıldı" diye başlayan sûre (meali). :: Kamer sûresi
+## 300
+Hadîs-i şerîfte "halis bir ekmek gibi beyaz bir düzlük" diye anlatılan, insanların toplanacağı yer (mealen). :: Mahşer (toplanma meydanı)
+Kıyamet günü ilk giydirilecek olan. :: Hz. İbrahim ﵇
+Allah'ın gölgesinde gölgelenecek yedi kişi arasında adil yönetici ve bu genç vardır. :: Allah'a ibadet ederek yetişen genç
+İnsanlar arasında ilk hükme bağlanacak mesele. :: Kan dökme (cinayet)
+İnsanların şefaat için ilk gideceği, onları başkasına yönlendiren mübarek peygamber ﵇. :: Hz. Âdem ﵇
+Kıyamet günü kabri ilk açılacak olan zat. :: Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, şefaatinin ümmetinden bunları işleyenler için olduğunu buyurdu (mealen). :: Büyük günahlar
+Kıyamet günü müminlerin önünde koşan ışık. :: Nur
+Kıyamet günü "el-Hâkka", "el-Kāria" ve "her şeyi kuşatan" anlamındaki bu isimle de anılır. :: el-Gāşiye
+Kıyameti anlatan ve "Güneş dürüldüğü zaman" diye başlayan sûre (meali). :: Tekvîr sûresi
+İnsanları kaplayacak duman büyük alametlerden biridir. Arapça adı. :: ed-Duhân
+Huzeyfe b. Esîd'in ﵁ hadisinde sayılan büyük alametlerin sayısı. :: 10
+Kıyamet öncesinde insanları toplayacak ateş bu diyardan çıkacak. :: Yemen (Aden)
+Cennet ehli Allah'ı, ayın bu gecede görüldüğü gibi görecek (mealen). :: Dolunay gecesi
+Cennete en son girecek kişiye dünya ve onun bu kadar katı vaat edilir. :: On
+Cennet ile cehennem arasındaki yüksek yerlerde bulunan kimselerin adı. :: Ashâbü'l-A'râf
+Defnedildikten sonra insanlar uzaklaşırken ölü bunu işitir. :: Ayak seslerini
+Şehitlerin ruhları, cennette dolaşan bunların içindedir. :: Yeşil kuşlar
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ rüyasında küçük yaşta vefat eden çocuklar bir bahçede bu mübarek peygamberle ﵇ birlikteydi. :: Hz. İbrahim ﵇
+Ehl-i sünnet akidesine göre büyük günahlarla ölen mümin böyle değildir. :: Cehennemde ebedî kalıcı
+Hz. Osman ﵁ kabirlerin başında ağlardı, çünkü Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ kabri böyle nitelemişti. :: Ahiret duraklarının ilki
+Bu sahâbînin vefatıyla Rahmân'ın Arşı titredi. :: Sa'd b. Muâz ﵁
+İnsanlar Sırat'ı amelleri ölçüsünde geçer: göz açıp kapayıncaya kadar, şimşek, rüzgâr, kuşlar ve bu şekilde. :: Hızlı atlar (ve binicileri)
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ havuzunun uzunluğu bu kadar yolculuktur. :: Bir aylık
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ havuzundaki kâseler bunlar kadar çoktur. :: Gökteki yıldızlar
+Hz. İsa ﵇ haçı kıracak, domuzu öldürecek ve bunu kaldıracak. :: Cizye
+Bir kıyamet alameti: Cariye kimi doğuracak? (mealen) :: Efendisini (hanımını)
+Hümeze sûresinde adı geçen, "parça parça eden" ateş. :: Hutame
+Kāria sûresindeki "uçurum". :: Hâviye
+Kötülerin amel defterinin saklandığı yer. :: Siccîn
+Mutaffifîn sûresinde adı geçen, Allah'a yakın olanların içtiği cennet pınarı. :: Tesnîm
+İnsân sûresinde iyilerin içeceği buna karıştırılmıştır. :: Kâfur
+Fırat nehri bundan bir dağı açığa çıkaracak. :: Altın
+Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ vaat edilen övgü makamı. :: Makām-ı Mahmûd
+Hadîs-i şerîfe göre ümmetten hesapsız olarak cennete girecek olanların sayısı. :: 70.000
+## 400
+Sûr'u tutan ve üflemeye hazır bekleyen melek ﵇ (mealen). :: Hz. İsrafil ﵇
+Kabirdeki sorguya verilen ad. :: Fitnetü'l-kabr (kabir suali)
+"Küçük kıyamet" bunun adıdır. :: Ölüm
+Kurtubî'nin رحمة الله عليه ölüm ve ahiret hakkındaki kitabı. :: et-Tezkira bi-Ahvâli'l-Mevtâ ve Umûri'l-Âhira
+Suyûtî'nin رحمة الله عليه kabirdeki ölülerin hâline dair kitabı. :: Şerhu's-Sudûr
+Gazâlî'nin رحمة الله عليه, İhyâ'nın son kitabı olan ölüm ve ahiret hakkındaki bölümü. :: Kitâbu Zikri'l-Mevt ve Mâ Ba'dehû
+Kıyametten önce bütün yaratılmışların yok olmasına verilen ad. :: el-Fenâ
+Sûr'a iki üfleyiş: bayılma (ölüm) üfürüşü ve bu. :: Diriliş üfürüşü
+Ebû Hüreyre ﵁, iki üfleyiş arasının gün, ay ya da yıl demeden bu sayı olduğunu rivayet etti. :: Kırk
+Cennette bir atlı, tek bir ağacın gölgesinde bu kadar yıl yol alabilir. :: 100
+Yedinci kat gökte bulunan ve her gün 70.000 meleğin ﵈ ziyaret ettiği ev. :: el-Beytü'l-Ma'mûr
+Bitâka hadisinde amellerin iki kefesi: birinde günahlar, diğerinde bu kart. :: "Lâ ilâhe illallah" yazılı kart
+Sırat'ı ilk geçecek olanlar. :: Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ ve Onun ﷺ ümmeti
+Ehl-i sünnet akidesinde Mîzan'ın bunlara sahip olduğu bildirilir. :: İki kefe ve bir dil (ibre)
+Cennetin tuğlaları altın ve gümüştendir, harcı ise budur. :: Güzel kokulu misk
+Cennet ehlinin cennet çarşısını ziyaret ettiği gün. :: Cuma
+Hâkka sûresinde adı geçen, cehennemde yenen yara akıntısı. :: Gıslîn
+Gāşiye sûresinde cehennemde yiyecek olarak geçen dikenli bitki. :: Darî'
+Deccal 40 gün kalacak: bir günü bir yıl, bir günü bir ay, bir günü bu kadar, diğerleri bizim günlerimiz gibi. :: Bir hafta
+Mehdî'nin adı ve babasının adı bunlarla aynı olacak. :: Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ ve Onun ﷺ babasının isimleri
+Müminin ruhunun "cennet ağaçlarında asılı duran bir kuş" olduğu (meali) bu kitapta geçer. :: Muvatta' (İmam Mâlik)
+Hz. İsa ﵇ Deccal'i bu kapıda öldürecek. :: Lüd kapısı
+## 500
+Deccal'in öldürüp dirilteceği ve hakikati her zamankinden daha iyi bildiğini söyleyecek olan adam. :: Mümin bir genç
+Âhir zamanda Zü's-Süveykateyn denilen bir adam Kâbe'ye zarar vermek için bu diyardan gelecek. :: Habeşistan
+Ye'cûc ve Me'cûc'ün içip kurutacağı göl. :: Taberiye Gölü
+Ye'cûc ve Me'cûc'ten sonra Hz. İsa ﵇ ve müminler bu dağa sığınacak. :: Tûr Dağı
+Bir rivayete göre âhir zamanda her müminin ruhunu alacak rüzgâr bu yönden esecek. :: Yemen
+Büyük alametler arasındaki yere batmaların (hasf) sayısı. :: 3 (doğuda, batıda ve Arabistan'da)
+"Onlar kıyametin ansızın gelmesinden başka bir şey mi bekliyorlar?" (meali) âyeti alametlerinin geldiğini bildirir; sûresi. :: Muhammed sûresi (47:18)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, her peygamberin ﵈ bir tane bundan olduğunu ve Onunkine ﷺ en çok insanın geleceğini buyurdu (mealen). :: Havuz (havz)
+Kıyamet günü Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ taşıyacağı hamd sancağı. :: Livâü'l-Hamd
+70.000 kişi arasında olmayı isteyen ve kendisine "Sen onlardansın" denilen sahâbî (mealen). :: Ukkâşe b. Mihsan ﵁
+Sahîh-i Müslim'de "Cehennemden en son çıkacak olanı bilirim" (mealen) hadisini rivayet eden sahâbî. :: Abdullah b. Mes'ûd ﵁
+Ölümün bir koç sûretinde getirilip cennetle cehennem arasında kesilmesine verilen ad. :: Zebhu'l-mevt
+İbrahim el-Lekānî'nin رحمة الله عليه Sırat, Mîzan ve Havz'ı sayan Eş'arî akide manzumesi. :: Cevheretü't-Tevhîd
+Suyûtî'nin رحمة الله عليه ahiret hâllerine dair kitabı. :: el-Büdûru's-Sâfira fî Ahvâli'l-Âhira
+Beyhakî'nin رحمة الله عليه ölülerin diriltilmesine dair kitabı. :: el-Ba's ve'n-Nüşûr
+Bâcûrî'nin رحمة الله عليه Cevheretü't-Tevhîd şerhi. :: Tuhfetü'l-Mürîd

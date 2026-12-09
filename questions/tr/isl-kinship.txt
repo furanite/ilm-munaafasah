@@ -1,0 +1,215 @@
+# Turkish for isl-kinship.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Fıkıh: Akrabalık ve aile
+## 100
+Akrabalık bağlarını gözetip sürdürmek. :: Sıla-i rahim
+Anne babaya iyilik edip onlara karşı vazifesini yerine getirmek. :: Birr-i vâlideyn
+"Rahim" (ana rahmi, akrabalık) kelimesi, Allah'ın bu isminin geldiği kökten gelir. :: er-Rahmân
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, rızkının bollaşmasını ve ömrünün uzamasını isteyenin bunu yapmasını söylemiştir (manen). :: Akrabalık bağlarını gözetmek (sıla-i rahim)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, akrabalık bağını koparanın buraya giremeyeceğini söylemiştir (manen). :: Cennet
+Evliliğin Arapçadaki adı. :: Nikâh
+Kocanın evlenirken eşine vermesi gereken mal. :: Mehir
+Düğün yemeği. :: Velîme
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ: "Sizin en hayırlınız ___ en hayırlı olanınızdır" buyurmuştur (manen). :: Ailesine karşı
+"Biz insana anne babasına iyilik etmesini emrettik" âyetinde (meali) annenin onu hangi hâlde taşıdığı bildirilir? :: Zaaf üstüne zaaf (zorluk üstüne zorluk)
+Anne babaya "öf" demenin yasaklandığı sûre. :: İsrâ sûresi (17:23)
+"Rabbim, onlar beni küçükken nasıl yetiştirdilerse sen de onlara öyle merhamet et" (meali) duası bu sûrededir. :: İsrâ sûresi (17:24)
+Yetimlerin malı, onlar bu hâle erişinceye kadar korunur. :: Rüşd (olgunluk)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, kendisinin ﷺ ve yetime bakan kimsenin cennette şu ikisi gibi olacağını bildirmiştir. :: Bitişik tutulan iki parmak
+Asla evlenilemeyen yakın akrabaya verilen ad. :: Mahrem
+Süt yoluyla akraba olanlar da kan akrabaları gibi bu olur. :: Mahrem (süt akrabası)
+Yedinci günde kurban kesilerek yeni doğana isim verilmesi. :: Akîka
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Allah'a en sevimli isimlerin Abdullah ve bu isim olduğunu bildirmiştir. :: Abdurrahman
+Hasta bir akrabayı ziyaret etmek bunun bir parçasıdır. :: Sıla-i rahim (ve her Müslümanın hakkı)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, savaşa gitmek isteyen bir adama annesinin yanında kalmasını söyledi; çünkü cennet onun bu yerindedir. :: Ayaklarının altında
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, şirkten sonra en büyük günahlar arasında bunu saymıştır. :: Anne babaya isyan (ukûku'l-vâlideyn)
+İsrâ sûresinde, merhametten dolayı anne babaya hangi kanadın indirilmesi emredilir (meali)? :: Tevazu (alçak gönüllülük) kanadı
+Lokmân sûresinde Allah, kendisine şükürle birlikte kime de şükredilmesini emreder (meali)? :: Anne babaya
+Bakara sûresinde eşler birbiri için bu olarak anılır (meali). :: Elbise (libâs)
+Rûm sûresine göre Allah eşlerin arasına bu ikisini koymuştur (meali). :: Sevgi ve merhamet (meveddet ve rahmet)
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ dünyanın en güzel nimeti dediği şey. :: Sâliha bir eş
+Hz. Âişe ﵂, Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ evde bununla meşgul olduğunu söylemiştir. :: Ailesinin ﷺ işlerine yardım etmek
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ ilk eşi. :: Hz. Hatice ﵂
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ "O benden bir parçadır" (manen) buyurduğu kızı. :: Hz. Fâtıma ﵂
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ, Hz. Fâtıma ﵂ ile evlenen amcasının oğlu. :: Hz. Ali b. Ebû Tâlib ﵁
+Cennet gençlerinin efendileri olarak anılan iki torun. :: Hz. Hasan ve Hz. Hüseyin (رِضْوَانُ اللَّهِ عَلَيْهِمَا)
+Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ bebekken bakan Benî Sa'd'lı sütanne. :: Halîme es-Sa'diyye ﵂
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, küçüklerimize merhamet etmeyen ve büyüklerimize saygı göstermeyenin bu olmadığını söylemiştir. :: Bizden
+Evlenme teklifine verilen ad. :: Hıtbe (kız isteme)
+Hz. Hasan ﵁ doğduğunda sağ kulağına okunan çağrı. :: Ezan
+Kur'ân-ı Kerîm, adını anarak birbirinizden bir şey istediğiniz Allah'tan ve bundan sakınmayı emreder (meali). Bu nedir? :: Akrabalık bağlarını koparmaktan (rahimler)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, iyi sohbet ve muameleye en çok hak kazanan kişinin bu olduğunu söylemiştir. :: Annen
+Kur'ân-ı Kerîm kocalara eşleriyle nasıl geçinmelerini emreder (meali)? :: İyilikle (ma'rûf üzere)
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ bu kadar kızı vardı. :: Dört
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Hz. Hasan'ı ﵁ öptü ve çocuklarını hiç öpmeyen bir adama, merhamet etmeyene bunun gösterilmeyeceğini söyledi. :: Merhamet
+Bir Müslüman, din kardeşine bu süreden fazla küs duramaz. :: Üç gün
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ ailesine Arapça verilen ad. :: Ehl-i Beyt (رِضْوَانُ اللَّهِ عَلَيْهِمْ)
+Adını boşanmadan alan sûre. :: Talâk sûresi
+Müslüman bir kadın ancak bu tür bir erkekle evlenebilir. :: Müslüman bir erkek
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ iki kızıyla evlendiği için Zinnûreyn denilen sahâbî. :: Hz. Osman b. Affân ﵁
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, kadının dört şey için nikâhlandığını söylemiştir: malı, soyu, güzelliği ve bu. :: Dini
+Bir erkek, adaletli olmak şartıyla en fazla bu kadar kadınla evlenebilir. :: 4
+## 200
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, akrabalık bağını gözetenin sadece karşılık veren değil, bunu yapan kimse olduğunu buyurmuştur (manen). :: Kendisiyle bağı koparanlarla bağı sürdüren
+Akrabalarına iyilik ettiği hâlde onlardan kötülük gördüğünü söyleyen adama Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, onlara sanki bunu yediriyormuş gibi olduğunu söyledi (manen). :: Sıcak kül
+Fakir akrabalara harcamak bu iki sevabı kazandırır. :: Sadaka ve sıla-i rahim
+Kur'ân-ı Kerîm'e göre (31:15) gayrimüslim anne babaya da bu borçludur. :: Dünyada onlarla iyi geçinmek
+Bir çocuk, anne babasına bu konuda itaat etmez. :: Allah'a isyanda
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Rabbin rızasının bunun rızasında olduğunu buyurmuştur (manen). :: Babanın (anne babanın)
+Cihada katılmak isteyen adama Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, geri dönüp bunlara hizmet etmesini söyledi. :: Anne babasına
+Nikâh için îcâb (teklif) ve bu gerekir. :: Kabul (îcâb ve kabul)
+Nikâh için bu kadar şahit gerekir. :: İki
+Şâfiî, Mâlikî ve Hanbelî mezheplerinde kadının nikâhı için bu kişi gerekir. :: Velî
+Hanefî mezhebinde ergen ve akıllı bir kadın bunu yapabilir. :: Kendi nikâhını (dengiyle) kendisi kıyabilir
+Şâfiî ve Hanbelî mezheplerinde mehrin en azı. :: Belirli bir alt sınır yok (değeri olan her şey)
+Koca, eşi ve çocukları için bunu sağlamakla yükümlüdür. :: Nafaka
+Kur'ân-ı Kerîm'e göre tam emzirme süresi. :: İki yıl
+Kadının boşandıktan veya kocası vefat ettikten sonra beklediği süre. :: İddet
+Hamile olmayan dul kadının iddeti. :: 4 ay 10 gün
+Hamile kadının iddeti. :: Doğum yapıncaya kadar
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, dindar olanla evlenmeyi tavsiye etti ve "ellerin bununla dolsun" buyurdu (manen). :: Toprakla (bereket bul)
+Ahkâf sûresine göre (meali) çocuğun taşınması ve sütten kesilmesi toplam ne kadar sürer? :: Otuz ay
+Mağarada mahsur kalan üç kişiden biri, uyuyan anne babası için bütün gece bunu tutarak bekledi ve kurtuluşa vesile oldu. :: Bir kâse süt
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, bakire bir kızın nikâha rızasının bununla anlaşılacağını söylemiştir. :: Susmasıyla
+Daha önce evlenmiş bir kadın rızasını bununla bildirir. :: Sözle (açıkça söyleyerek)
+Bu durum varken bir kadına evlenme teklif edilmez. :: Başka bir Müslüman kardeşi istemişse (ve reddedilmemişse)
+Yeni evlilere yapılan dua, Allah'ın onları bunda bir araya getirmesini ister. :: Hayırda
+Rûm sûresine göre (meali) Allah eşleri, onlarda ne bulasınız diye yaratmıştır? :: Huzur (sükûn)
+Karı koca arasında ciddi bir geçimsizlik olursa Kur'ân-ı Kerîm iki aileden de bunun gönderilmesini söyler. :: Hakem
+Kur'ân-ı Kerîm (4:128) eşler arasındaki anlaşmazlıkta neyin daha hayırlı olduğunu bildirir (meali)? :: Barış (sulh)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, iki kızı ergenliğe erinceye kadar yetiştirenin kıyamet günü kendisiyle ﷺ şöyle olacağını bildirmiştir. :: Bitişik iki parmak gibi
+Bir hurmayı çiğneyip yeni doğanın damağına sürmeye verilen ad. :: Tahnîk
+Sünnet olmak (hitan), bunun beş özelliğinden biridir. :: Fıtrat
+Hadîs-i şerîfe göre erkek çocuk için akîka bu kadar koyundur. :: İki
+Evlatlıklarla ilgili âyete göre (meali) onlar kime nispet edilerek çağrılmalıdır? :: Babalarına
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, süt akrabalığının, bunun haram kıldığını nikâhta haram kıldığını söylemiştir. :: Kan bağı (neseb)
+Mâide sûresine göre Müslüman bir erkek, bu topluluktan iffetli bir kadınla evlenebilir. :: Ehl-i Kitap
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ Medine'de Hz. Mâriye'den ﵂ doğan oğlu. :: Hz. İbrahim ﵇
+Oğlu Hz. İbrahim ﵇ vefat ettiğinde Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, gözün yaşardığını ve bunun hüzünlendiğini söyledi. :: Kalbin
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ bir yolculukta Hz. Âişe ﵂ ile bunu yaptı; ilkinde Hz. Âişe kazandı. :: Koşu yarışı yaptı
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, mutlaka kabul edilen üç duadan birinin bu kişinin çocuğu için yaptığı dua olduğunu söylemiştir. :: Anne babanın
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, çocuklara yedi yaşında namazın emredilmesini, on yaşında ise yataklarının şöyle yapılmasını söylemiştir (manen). :: Ayrılması
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, mümin bir erkeğin mümin bir kadına buğzetmemesini, bir huyunu beğenmezse onun bununla hoşnut olacağını söylemiştir. :: Başka bir huyundan
+Bu kadar boşamadan sonra kadın başka biriyle evlenmedikçe yeniden nikâh kıyılamaz. :: 3
+Hadîs-i şerîfte iyilik sırasıyla şöyle sayılır: annen, annen, annen, sonra bu. :: Baban, sonra en yakın ve ondan sonraki yakınların
+Allah'ın en çok sevdiği amel sorulduğunda Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ vaktinde kılınan namazı, sonra bunu saymıştır (manen). :: Anne babaya iyilik
+## 300
+Kan bağı yüzünden evlenilmesi haram olan kadınlar arasında anne, kız, kız kardeş, halalar, teyzeler ve bunlar vardır. :: Yeğenler (kardeş kızları)
+Evlilik bağı (sıhriyet) yüzünden haram olanlar arasında eşin annesi ve bu vardır. :: Babanın eşi (üvey anne)
+İki kız kardeşle aynı anda evli olmak budur. :: Haram
+Bir kadınla onun halası veya teyzesini aynı anda nikâhta tutmak budur. :: Haram
+Hanefî ve Mâlikî mezheplerinde ilk iki yıl içinde az ya da çok her emzirme bunu sağlar. :: Süt akrabalığını
+Şâfiî ve Hanbelî mezheplerinde emzirme ancak bu kadar emzirmeyle süt akrabalığı doğurur. :: 5
+Hanefî mezhebinde, Ebû Hanîfe'nin رحمة الله عليه görüşüne göre süt akrabalığı doğuran emzirme süresi. :: 30 ay
+Ebû Hanîfe'nin رحمة الله عليه iki talebesi bu süreyi şöyle belirlemiştir. :: İki yıl
+Evlilikte "denklik" kuralının adı. :: Kefâet
+Hanefî mezhebinde kefâet, din ve soy dahil bu altı şeyde aranır. :: Soy, İslâm, hürriyet, dindarlık, mal, meslek
+Âyete göre adaletli olamamaktan korkarsanız bu kadar kadınla evlenin. :: Bir
+İddet içinde geri dönülebilen boşama. :: Talâk-ı ric'î
+Kadının mehri geri vererek ayrılık talep etmesi. :: Hul'
+Boşanmadan sonra küçük çocukların bakım ve terbiyesi. :: Hidâne (hazâne)
+Sevgilimiz ve Efendimiz Hz. Muhammed'den ﷺ annesi için dua istemesinin ardından annesi Müslüman olan sahâbî. :: Ebû Hüreyre ﵁
+Annesi, o İslâm'dan dönünceye kadar yemek yemeyeceğine yemin eden ve Ankebût 29:8 hakkında inen sahâbî. :: Sa'd b. Ebû Vakkâs ﵁
+Annesine cevap vermek yerine namaza devam eden ve annesinin aleyhine duası kabul olan İsrâiloğulları âbidi. :: Cüreyc
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, insanın bunu yaptığında kendi anne babasına sövmüş olacağını söylemiştir. :: Başkasının anne babasına söver, o da onunkine söver
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, baba vefat ettikten sonra en güzel iyiliğin bu kişilerle bağı sürdürmek olduğunu söylemiştir (manen). :: Babanın dostları (sevdikleri)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, insanın amcasının bunun gibi olduğunu söylemiştir. :: Babası (sınvu ebîhi)
+Ahzâb 33:5 inene kadar evlatlık olarak Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ adıyla anılan sahâbî. :: Zeyd b. Hârise ﵁
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ hükmetti: "Çocuk ___ aittir" (manen). :: Döşeğe (el-firâş), yani nikâh sahibine
+Hanımını hayız hâlindeyken boşayan ve ona geri dönmesi emredilen sahâbî. :: Abdullah b. Ömer (رِضْوَانُ اللَّهِ عَلَيْهِمَا)
+Dört mezhebe göre geçici evlilik (mut'a) budur. :: Haram
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ yolculuğa çıkarken hangi hanımının geleceğini bununla belirlerdi. :: Kur'a çekerek
+Kendi gününü Hz. Âişe'ye ﵂ bağışlayan mü'minlerin annesi. :: Hz. Sevde ﵂
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, vefatından sonra da bu hanımının dostlarına hediye göndermeye devam etti. :: Hz. Hatice ﵂
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Hz. Fâtıma ile Hz. Ali'ye (رِضْوَانُ اللَّهِ عَلَيْهِمَا) hizmetçi yerine yatarken bunları söylemeyi öğretti. :: Sübhânallah 33, elhamdülillah 33, Allahu ekber 34
+Hz. Fâtıma ﵂ içeri girdiğinde Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ bunu yapardı. :: Ayağa kalkar, onu öper ve kendi ﷺ yerine oturturdu
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ "Bu oğlum bir seyyiddir; Allah onun vesilesiyle iki topluluğun arasını bulacaktır" (manen) buyurduğu torunu. :: Hz. Hasan ﵁
+"Ey Ehl-i Beyt! Allah sizden ancak kiri gidermek istiyor" (meali) bu âyettir. :: Ahzâb 33:33
+Namazda okunan salavâtta Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ ile birlikte bunlar için de rahmet istenir. :: Onun ﷺ ailesi (Âl-i Muhammed)
+Hanımlar serbest bırakıldığında (33:28) Hz. Âişe ﵂ bunu seçti. :: Allah'ı ve Sevgilimiz ve Efendimiz Hz. Muhammed'i ﷺ
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, kadının kocası dışındaki bir yakını için en fazla bu kadar yas tutabileceğini söylemiştir (manen). :: Üç gün
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, bardakta bu kişinin içtiği yerden içerdi. :: Hz. Âişe ﵂
+Çocuklar anne babalarının odasına üç vakitte izin alarak girer: sabah namazından önce, öğle istirahatinde ve bu namazdan sonra. :: Yatsı
+Evlenilmesi haram olan kadınları sayan âyet. :: Nisâ 4:23
+Annesine iyiliği sebebiyle Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ övdüğü ve Hz. Ömer'e ﵁ ondan dua istemesini söylediği Yemenli. :: Üveys el-Karanî رحمة الله عليه
+Bundan önce boşanırsa mehrin yarısı ödenir. :: Gerdek (zifaf)
+## 400
+Hanefî mezhebinde anne, erkek çocuğun velayetini yaklaşık bu yaşa kadar üstlenir. :: 7
+Hanefî mezhebinde anne, kız çocuğun velayetini yaklaşık bu yaşa kadar üstlenir. :: 9 (ergenlik)
+Şâfiî mezhebinde temyiz çağındaki çocuk, yaklaşık bu yaşta anne ile baba arasında seçim yapar. :: 7
+Hanefî mezhebinde hidâne hakkında anneden sonra sırada olan kişi. :: Annenin annesi
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, hidânede teyzenin bunun yerinde olduğuna hükmetmiştir. :: Anne
+Hz. Hamza'nın ﵁ kızı, bakımı için bu teyzesine verildi. :: Teyzesine (Ca'fer'in hanımı)
+Fakir anne babanın nafakası bu kişiye düşer. :: Gücü yeten çocuklarına
+Hanefî mezhebinde fakir her mahrem akrabanın nafakası bu ölçüye göre gerekir. :: Mirasçılık ölçüsünde (miras payına göre)
+Şâfiî mezhebinde nafaka yalnızca bu akrabalara gerekir. :: Usûl ve fürû (anne baba ve çocuklar)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Hind'e ﵂ kocasının malından ne kadar alabileceğini söyledi? :: Kendisine ve çocuklarına yetecek kadarını, ma'rûf ölçüde
+Hind'in ﵂ cimri biri olduğunu söylediği kocası. :: Ebû Süfyân ﵁
+Dört ay veya daha uzun süre eşine yaklaşmamaya yemin etmek. :: Îlâ
+Eşini annesinin sırtına benzetmek; keffâret gerektiren bir günah. :: Zıhâr
+Zıhârın keffâreti köle azat etmek, olmazsa bu kadar ay oruç tutmaktır. :: Arka arkaya iki ay
+Koca, şahitsiz olarak eşini itham ettiğinde yapılan karşılıklı yemin. :: Liân
+Hayız gören boşanmış kadının iddeti. :: Üç kurû'
+Hanefî ve Hanbelî mezheplerinde "kurû'" bu anlama gelir. :: Hayızlar
+Şâfiî ve Mâlikî mezheplerinde "kurû'" bu anlama gelir. :: Temizlik dönemleri (tuhr)
+Yaşı sebebiyle hayız görmeyen boşanmış kadının iddeti. :: 3 ay
+Gerdekten önce boşanan kadının iddeti budur. :: Yoktur
+En kısa hamilelik süresinin altı ay olduğunu 46:15 ve 2:233. âyetlerden çıkaran sahâbî. :: Hz. Ali b. Ebû Tâlib ﵁
+Babası tarafından rızası olmadan evlendirilen ve nikâhı Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ tarafından bozulan kadın. :: Hansâ bint Hızâm ﵂
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Hz. Hamza'nın ﵁ kızıyla evlenemezdi; çünkü Hz. Hamza Onun ﷺ buydu. :: Onun ﷺ süt kardeşi
+Hevâzin esirleri arasında bulunan ve Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ ikram ettiği süt kardeşi. :: Şeymâ bint Hâris ﵂
+Dört mezhebe göre bir oturumda söylenen üç talâk bu kadar sayılır. :: Üç
+İki erkeğin mehirsiz olarak kızlarını birbirine vermesiyle yapılan nikâh. :: Şiğâr (haramdır)
+Talâk sûresine göre ric'î talâktan sonra eşe dönüşe bunlar şahit tutulmalıdır. :: İki âdil şahit
+Üçüncü talâktan sonraki ayrılığın adı. :: Beynûnet-i kübrâ (büyük ayrılık)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, boşanmış bir anneye bunu yapmadıkça çocuğuna daha çok hak sahibi olduğunu söyledi. :: Başkasıyla evlenmedikçe
+İki hanımı olup birine meyleden adam, kıyamet günü bu hâlde gelir. :: Bir yanı eğik (düşmüş) olarak
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ bir adama "Sen de malın da ___ aitsiniz" buyurdu (manen). :: Babana
+İbn Ömer (رِضْوَانُ اللَّهِ عَلَيْهِمَا), tavafta annesini sırtında taşıyan adama bunun karşılığını bile ödemediğini söyledi. :: Doğum sancısındaki tek bir iniltisinin
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ namaz kılarken kucağında taşıdığı torunu. :: Ümâme bint Ebi'l-Âs ﵂
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Hz. Hasan ve Hz. Hüseyin'i (رِضْوَانُ اللَّهِ عَلَيْهِمَا) dünyadaki iki ___ olarak andı. :: Reyhanı (reyhânetân)
+Gadîr-i Hum'da Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ üç kez "Size ___ hakkında Allah'ı hatırlatırım" buyurdu (manen). :: Ehl-i Beytim (رِضْوَانُ اللَّهِ عَلَيْهِمْ)
+Kisâ (aba) hadisinde Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ bu dört kişiyi abasının altına aldı. :: Hz. Ali, Hz. Fâtıma, Hz. Hasan ve Hz. Hüseyin (رِضْوَانُ اللَّهِ عَلَيْهِمْ)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Hz. Hatice ﵂ için "Bana onun ___ verildi" buyurdu (manen). :: Sevgisi
+Hz. Âişe ﵂, bu yeğeniyle konuşmamaya yemin etti; barıştıklarında keffâret olarak köleler azat etti. :: Abdullah b. Zübeyr (رِضْوَانُ اللَّهِ عَلَيْهِمَا)
+Hz. Ömer ﵁, kendisine verilen ipek bir elbiseyi Mekke'de henüz Müslüman olmamış bu yakınına gönderdi. :: Kardeşine
+Şâfiî mezhebinde bakire kızını ona sormadan evlendirebilen velî (sorması daha iyidir). :: Baba veya dede (velî-i mücbir)
+Hanefî mezhebinde hul' bu sayılır. :: Bir bâin talâk
+Hanefî mezhebinde bâin talâkla boşanıp iddet bekleyen kadına bu verilir. :: Nafaka ve mesken
+Hanefî mezhebinde mehrin en azı. :: 10 dirhem
+On çocuğu olduğunu ve hiçbirini öpmediğini söyleyen adam. :: Akra' b. Hâbis ﵁
+"Affetsinler, hoş görsünler; Allah'ın sizi bağışlamasını istemez misiniz?" (meali) bu âyettir. :: Nûr 24:22
+Mekke'de Halîme'den ﵂ önce Sevgilimiz ve Efendimiz Hz. Muhammed'i ﷺ emziren ve Ebû Seleme'yi ﵁ de emziren ilk sütanne. :: Süveybe
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, evlenmek istediği kişiyi görmenin caiz olduğunu bu sahâbîye söyledi. :: Muğîre b. Şu'be ﵁
+Hz. Ebû Bekir ﵁, Nûr 24:22 inene kadar bu fakir akrabasına yardımı kesmeye yemin etmişti. :: Mıstah b. Üsâse ﵁
+"Anne babaya ve yakın akrabaya" vasiyet ilk olarak bu âyette emredildi (meali). :: Bakara 2:180
+## 500
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, rahmin Arş'a asılı olduğunu ve bunu söylediğini bildirmiştir (manen). :: Beni gözeteni Allah gözetir, beni koparanı Allah koparır
+Bir adam nasıl tövbe edeceğini sorunca Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, teyzenin bunun yerinde olduğunu söyledi (manen). :: Anne (ona iyilik et)
+Hanefî mezhebinde eşin kendine ait ayrı bir meskende oturma hakkının adı. :: Süknâ (mesken)
+Hanefî mezhebinde iddet bekleyen dul kadın gündüz bunun için dışarı çıkabilir. :: İhtiyaçları (geçimi için çalışmak)
+Kocası öldürülen ve Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ iddetini evinde geçirmesini söylediği kadın sahâbî. :: Füreya bint Mâlik ﵂
+Hanefî mezhebinde mehir; gerdek, ölüm veya bununla tamamen gerekir. :: Sahih halvet (halvet-i sahîha)
+Mehir belirlenmeden ve gerdekten önce boşanan kadına verilen hediye. :: Müt'a (hediye)
+"Mehr-i misil", bu kadınların mehridir. :: Baba tarafından onun dengi olan kadınlar
+Hz. Âişe'ye ﵂ göre Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ hanımlarının mehri yaklaşık bu kadar dirhemdi. :: 500
+Verecek hiçbir şeyi olmayan bir sahâbîyi Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ bunu mehir kılarak evlendirdi. :: Bildiği Kur'ân'ı ona öğretmesi
+Yaygın rivayete göre Hz. Fâtıma'nın ﵂ mehri. :: Hz. Ali'nin ﵁ zırhı (el-hutamiyye zırhı)
+Hanefî mezhebinde kayıp (mefkûd) kocanın eşinin, asıl görüşe göre bekleme süresi. :: Akranları ölünceye kadar
+Mâlikî mezhebinde Hz. Ömer'in ﵁ kayıp koca için belirlediği bekleme süresi. :: 4 yıl, sonra vefat iddeti
+Mübâhele'de (3:61) Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ ailesinden bu kişilerle çıktı. :: Hz. Ali, Hz. Fâtıma, Hz. Hasan ve Hz. Hüseyin (رِضْوَانُ اللَّهِ عَلَيْهِمْ)
+Bedir'den sonra kocasının fidyesi için annesinin gerdanlığını gönderen, Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ kızı. :: Hz. Zeyneb ﵂
+Hz. Zeyneb'in ﵂ Bedir'den sonra annesinin gerdanlığıyla fidyesi ödenen ve daha sonra Müslüman olan kocası. :: Ebü'l-Âs b. Rebî ﵁
+Hz. Âişe'nin ﵂ anlattığı on bir kadın kıssasında Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, ona karşı bu adamın eşine olduğu gibi olduğunu söyledi. :: Ebû Zer'
+Hz. Hatice'ninkine ﵂ benzeyen bir ses duyan Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ "Allah'ım, bu ___" (manen) diyerek onun bu kız kardeşini andı. :: Hâle bint Huveylid ﵂
+Babasının vefatından üç gün sonra yasın hükmünü öğretmek için koku sürünen mü'minlerin annesi. :: Hz. Ümmü Habîbe ﵂
+Son (bâin) boşamadan sonra kendisine mesken ve nafaka verilmediğini rivayet eden kadın sahâbî. :: Fâtıma bint Kays ﵂
+Hanefî mezhebinde ihramlıyken kıyılan nikâh budur. :: Geçerli (sahih)
+Mâlikî mezhebinde evlilikte kefâet daha çok buna bakar. :: Din (ve kusurlardan salim olmak)
+Hanefî mezhebinde kadın, velîsinin rızası olmadan dengi olmayan biriyle evlenirse velî bunu yapabilir. :: Hâkimden ayırmasını isteyebilir
+Hanefî mezhebinde dul kadının iddeti bu andan itibaren başlar. :: Vefat anından (sonradan öğrense bile)
+Şâfiî mezhebinde tercih edilen görüşe göre hul' bu sayılır. :: Talâk (boşama)
+Kocasının zıhârı hakkında Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ ile tartışan ve Mücâdele sûresinin inmesine vesile olan kadın sahâbî. :: Havle bint Sa'lebe ﵂
+Havle bint Sa'lebe'nin ﵂ zıhârı Mücâdele sûresinin inmesine yol açan kocası. :: Evs b. Sâmit ﵁
+Hz. Ali ﵁, "Hasan" ve "Hüseyin" isimlerini Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ, kendisinin seçtiği bu isim yerine koyduğunu söyledi (manen). :: Harb
+Önceki kocası Ebû Seleme'den ﵁ olan çocukları Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ evinde büyüyen mü'minlerin annesi. :: Hz. Ümmü Seleme ﵂
+İmam Buhârî'nin رحمة الله عليه ilk bölümleri anne babaya iyilik üzerine olan kitabı. :: el-Edebü'l-Müfred

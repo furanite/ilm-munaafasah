@@ -24,7 +24,7 @@ const ALLOWED = new Set([
 describe('translated lines keep the honorific signs', () => {
   for (const f of files) {
     const id = f.replace(/\.txt$/, '')
-    for (const [lang, keys] of [['ar', ['qAr', 'aAr']], ['ur', ['qUr', 'aUr']]] as const) {
+    for (const [lang, keys] of [['ar', ['qAr', 'aAr']], ['ur', ['qUr', 'aUr']], ['tr', ['qTr', 'aTr']]] as const) {
       const p = join(dir, lang, f)
       if (!existsSync(p)) continue
       it(`${lang}/${f}`, () => {

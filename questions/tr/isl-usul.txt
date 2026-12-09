@@ -1,0 +1,140 @@
+# Turkish for isl-usul.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Fıkıh Usûlü
+## 100
+Hükümlerin kaynaklardan çıkarıldığı kuralları inceleyen ilim. :: Fıkıh usûlü
+Amelî hükümleri ayrıntılı delillerinden anlama ilmi. :: Fıkıh
+Ehl-i sünnet mezheplerinin ittifak ettiği dört temel delil. :: Kitap, Sünnet, İcmâ, Kıyas
+Bir dönemin ehil âlimlerinin bir hüküm üzerinde birleşmesi. :: İcmâ
+Ortak bir sebep nedeniyle bir hükmü yeni bir meseleye uygulamak. :: Kıyas
+Kıyastaki ortak sebep. :: İllet
+Kaynaklardan hüküm çıkarmaya ehil âlim. :: Müctehid
+Müctehidin bir hükme ulaşmak için harcadığı çaba. :: İçtihad
+Delilini bilmeden ehil bir âlimin hükmüne uymak. :: Taklid
+Bir âlimin bir soruya cevap olarak verdiği hüküm. :: Fetva
+Fetva veren kişi. :: Müftü
+Fıkıhta bir ekol. :: Mezhep
+Beş hüküm: farz, mendup, mubah, mekruh ve bu. :: Haram
+Yapılınca sevap kazanılan, terk edilince ceza gerektiren fiil. :: Vâcib (farz)
+Yapılınca sevap kazanılan, terk edilince ceza gerektirmeyen fiil. :: Mendup (müstehab)
+Ne sevap ne ceza gerektiren fiil. :: Mubah
+Terk edilince sevap kazanılan, yapılınca ceza gerektirmeyen fiil. :: Mekruh
+Yapılınca ceza gerektiren, terk edilince sevap kazanılan fiil. :: Haram
+Yemen'e gönderilen ve önce Kur'ân'a, sonra Sünnet'e, sonra kendi re'yine göre hüküm vereceğini söyleyen sahâbî. :: Hz. Muâz b. Cebel ﵁
+Fıkıh usûlünde hükümleri koyan Allah Teâlâ bu isimle anılır. :: eş-Şâri' (Kanun koyucu)
+Hükümlerin muhatabı olan, ergenliğe ermiş ve akıllı kişi. :: Mükellef
+Sünnet, Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ sözlerinden, Onun ﷺ fiillerinden ve bundan oluşur. :: Onun ﷺ onayları (takrir)
+Sonraki bir nassın önceki bir nassın hükmünü kaldırması. :: Nesih
+Her tabakada, yalan üzerinde birleşmeleri imkânsız olacak kadar çok kişinin rivayet ettiği hadîs. :: Mütevâtir
+Mütevâtir derecesine ulaşmayan hadîs. :: Âhâd
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, içtihad edip isabet eden hâkime iki sevap, içtihad edip yanılana da bunun verileceğini buyurmuştur. :: Bir sevap
+Abdest bunun için bir "şart"tır. :: Namaz
+## 200
+Hanefî mezhebi farzı, daha az kesin delille sabit olan bu hükümden ayırır. :: Vâcib
+Hanefî mezhebi mekruhu ikiye ayırır: harama yakın olan ve bu. :: Helale yakın olan (tenzîhen mekruh)
+Hanefîlerde "harama yakın mekruh" anlamındaki terim. :: Tahrîmen mekruh
+Kapsamına giren bütün fertleri içine alan genel lafız. :: Âm
+Bazılarına özgü olan lafız. :: Hâs
+"Mümin" kaydı olmadan "bir köle" gibi sınırlanmamış lafız. :: Mutlak
+"Mümin bir köle" gibi kayıtlı lafız. :: Mukayyed
+Usûlde emir, aksine delil yoksa bunu ifade eder. :: Vücûb
+Usûlde nehiy, aksine delil yoksa bunu ifade eder. :: Tahrîm
+Tek bir anlamı olan açık nas. :: Nas
+Kuvvetli bir anlamı olan ama başka bir anlama da açık lafız. :: Zâhir
+Birden fazla eşit anlamı olan lafız. :: Mücmel
+Şerîatın amaçları. :: Makâsıdü'ş-şerîa
+Şerîatın koruduğu beş temel: din, can, akıl, nesil ve bu. :: Mal
+Naslarda adı geçmeyen kamu yararını gözetmek. :: Maslahat-ı mürsele
+Maslahat-ı mürseleyi kullanmasıyla en çok bilinen mezhep. :: Mâlikî mezhebi
+Daha güçlü bir delil için kıyası terk etmek; Hanefîlerin bir yöntemi. :: İstihsan
+Zarara götüren yolları kapatmak. :: Sedd-i zerâi'
+Mâlikî mezhebinde delil sayılan Medine halkının uygulaması. :: Amel-i ehl-i Medîne
+Delil olarak örf. :: Örf
+Bazı âlimlerin görüş bildirip diğerlerinin sustuğu icmâ. :: İcmâ-ı sükûtî
+"Öf deme" ifadesinden vurmanın yasaklığını çıkarmak gibi, nassın daha kuvvetle uyduğu bir meseleye anlam taşımak. :: Mefhûm-i muvâfakat
+"Otlayan hayvanlar" ifadesinden beslenen hayvanlara zekât düşmediğini çıkarmak gibi, nassın dışarıda bıraktığına zıt hüküm vermek. :: Mefhûm-i muhâlefet
+Genel (âm) bir nassı başka bir delille daraltmak. :: Tahsîs
+Mutlak bir lafzı başka bir delille kayıtlamak. :: Takyîd
+Asıl, sözlük anlamında kullanılan kelime. :: Hakikat
+Bir ilgi sebebiyle sözlük anlamı dışında kullanılan kelime. :: Mecaz
+Anlamı kapalı (mücmel) olan bir nassı açıklamak. :: Beyân
+Güneşin batması bunun "sebeb"idir. :: Akşam namazı
+Vaktinde yapılan ibadet "edâ"dır; vaktinden sonra yapılırsa bu olur. :: Kazâ
+Her bir Müslümana ayrı ayrı düşen farz. :: Farz-ı ayn
+Yeterli sayıda kişi yerine getirince herkesten düşen farz. :: Farz-ı kifâye
+Fıkhın meşhur beş külli kaidesi "İşler ___ göredir" ile başlar (meali). :: Maksatlarına (niyetlere)
+## 300
+Aksi ispatlanana kadar bir durumun devam ettiğini kabul etmek. :: İstishâb
+Yeni Şâfiî mezhebinde tek başına bir sahâbî görüşü budur. :: Bağlayıcı delil değildir
+Kur'ân'da anlatılan ve neshedilmemiş önceki ümmetlerin hükümleri, diğerleri yanında bu mezhepte bizi de bağlar. :: Hanefî mezhebi (Mâlikî de)
+Kıyasın dört rüknü. :: Asıl, fer', hüküm ve illet
+Kıyasta asıl mesele. :: Asl
+Kıyasta yeni mesele. :: Fer'
+Emir veya nehiy içeren hükme verilen ad. :: Hüküm-i teklîfî
+Sebep, şart veya mâni belirleyen hükme verilen ad. :: Hüküm-i vaz'î
+Zorluk sebebiyle verilen kolaylık. :: Ruhsat
+Ruhsattan önceki asıl hüküm. :: Azîmet
+Nassın doğrudan lafzıyla anlaşılan anlam için Hanefî terimi. :: İbâretü'n-nas
+Nassın asıl amacı olmayan ama işaret ettiği anlam için Hanefî terimi. :: İşâretü'n-nas
+"Öf deme" ifadesinden vurmamanın anlaşılması gibi, öncelikle anlaşılan anlam için Hanefî terimi. :: Delâletü'n-nas
+Nassın anlamlı olabilmesi için takdir edilmesi gereken anlam için Hanefî terimi. :: İktizâü'n-nas
+Bir nassın zıt anlamı (mefhûm-i muhâlefet) bu mezhepte delil olarak kullanılmaz. :: Hanefî mezhebi
+Şâşî'nin رحمة الله عليه yazdığı, yeni başlayanların okuduğu kısa Hanefî usûl metni. :: Usûlü'ş-Şâşî
+İmâmü'l-Haremeyn'in رحمة الله عليه yeni başlayanlar için yazdığı Şâfiî usûl metni. :: el-Varakât
+Şemsü'l-eimme Serahsî'nin رحمة الله عليه Hanefî usûl kitabı. :: Usûlü's-Serahsî
+Yeni meselenin hükmü asıldan daha çok hak ettiği kıyas. :: Kıyâs-ı evlâ
+Bir hükmün illetinden ayrı olarak ardındaki hikmet. :: Hikmet
+Hayzın namaza engel olması gibi, varlığı hükmü engelleyen şey. :: Mâni
+Hanefî mezhebinde aslı sağlam ama bir vasfında kusur bulunan akde batıl değil bu denir. :: Fâsid
+Hanefî mezhebinde aslında kusur bulunan akde bu denir. :: Bâtıl
+Fıkıh usûlü üzerine yazılan ilk kitap. :: er-Risâle (İmam Şâfiî رحمة الله عليه)
+## 400
+Usûlde "mütekellimîn" yöntemini daha çok bu mezhepler izler. :: Şâfiî, Mâlikî ve Hanbelî
+İmamların hükümlerinden yola çıkan "fukahâ" usûl yöntemi bu mezhebin yoludur. :: Hanefî mezhebi
+İki yöntemi birleştiren kitaplar arasında İbnü's-Sââtî'nin el-Bedî'i ve İbnü'l-Hümâm'ın رحمة الله عليهما bu eseri vardır. :: et-Tahrîr
+Medine amelinin aksine olan âhâd hadîs hakkında Mâlikî görüşü. :: Medine ameli öne alınır
+Mürsel hadîs hakkında Şâfiî görüşü. :: Ancak bir destekle kabul edilir
+Güvenilir ilk dönem râvilerinin mürseli hakkında Hanefî görüşü. :: Kabul edilir
+Kıyasın şartlarından biri illetin böyle olmasıdır. :: Açık, istikrarlı ve uygun
+Muhtemel sebepleri deneyip eleyerek illeti bulmak. :: es-Sebr ve't-taksîm
+İlletin yeni meselede bulunduğunu tespit etmek. :: Tahkîku'l-menât
+İlleti ilgisiz unsurlardan arındırmak. :: Tenkîhu'l-menât
+İlleti nastan çıkarmak. :: Tahrîcü'l-menât
+Maslahatın üç derecesi: zarûriyyât, hâciyyât ve bu. :: Tahsîniyyât
+Çelişir görünen iki delilde ilk adım budur. :: Aralarını bulmak (cem')
+Uzlaştırılamazlarsa ve tarih biliniyorsa buna başvurulur. :: Nesih (sonraki öncekini kaldırır)
+Hanefî mezhebinde iki delil çeliştiğinde ilk adım budur. :: Tarihler biliniyorsa nesih
+Bir delili diğerine üstün tutmak. :: Tercîh
+Müctehid tabakaları arasında mutlak müctehid ve mezhep içindeki bu vardır. :: Müctehid fi'l-mezheb
+Hanefî âlimi İbn Kemal Paşa رحمة الله عليه fakihleri bu kadar tabakaya ayırmıştır. :: 7
+Hanefî mezhebi, herkesin karşılaştığı ve bu yüzden yaygın olarak bilinmesi gereken bir konuda âhâd hadîsi kabul etmez. Bu konuya ne denir? :: Umûmü'l-belvâ (mâ te'ummü bihi'l-belvâ)
+Hanefî mezhebinde âhâd hadîsle bir Kur'ân nassına şart eklemek bu sayılır. :: Nesih
+Birkaç mezhebin kolay görüşlerini tek bir amelde birleştirip hiçbir mezhebin kabul etmeyeceği bir sonuç ortaya çıkarmak. :: Telfîk
+Şâtıbî'nin رحمة الله عليه birçok hükmü bir araya getirerek şerîatın amaçlarını ispatlamak için kullandığı yöntem. :: İstikrâ (tümevarım)
+Öğle namazının zevalden ikindiye kadar olması gibi vakti geniş olan vâcib. :: Vâcib-i muvassa'
+Keffâretteki seçenekler gibi birkaç seçenekten biriyle yerine getirilebilen vâcib. :: Vâcib-i muhayyer
+Bir vâcibin onsuz yerine getirilemediği şey de böyledir. :: Vâcib
+## 500
+Gazâlî'nin رحمة الله عليه "el-Menhûl" adlı usûl kitabı bu hocasının zamanında yazılmıştır. :: İmâmü'l-Haremeyn el-Cüveynî رحمة الله عليه
+Seyfeddin el-Âmidî'nin رحمة الله عليه Şâfiî usûl kitabı. :: el-İhkâm fî Usûli'l-Ahkâm
+Karâfî'nin رحمة الله عليه kendi metnine yazdığı şerh olan Mâlikî usûl kitabı. :: Şerhu Tenkîhi'l-Fusûl
+Mâlikî âlimi Bâcî'nin رحمة الله عليه usûle dair yazdığı eser. :: İhkâmü'l-Fusûl
+Ebû Ya'lâ'nın رحمة الله عليه Hanbelî usûl kitabı. :: el-Udde
+Genel (âm) lafzın da hâs gibi "kat'î" (kesin) olduğuna dair Hanefî ilkesi. :: Âm, delâletinde kesindir
+Şâfiîlerin, âmmın bu olduğuna dair ilkesi. :: Delâletinde zannîdir
+Hanefî mezhebinde genel bir nassı daraltan sonraki özel nassa bu denir. :: Kısmî nesih (nesh-i cüz'î)
+Şâtıbî'nin رحمة الله عليه el-Muvâfakât dışında bid'atler üzerine yazdığı kitap. :: el-İ'tisâm
+Abdülazîz el-Buhârî'nin رحمة الله عليه Usûlü'l-Pezdevî'ye yazdığı büyük Hanefî şerhi. :: Keşfü'l-Esrâr
+"Müsellemü's-Sübût" adlı Hanefî kitabını yazan Hintli âlim. :: Muhibbullah el-Bihârî رحمة الله عليه
+Abdülali el-Ensârî'nin رحمة الله عليه Müsellemü's-Sübût'a yazdığı şerh. :: Fevâtihu'r-Rahamût
+İbn Nüceym'in رحمة الله عليه el-Eşbâh'ının başında ortaya koyduğu temel kaide sayısı. :: 6
+Hanefî âlimi Debûsî'nin رحمة الله عليه imamların ihtilaf sebepleri üzerine yazdığı eser. :: Te'sîsü'n-Nazar
+Şâfiî usûl kitabı "el-Bahrü'l-Muhît"i yazan âlim. :: Bedreddin ez-Zerkeşî رحمة الله عليه
+Şâfiî usûl metni "Lübbü'l-Usûl" bunun özetidir. :: Cem'u'l-Cevâmi'
+Celâleddin el-Mahallî'nin رحمة الله عليه Cem'u'l-Cevâmi'e yazdığı şerh. :: el-Bedru't-Tâli' (Şerhu'l-Mahallî)
+Gazâlî'nin رحمة الله عليه fıkıh usûlüne dair büyük eseri. :: el-Mustasfâ
+İmâmü'l-Haremeyn'in رحمة الله عليه fıkıh usûlüne dair büyük eseri. :: el-Burhân
+Fahreddin er-Râzî'nin رحمة الله عليه fıkıh usûlüne dair büyük eseri. :: el-Mahsûl
+Beyzâvî'nin رحمة الله عليه, İsnevî'nin رحمة الله عليه Nihâyetü's-Sûl'de şerh ettiği kısa Şâfiî usûl metni. :: Minhâcü'l-Vusûl
+Sadrüşşerîa'nın رحمة الله عليه, Teftâzânî'nin رحمة الله عليه et-Telvîh'te şerh ettiği Hanefî usûl kitabı. :: et-Tavzîh
+Şinkıtlı Abdullah b. el-Hâc İbrâhim el-Alevî'nin رحمة الله عليه fıkıh usûlüne dair Mâlikî manzumesi. :: Merâki's-Suûd
+Tâceddin es-Sübkî'nin رحمة الله عليه İbnü'l-Hâcib'in رحمة الله عليه Muhtasarü'l-Müntehâ'sına yazdığı şerh. :: Ref'u'l-Hâcib

@@ -1,0 +1,259 @@
+# Turkish for kids-quran.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Kur'ân'ım
+## 100
+Kur'ân-ı Kerîm'in ilk sûresi. :: Fâtiha sûresi
+Kur'ân-ı Kerîm'in son sûresi. :: Nâs sûresi
+Kur'ân-ı Kerîm'in en uzun sûresi. :: Bakara sûresi
+Kur'ân-ı Kerîm bu dilde indirildi. :: Arapça
+Allah, Kur'ân-ı Kerîm'i mübarek peygamberlerin ﵈ sonuncusuna indirdi. O kimdir? :: Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ
+Kur'ân-ı Kerîm'i getiren melek ﵇. :: Hz. Cebrail ﵇
+Kur'ân-ı Kerîm'in her bir bölümüne bu ad verilir. :: Sûre
+Kur'ân-ı Kerîm'in her bir cümlesine bu ad verilir. :: Âyet
+Kur'ân-ı Kerîm bu ayda inmeye başladı. :: Ramazan
+Bakara sûresinin adı bu anlama gelir. :: İnek
+Kur'ân-ı Kerîm'in tamamını ezberleyen kişi. :: Hâfız
+Okumaya başlamadan önce "Kovulmuş şeytandan Allah'a sığınırım" deriz. Bunun Arapçası (meali). :: E'ûzü billâhi mine'ş-şeytâni'r-racîm
+Fîl sûresi, bu hayvanlarla gelen bir ordudan bahseder. :: Filler
+Hz. Süleyman'ın ﵇ kıssasında konuşan küçük bir böceğin adını taşıyan sûre. :: Neml sûresi (Karınca)
+Adını arılardan alan sûre. :: Nahl sûresi
+Adını örümcekten alan sûre. :: Ankebût sûresi
+Kur'ân-ı Kerîm Allah'ın kelâmıdır; onu bu yazmamıştır. :: Hiçbir insan
+Adını Hz. Yusuf'tan ﵇ alan sûre. :: Yûsuf sûresi
+Adını Hz. Nuh'tan ﵇ alan sûre. :: Nûh sûresi
+Adını Hz. Yunus'tan ﵇ alan sûre. :: Yûnus sûresi
+Adını Sevgilimiz ve Efendimiz Hz. Muhammed'den ﷺ alan sûre. :: Muhammed sûresi
+Adını mağaradan alan sûre. :: Kehf sûresi
+Adını güneşten alan sûre. :: Şems sûresi
+Adını aydan alan sûre. :: Kamer sûresi
+Adını geceden alan sûre. :: Leyl sûresi
+Adını incirden alan sûre. :: Tîn sûresi
+Adını tan vaktinden (şafaktan) alan sûre. :: Fecr sûresi
+Adını kuşluk vaktinin aydınlığından alan sûre. :: Duhâ sûresi
+Adını zamandan (asırdan) alan sûre. :: Asr sûresi
+Adını filden alan sûre. :: Fîl sûresi
+Adını hayvanlardan (davarlardan) alan sûre. :: En'âm sûresi
+Adını kadınlardan alan sûre. :: Nisâ sûresi
+Adını yemekle donatılmış sofradan alan sûre. :: Mâide sûresi
+Adını gök gürültüsünden alan sûre. :: Ra'd sûresi
+Adını yıldızdan alan sûre. :: Necm sûresi
+Adını kalemden alan sûre. :: Kalem sûresi
+Adını nurdan (ışıktan) alan sûre. :: Nûr sûresi
+Adını mü'minlerden alan sûre. :: Mü'minûn sûresi
+Adını mübarek peygamberlerden ﵈ alan sûre. :: Enbiyâ sûresi
+Adını Hz. Meryem'in ﵍ ailesi olan İmrân ailesinden alan sûre. :: Âl-i İmrân sûresi
+Adını hikmetli bir insan olan Lokmân'dan alan sûre. :: Lokmân sûresi
+Adını mülkten (hükümranlıktan) alan sûre. :: Mülk sûresi
+Adını Rahmân olan Allah'ın isminden alan sûre. :: Rahmân sûresi
+Mushaf'a dokunmadan önce bu gereklidir (dört mezhep de bunda birleşir). :: Abdest
+Kur'ân-ı Kerîm, onu ağır ağır ve açık açık okumamızı emreder. Bu okuyuşun adı. :: Tertîl
+Kur'ân-ı Kerîm okunduğunda onu dinlemeli ve böyle olmalıyız. :: Sessiz
+Kur'ân-ı Kerîm'i ezberlemeye verilen ad. :: Hıfz
+Adını Hz. Hûd'dan ﵇ alan sûre. :: Hûd sûresi
+## 200
+Kur'ân-ı Kerîm'deki sûre sayısı. :: 114
+Kur'ân-ı Kerîm bu kadar cüze ayrılır. :: 30
+Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ inen ilk kelime. :: İkra' (Oku)
+İlk âyetlerin indiği mağara. :: Hira mağarası
+İhlâs sûresi bize Allah'ın böyle olduğunu anlatır. :: Bir (tek)
+Kevser sûresi en kısa sûredir; bu kadar âyeti vardır. :: 3
+Bir orduya taş atan kuşları anlatan sûre. :: Fîl sûresi
+Fîl sûresindeki kuşların adı. :: Ebâbîl
+Kureyş sûresi insanlara bu evin Rabbine ibadet etmelerini söyler. :: Kâbe
+Ashâb-ı Kehf'in (Mağara Arkadaşlarının) kıssasını anlatan sûre. :: Kehf sûresi
+Kehf sûresini bu gün okumak sünnettir. :: Cuma
+Fâtiha sûresinin bu kadar âyeti vardır. :: 7
+Besmele ile başlamayan tek sûre. :: Tevbe sûresi
+Bir kadının kendi adını taşıyan tek sûre. :: Meryem sûresi
+Halk arasındaki bir söze göre "Kur'ân'ın kalbi" denen sûre. :: Yâsîn sûresi
+"Rabbinizin hangi nimetlerini yalanlayabilirsiniz?" âyetinin tekrar tekrar geçtiği sûre (meali). :: Rahmân sûresi
+İhlâs sûresinin bu kadar âyeti vardır. :: 4
+Nâs sûresinin bu kadar âyeti vardır. :: 6
+Felak sûresinin bu kadar âyeti vardır. :: 5
+Asr sûresinin bu kadar âyeti vardır. :: 3
+Fîl sûresinin bu kadar âyeti vardır. :: 5
+Kureyş sûresinin bu kadar âyeti vardır. :: 4
+Mâûn sûresinin bu kadar âyeti vardır. :: 7
+Kâfirûn sûresinin bu kadar âyeti vardır. :: 6
+Nasr sûresinin bu kadar âyeti vardır. :: 3
+Tebbet (Mesed) sûresinin bu kadar âyeti vardır. :: 5
+Bakara sûresinin sıra numarası. :: 2
+İhlâs sûresinin sıra numarası. :: 112
+Yâsîn sûresinin sıra numarası. :: 36
+Kehf sûresinin sıra numarası. :: 18
+30. cüze ilk kelimesinden dolayı çoğu zaman bu ad verilir. :: Amme cüzü
+Amme cüzünü başlatan sûre. :: Nebe' sûresi
+Nebe' sûresi "büyük" bir şeyden bahseder (meali). Bu nedir? :: Haber
+Kureyş sûresi kış yolculuğunu ve bu mevsimdeki yolculuğu anar. :: Yaz
+Fîl sûresine göre Allah o orduyu bunun gibi yaptı. :: Yenmiş ekin yaprağı (saman)
+Nâs sûresinde, vesvese verip bunu yapanın şerrinden Allah'a sığınırız. :: Sinip kaçar (geri çekilir)
+Felak sûresinde, hasetçinin bunu yaptığı zamanki şerrinden Allah'a sığınırız. :: Haset ettiği zaman
+İhlâs sûresine göre Allah doğurmamıştır. Peki kendisi için başka ne bildirilir? (meali) :: Doğmamıştır (doğurulmamıştır)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, bu sûreyi üç kez okumanın bütün Kur'ân'ı okumak gibi olduğunu buyurdu. :: İhlâs sûresi
+"Ümmü'l-Kitâb" (Kitabın Anası) da denen, Kur'ân-ı Kerîm'in ilk sûresi. :: Fâtiha sûresi
+Fâtiha sûresine tekrar tekrar okunan "yedi" bunlar da denir. :: Tekrarlanan âyetler (es-Seb'u'l-Mesânî)
+Fâtiha'da "Yalnız Sana ibadet ederiz" deriz; ardından yalnız Allah'tan bunu isteriz (meali). :: Yardım
+Fâtiha'da Allah'tan bizi buna iletmesini isteriz. :: Sırât-ı müstakîm (dosdoğru yol)
+Fâtiha'da Allah, bu günün sahibi (Mâlik) olarak anılır (meali). :: Din günü (hesap günü)
+Bize güneşin parlaklığını ve insan nefsini anlatan sûre. :: Şems sûresi
+"Biz senin göğsünü açıp genişletmedik mi?" âyetinin geçtiği sûre (meali). :: İnşirâh sûresi (Şerh)
+Kıyamet günü "çarpacak" büyük bir sarsıntıyı anlatan sûre. :: Kâria sûresi
+Yeryüzünün haberlerini anlatacağını bildiren sûre. :: Zilzâl sûresi
+Soluk soluğa koşan atlardan bahseden sûre. :: Âdiyât sûresi
+Kadr sûresi, bu kadar aydan daha hayırlı bir geceyi anlatır. :: 1000
+Kur'ân-ı Kerîm'i kurallarına uygun güzelce okumaya verilen ad. :: Tecvid
+Âyetü'l-Kürsî bu sûrededir. :: Bakara sûresi
+Adını cinlerden alan sûre. :: Cin sûresi
+"Yâ eyyühe'l-müzzemmil" (Ey örtüsüne bürünen) diye başlayan sûre. :: Müzzemmil sûresi
+"Yâ eyyühe'l-müddessir" (Ey örtünüp bürünen) diye başlayan sûre. :: Müddessir sûresi
+Adını cuma toplanmasından alan sûre. :: Cuma sûresi
+Adını Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ kabilesinden alan sûre. :: Kureyş sûresi
+Hucurât sûresi, sesimizi bu kişinin sesinin üstüne yükseltmememizi söyler. :: Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ
+Hucurât sûresine göre mü'minler birbirlerinin bunlarıdır. :: Kardeş
+## 300
+Asr sûresine göre insanlar ziyandadır; ancak iman edip iyi işler yapan, birbirine hakkı ve bunu tavsiye edenler müstesna. :: Sabır
+Mâûn sûresi, bu kişiyi itip kakanları uyarır. :: Yetim
+Kâfirûn sûresi "Sizin dininiz size" der; ya benim için olan nedir? (meali) :: Benim dinim bana
+Nasr sûresi, insanların İslâm'a bu şekilde girdiğini anlatır. :: Bölük bölük (kalabalık gruplar hâlinde)
+Mesed sûresi, Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ Ona ﷺ düşmanlık eden bu amcası hakkındadır. :: Ebû Leheb
+Felak sûresi, bunlara üfleyenlerin şerrinden Allah'a sığınmayı öğretir. :: Düğümler
+Duhâ sûresi Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ şöyle der: Seni yetim bulup sana bunu vermedi mi? :: Barınak (yuva)
+Duhâ sûresinde, bu kişiye sert davranmamamız söylenir. :: Yetim
+İnşirâh sûresine göre zorlukla beraber bu vardır. :: Kolaylık
+Tîn sûresi incire ve bu meyveye yemin eder. :: Zeytin
+Zilzâl sûresine göre bu kadar küçük bir iyilik bile görülecektir. :: Zerre ağırlığı
+Âdiyât sûresi koşan bu hayvanlara yemin eder. :: Atlar (hücum eden)
+Tekâsür sûresi, bunu çoğaltmakla meşgul olanları uyarır. :: Dünya malı (daha çok, daha çok)
+Hümeze sûresi bunu yapanları uyarır. :: Başkalarıyla alay edip arkalarından konuşmak
+Birlikte "Muavvizeteyn" diye anılan iki sûre. :: Felak sûresi ve Nâs sûresi
+Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ öğrenmek için gelen âmâ bir zâtın kıssasıyla başlayan sûre. :: Abese sûresi
+Nebe' sûresine göre Allah dağları bunlar gibi yaptı. :: Kazıklar (çadır kazıkları)
+Nebe' sûresine göre Allah uykuyu bunun için yarattı. :: Dinlenme
+Nebe' sûresine göre Allah bizi bunlar hâlinde yarattı. :: Çiftler
+Gâşiye sûresi sorar: Bu hayvana bakmazlar mı, nasıl yaratılmış? :: Deve
+Gâşiye sûresi insanlara göğe, dağlara ve buna da bakmalarını söyler. :: Yeryüzü, nasıl yayılmış
+A'lâ sûresi bize Rabbimizin adını tesbih etmemizi söyler; Rabbimiz en çok böyledir (meali). :: Yüce
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ cuma ve bayram namazlarında A'lâ sûresini ve çoğu zaman bu sûreyi okurdu. :: Gâşiye sûresi
+Târık sûresi göğe ve gece gelene yemin eder; o gece gelen budur. :: Delip geçen bir yıldız
+Bürûc sûresi, bunlarla dolu göğe yemin eder. :: Büyük yıldızlar (burçlar)
+İnfitâr sûresine göre kıyamet günü bu yarılacaktır. :: Gök
+Tekvîr sûresine göre kıyamet günü güneş böyle olacaktır. :: Dürülecek (ışığı sönecek)
+Tekvîr sûresine göre diri diri gömülen kız çocuğuna bu sorulacaktır. :: Hangi günah yüzünden öldürüldüğü
+Mutaffifîn sûresi bunda hile yapanları uyarır. :: Tartı ve ölçü
+İnşikâk sûresine göre gök Rabbini dinleyecek ve bunu yapacaktır. :: İtaat
+Beled sûresine göre Allah insana iki göz, bir dil ve iki bunu verdi. :: Dudak
+Beled sûresi, köle azat etmeyi ve bu günde yetimi doyurmayı över. :: Açlık
+Şems sûresine göre nefsini arındıran bunu elde etmiştir. :: Kurtuluşa erdi (felâh)
+Leyl sûresine göre Allah, böyle olan kimseye zorluğa giden yolu kolaylaştırır. :: Cimri (kendini kimseye muhtaç görmeyen)
+Duhâ sûresine göre Rabbin seni terk etmedi; sana karşı bu duyguda da olmadı (meali). :: Darılmadı (kızmadı)
+Duhâ sûresi: "Rabbinin nimetine gelince," onu bu şekilde an (meali). :: Anlat (söz et)
+Tîn sûresine göre Allah insanı en güzel bu hâlde yarattı (meali). :: Biçim (suret)
+Alak sûresine göre Allah insana bununla öğretti. :: Kalem
+Alak sûresine göre Allah insanı bundan yarattı. :: Alak (asılıp tutunan bir şey)
+Beyyine sûresine göre insanlara, Allah'a böyle olarak ibadet etmeleri emredildi. :: Dini yalnız Ona has kılarak (ihlâsla)
+Tekâsür sûresine göre bunu mutlaka göreceksiniz. :: Cehennem (çılgın ateş)
+Tekâsür sûresine göre o gün bunlardan sorulacaksınız. :: Nimetler
+Hümeze sûresine göre mal toplayıp sayan kişi, malının kendisini böyle yapacağını sanır. :: Ölümsüz
+Mâûn sûresi, bu küçük yardımı esirgeyenleri uyarır. :: Küçük iyilikler (mâûn)
+Mâûn sûresi bu konuda gafil olanları uyarır. :: Namazları
+Kevser sûresi Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ namaz kılmasını ve bunu yapmasını söyler. :: Kurban kesmek
+Nasr sûresi Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ Allah'ı hamd ile tesbih etmesini ve bunu istemesini söyler. :: Bağışlanma (istiğfar)
+Mesed sûresine göre Ebû Leheb'in karısı bunu taşırdı. :: Odun
+Mesed sûresine göre onun boynunda bundan bir ip vardır. :: Hurma lifi
+Adını dumandan alan sûre. :: Duhân sûresi
+Adını Rumlardan alan sûre. :: Rûm sûresi
+Adını şairlerden alan sûre. :: Şuarâ sûresi
+Mülk sûresinin sıra numarası. :: 67
+Adını demirden alan sûre. :: Hadîd sûresi
+İsrâ (Gece Yolculuğu) kıssasıyla başlayan sûre. :: İsrâ sûresi
+"Elif Lâm Mîm. Bu, kendisinde şüphe olmayan Kitap'tır" diye başlayan sûre. :: Bakara sûresi
+## 400
+Hz. Ebû Bekir ﵁ için Kur'ân-ı Kerîm'i tek bir kitapta toplayan sahâbî. :: Hz. Zeyd b. Sâbit ﵁
+Kur'ân-ı Kerîm'in nüshalarını birçok şehre gönderen halife. :: Hz. Osman b. Affân ﵁
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, en hayırlınızın Kur'ân'ı öğrenen ve bunu yapan olduğunu buyurdu. :: Onu öğreten
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, okuduğumuz her harfin bu kadar sevap getirdiğini buyurdu. :: 10
+Kur'ân-ı Kerîm kıyamet günü okuyucuları için bunu yapmaya gelecektir. :: Onlara şefaat etmek
+Yatmadan önce Âyetü'l-Kürsî okumak, bütün gece bunu uzak tutar. :: Şeytan
+Bu sûrenin son iki âyetini gece okuyana o âyetler yeter. :: Bakara sûresi
+Mülk sûresi okuyucusunu bundan korur. :: Kabir azabı
+Kur'ân-ı Kerîm yaklaşık bu kadar yılda indi. :: 23
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ her yıl bu ayda Kur'ân'ı Hz. Cebrail ﵇ ile karşılıklı okurdu. :: Ramazan
+108. sûre "Biz sana bunu verdik" diye başlar (meali). :: Kevser (bol hayır, cennette bir nehir)
+Leyl sûresine göre Allah, veren ve böyle olan kimseye kolaylığa giden yolu kolaylaştırır. :: Allah'tan sakınan (takvâ sahibi)
+Abese sûresi öğrenmeye gelen âmâ bir zâtı anlatır; onun adı. :: Hz. Abdullah b. Ümmü Mektûm ﵁
+Kâria sûresine göre insanlar yayılmış pervaneler gibi, dağlar da bunun gibi olacak. :: Atılmış yün
+İlk inen âyetler bu sûredendir. :: Alak sûresi
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ: "Kur'ân okuyun; çünkü o kıyamet günü okuyanlarına ___ olarak gelecektir" buyurdu (mealen). :: Şefaatçi
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ "iki parlak sûre" dediği sûreler. :: Bakara sûresi ve Âl-i İmrân sûresi
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, şeytanın bu sûrenin okunduğu evden kaçtığını buyurdu. :: Bakara sûresi
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ: "Evlerinizi ___ hâline getirmeyin" buyurdu (mealen). :: Kabir
+Kur'ân-ı Kerîm'deki en uzun âyet bu konudadır. :: Borcun yazılması
+Kur'ân-ı Kerîm'de sûre başlarında bu kadar besmele vardır. :: 113
+Yaygın sayıma göre Kur'ân-ı Kerîm'de yaklaşık bu kadar âyet vardır. :: 6.236
+Kur'ân-ı Kerîm'i güzel okuyan kişi, şerefli ve itaatkâr bunlarla beraberdir. :: Melekler ﵈ (kâtip melekler)
+Okumakta zorlanıp yine de gayret eden kişi bu kadar sevap alır. :: 2
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Kur'ân okuyan mü'minin hem kokusu hem tadı güzel olan bu meyve gibi olduğunu buyurdu. :: Turunç (utrucce)
+Kur'ân okumayan mü'min, tadı güzel ama kokusu olmayan bu meyve gibidir. :: Hurma
+Kur'ân-ı Kerîm bu gecede indirildi. :: Kadir Gecesi
+Bu sahâbîye göre Kur'ân-ı Kerîm önce dünya semasına toptan, sonra Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ parça parça indi. :: İbn Abbas (رِضْوَانُ اللَّهِ عَلَيْهِمَا)
+Hicretten önce inen sûrelere verilen ad. :: Mekkî
+Hicretten sonra inen sûrelere verilen ad. :: Medenî
+Bakara sûresi Mekkî midir, Medenî mi? :: Medenî
+Fîl sûresi Mekkî midir, Medenî mi? :: Mekkî
+Kur'ân'ı en güzel sesle okuyan, kendisine Hz. Davud'un ﵇ ailesinin mizmarlarından biri verildiği söylenen sahâbî. :: Hz. Ebû Mûsâ el-Eş'arî ﵁
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ Kur'ân okumasını istediği ve Nisâ sûresinde Onun ﷺ ağladığı sahâbî. :: Hz. Abdullah b. Mes'ûd ﵁
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ: "Kur'ân'ı dört kişiden alın" buyurdu: İbn Mes'ûd, Sâlim, Muâz ve bu sahâbî (رِضْوَانُ اللَّهِ عَلَيْهِمْ) (mealen). :: Hz. Übey b. Ka'b ﵁
+Medine'de vahyin başlıca kâtiplerinden olan genç sahâbî. :: Hz. Zeyd b. Sâbit ﵁
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ kendisini dinleyen cinlere okuduğu sûre. :: Rahmân sûresi (bir rivayette)
+Cinler: "Biz hayranlık verici bir bu dinledik" dediler (meali). :: Kur'ân (okuyuş)
+Kur'ân'ın öğüt almak için kolaylaştırıldığını tekrar tekrar söyleyen sûre. :: Kamer sûresi
+Ayın yarılmasını anlatan sûre. :: Kamer sûresi
+Bedir'den sonra inen, adını ganimetlerden alan sûre. :: Enfâl sûresi
+Adını birleşik gruplardan (müttefik kabilelerden) alan sûre. :: Ahzâb sûresi
+Hudeybiye'den sonra inen, adını fetihten alan sûre. :: Fetih sûresi
+## 500
+Bize "Rabbim, benim bunumu artır" demeyi öğreten âyet (meali). :: İlim
+Kur'ân'da adı geçen tek sahâbî olan Zeyd'in adını anan sûre. :: Ahzâb sûresi
+İki besmele bulunan sûre (biri bir mektubun içinde). :: Neml sûresi
+Hucurât sûresi, birbirimize bunlarla seslenmememizi öğretir. :: Kötü lakaplar
+Lokmân sûresi: Hikmetli Lokmân oğluna bunu yapmamasını söyledi ve buna büyük bir zulüm dedi. :: Şirk (Allah'a ortak koşmak)
+Lokmân oğluna bunu alçaltmasını söyledi; seslerin en çirkininin eşek sesi olduğunu belirtti. :: Sesini
+İsrâ sûresi, anne babamıza bu küçük kelimeyi bile söylememizi yasaklar. :: "Öf"
+Fakirleri bahçeden uzak tutmak isteyen açgözlü bahçe sahiplerinin kıssasını anlatan sûre. :: Kalem sûresi
+Halk arasındaki bir söze göre "Kur'ân'ın gelini" denen sûre. :: Rahmân sûresi
+Fâtiha sûresine bu da denir: "Kitabın Anası" (meali). :: Ümmü'l-Kitâb
+Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ "Rabbinin adıyla oku" denen sûre (meali). :: Alak sûresi
+Adını secdeden alan sûre. :: Secde sûresi
+"Kur'ân" bu anlama gelir. :: Okunan (okunacak olan)
+Kur'ân-ı Kerîm kendisine "Furkân" der; anlamı bu. :: Ölçü (doğruyu yanlıştan ayıran)
+Kur'ân-ı Kerîm kendisine "Zikr" der; anlamı bu. :: Hatırlatma (öğüt)
+Kur'ân'ın, onun benzeri bir sûre getirmeye meydan okuduğu sûre. :: Bakara sûresi
+Kur'ân'ın, hiç kimsenin benzerini getiremeyeceği mûcizeliğine verilen ad. :: İ'câzü'l-Kur'ân
+Şâfiî sayımına göre besmelenin ilk âyeti olduğu sûre. :: Fâtiha sûresi
+İbn Abbas'ın (رِضْوَانُ اللَّهِ عَلَيْهِمَا) rivayetine göre son inen âyet, insanlara bu günden sakınmalarını söyler. :: Allah'a döndürüleceğiniz bir gün
+"Bugün dininizi kemâle erdirdim" âyeti bu günde indi (meali). :: Arefe günü
+"Bugün dininizi kemâle erdirdim" âyeti (meali) bu yılda indi. :: h. 10 (m. 632)
+Her âyetinde "Allah" isminin geçtiği söylenen sûre. :: Mücâdele sûresi
+Adını, kocası hakkında Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ ile tartışan bir kadından alan sûre. :: Mücâdele sûresi
+Mücâdele sûresinde, kocası hakkında Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ ile tartışan kadın. :: Havle bint Sa'lebe ﵂
+Adını Sebe' melikesinin kavminden alan sûre. :: Sebe' sûresi
+"Allah göklerin ve yerin nurudur" âyetinin geçtiği sûre (meali). :: Nûr sûresi
+Nur âyeti, Allah'ın nurunu bunun içindeki bir kandile benzetir. :: Bir kandil yuvası (yıldız gibi bir cam içinde)
+"Ve yalnız Rabbine yönel" âyetiyle biten sûre (meali). :: İnşirâh sûresi
+"Secde et ve yaklaş" âyetiyle biten sûre (meali). :: Alak sûresi
+"Sana yakîn (ölüm) gelinceye kadar Rabbine ibadet et" âyetiyle biten sûre (meali). :: Hicr sûresi
+"Dinde zorlama yoktur" âyetinin geçtiği sûre (meali). :: Bakara sûresi
+"Allah hiç kimseye gücünün yetmeyeceği bir yük yüklemez" âyetinin geçtiği sûre (meali). :: Bakara sûresi
+"Şüphesiz Allah sabredenlerle beraberdir" âyetinin geçtiği sûre (meali). :: Bakara sûresi
+"Beni anın ki ben de sizi anayım" âyetinin geçtiği sûre (meali). :: Bakara sûresi
+Sûre başlarındaki "Elif Lâm Mîm" gibi tek harflere verilen ad. :: Hurûf-ı Mukattaa
+Böyle harflerle başlayan sûrelerin sayısı. :: 29
+Allah'ın Kur'ân'ı öğrettiğini, sonra insanı yarattığını bildiren sûre. :: Rahmân sûresi
+Rahmân sûresine göre Allah, hile yapmayalım diye bunu koydu. :: Mîzan (terazi)
+Rahmân sûresine göre yeryüzündeki her şey yok olacak, bu müstesna. :: Rabbinin Vechi
+Vâkıa sûresi kıyamet günü insanları bu kadar gruba ayırır. :: 3
+Yâsîn sûresi, şehrin öbür ucundan koşarak bunu yapmaya gelen bir adamı anlatır. :: Kavmine mübarek elçilere ﵈ uymalarını söylemek
+Kehf sûresinde dört kıssa vardır: Mağara, iki bahçe, Hz. Musa ﵇ ile Hz. Hızır ﵇ ve bu. :: Zülkarneyn
+Zülkarneyn demirden ve bundan bir set yaptı. :: Erimiş bakır
+Hucurât sûresine göre Allah katında en değerliniz bunu en çok olandır. :: Takvâ (Allah'tan sakınma)
+Hucurât sûresine göre fâsık biri bir haber getirirse bunu yapmalıyız. :: Araştırmak (doğruluğunu kontrol etmek)
+Şuarâ sûresinin bu kadar âyeti vardır. :: 227

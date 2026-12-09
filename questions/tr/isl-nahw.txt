@@ -1,0 +1,149 @@
+# Turkish for isl-nahw.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Nahiv (Arapça dil bilgisi)
+## 100
+Arapçada kelime sonlarını ve cümle yapısını inceleyen ilim. :: Nahiv
+Arapçadaki üç kelime çeşidi. :: İsim, fiil, harf
+Arapçada isme verilen ad. :: İsim
+Arapçada fiile verilen ad. :: Fiil
+Arapçada edata verilen ad. :: Harf
+Öznenin i'râb hâli; işareti genellikle zammedir. :: Ref' (merfû hâli)
+Nesnenin i'râb hâli; işareti genellikle fethadır. :: Nasb (mansûb hâli)
+Harf-i cerden sonraki hâl; işareti genellikle kesradır. :: Cer (mecrûr hâli)
+"Lem"den sonra sükûnla biten muzâri fiilin hâli. :: Cezm (meczûm hâli)
+İbn Âcurrûm'un رحمة الله عليه yeni başlayanlar için yazdığı meşhur kısa nahiv kitabı. :: el-Âcurrûmiyye
+İsimle başlayan cümle. :: Cümle-i ismiyye
+Fiille başlayan cümle. :: Cümle-i fiiliyye
+İsim cümlesinin başındaki özne. :: Mübtedâ
+Mübtedâ hakkında haber veren kısım. :: Haber
+Fiili yapan kişi veya şey. :: Fâil
+Fiilin nesnesi. :: Mef'ûlün bih
+Harf-i cerden sonra gelen kelimeye ne denir? :: Mecrûr
+"Fî", "min" ve "ilâ" bunlara örnektir. :: Hurûf-ı cer (cer harfleri)
+Kelime sonunun hâle göre değişmesine verilen ad. :: İ'râb
+"Hâzâ" gibi sonu hiç değişmeyen kelime. :: Mebnî
+"Bismillâh"ta "ism" kelimesi bu hâldedir. :: Cer ("bi"den sonra)
+"El-hamdü lillâh"ta "el-hamdü" budur. :: Mübtedâ (merfû)
+Tekil isimde ref'in asıl işareti. :: Zamme (ötre)
+Tekil isimde nasbın asıl işareti. :: Fetha (üstün)
+Tekil isimde cerrin asıl işareti. :: Kesra (esre)
+Sahîh muzâri fiilde cezmin işareti. :: Sükûn (cezm)
+Nekre ismin sonuna eklenen "n" sesi. :: Tenvin
+"Hâzâ" ve "hâzihî" bu tür isimlerdendir. :: İşaret isimleri (esmâü'l-işâre)
+"Hüve", "hiye" ve "ene" bu tür isimlerdendir. :: Zamirler (damâir)
+İsm-i mevsûl "ellezî" bunun içindir. :: Müzekker tekil
+İsm-i mevsûl "elletî" bunun içindir. :: Müennes tekil
+"Keenne" bu anlama gelir. :: Sanki (teşbih)
+"Leyte" bu anlama gelir. :: Keşke (temennî)
+"Lealle" bu anlama gelir. :: Belki, umulur ki (tereccî)
+"Lâkinne" bu anlama gelir. :: Fakat (istidrâk)
+## 200
+Nahvin kurucusu kabul edilen, h. 69 (m. 688) yılında vefat eden Basralı nahivci. :: Ebü'l-Esved ed-Düelî رحمة الله عليه
+Ebü'l-Esved ed-Düelî'ye رحمة الله عليه nahvi kaleme almasını söylediği rivayet edilen halife. :: Hz. Ali b. Ebû Tâlib ﵁
+Arap dil bilgisinin ilk büyük eseri "el-Kitâb"ın müellifi. :: Sîbeveyh رحمة الله عليه
+İbn Mâlik'in رحمة الله عليه yaklaşık bin beyitlik nahiv manzumesi. :: el-Elfiyye
+Elfiyye'nin en meşhur şerhi. :: Şerhu İbn Akîl
+"İnne" ve kardeşleri mübtedâyı bu hâle sokar. :: Nasb
+"Kâne" ve kardeşleri haberi bu hâle sokar. :: Nasb
+Muzâri fiilden önce gelen "lem" edatı onu bu hâle sokar. :: Meczûm (anlamca da geçmiş zaman)
+Muzâri fiilden önce gelen "len" edatı onu bu hâle sokar. :: Mansûb (gelecek zaman olumsuzu)
+"Kitâbullâh" gibi, ardından mecrûr bir isim gelen isim terkibi. :: İzâfet
+İzâfetin birinci ismine ne denir? :: Muzâf
+İzâfetin ikinci ismine ne denir? :: Muzâfun ileyh
+İ'râbda kendinden önceki isme tâbi olan sıfat. :: Na't (sıfat)
+Dört çeşit tâbi (tevâbi'). :: Na't, atf, tekîd, bedel
+"Ve", "fe" ve "sümme" bunun harfleridir. :: Atf (bağlaç)
+Esmâ-i hamse: ebun, ehun, hamun, fûh ve bu. :: Zû
+Esmâ-i hamse ref' hâlinde bu harfi alır. :: Vâv
+Cem-i müzekker sâlim ref' hâlinde bu harfi alır. :: Vâv
+Tesniye ref' hâlinde bu harfi alır. :: Elif
+"Yâ" edatı bunun için kullanılır. :: Seslenme (nidâ)
+Tamamlanmak için habere ihtiyaç duydukları için "kâne" ve kardeşlerine bu ad verilir. :: el-Ef'âlü'n-nâkısa
+"Kâne"nin ismi bu hâldedir. :: Ref'
+"İnne"nin haberi bu hâldedir. :: Ref'
+"En", "len", "key" ve "izen" muzâri fiili bu hâle sokar. :: Nasb (mansûb)
+Kendisini nasb veya cezm eden bir şey bulunmayan muzâri fiil budur. :: Merfû
+Geçmiş zaman fiili daima budur; hâle göre değişmez. :: Mebnî
+Cem-i müzekker sâlimde nasb ve cerrin işareti. :: Yâ
+Cem-i müennes sâlim nasb hâlinde bu işareti alır. :: Kesra
+"Li-yunfik"taki gibi "lâm-ı emr", muzâri fiili bu hâle sokar. :: Cezm
+## 300
+Fiil gerçekleşirken fâilin veya mef'ûlün durumunu açıklayan kelime. :: Hâl
+"Bir rıtl bal" (anlamı) örneğindeki gibi belirsizliği gideren isim. :: Temyîz
+Fiilin sebebini bildiren mef'ûl. :: Mef'ûlün li-eclih
+Zamanı veya mekânı bildiren mef'ûl. :: Mef'ûlün fîh (zarf)
+"Darebe darben"deki gibi tekit için kullanılan masdar. :: Mef'ûl-i mutlak
+"Ile" anlamındaki vâvdan (vâv-ı maiyyet) sonra gelen mef'ûl. :: Mef'ûlün maah
+"İllâ"dan sonra istisna edilen kelimeye ne denir? :: Müstesnâ
+"Lâ ilâhe illallâh"taki gibi bir cinsin tamamını nefyeden "lâ". :: Lâ-yı nâfiye li'l-cins
+"Lâ-yı nâfiye li'l-cins"ten sonraki isim bu durumdadır. :: Fetha üzere mebnî
+"Kütibe'd-dersü"deki gibi meçhul fiilden sonra, düşen fâilin yerini alan merfû isim. :: Nâibü'l-fâil
+Tenvin ve kesra alamayan isimlere verilen ad. :: Gayr-i munsarif (memnû mine's-sarf)
+Gayr-i munsarif isim cer hâlinde kesra yerine bunu alır. :: Fetha
+"İn" gibi, şart cümlesinde iki muzâri fiili meczûm yapan edatlar. :: Edevâtü'ş-şart
+Fiil çoğul fâilden önce gelince cinsiyette uyar, ama sayıda bu şekilde kalır. :: Tekil
+Övme ve yerme fiilleri. :: Ni'me ve bi'se
+"Mâ ahsene"deki gibi hayret bildiren fiil kalıbı. :: Teaccüb
+"Zanne" ve kardeşleri bu kadar mef'ûl alır. :: İki
+Nahvin iki büyük erken dönem ekolü. :: Basra ve Kûfe
+"Yef'alûne" gibi "ef'âl-i hamse" ref' hâlinde bu harfi korur. :: Nûn
+"Kâde" ve kardeşleri bu anlamı bildiren fiillerdir. :: Yakınlık (mukârebe)
+Tam ve olumlu bir cümlede "illâ"dan sonraki isim budur. :: Mansûb
+"Gayr" ve "sivâ"dan sonra müstesnâ isim bu hâldedir. :: Cer (muzâfun ileyh olarak)
+"Yâ Zeydü"deki gibi tek kelimelik özel isim olan münâdâ budur. :: Zamme üzere mebnî
+"Henüz değil" anlamındaki "lemmâ", muzâri fiilden önce gelince onu bu hâle sokar. :: Meczûm
+"Lâ ilâhe illallâh"ta "ilâhe" budur. :: "Lâ"nın ismi, fetha üzere mebnî
+"Kelâmünâ lafzun müfîdün ke'stekim" meşhur mısraı bu manzumenin başındadır. :: Elfiyyetü İbn Mâlik
+## 400
+Yedi kıraat imamından biri, Hârûn er-Reşîd'in رحمة الله عليه oğullarının hocası olan önde gelen Kûfeli nahivci. :: el-Kisâî رحمة الله عليه
+Sîbeveyh ile el-Kisâî رحمة الله عليهما arasında Bağdat'ta geçen meşhur münazaranın adı. :: el-Mes'eletü'z-Zünbûriyye
+İbnü'l-Enbârî'nin رحمة الله عليه Basralılar ile Kûfeliler arasındaki ihtilaflara dair kitabı. :: el-İnsâf fî Mesâili'l-Hilâf
+İbn Hişâm el-Ensârî'nin رحمة الله عليه edatlar ve cümleler hakkındaki büyük eseri. :: Muğni'l-Lebîb
+İbn Hişâm'ın رحمة الله عليه kendisinin şerh ettiği, adı "çiy damlaları" anlamına gelen kısa nahiv kitabı. :: Katru'n-Nedâ
+İbn Hişâm'ın رحمة الله عليه kendi şerhiyle birlikte yazdığı, adı "altın parçacıkları" anlamına gelen diğer kısa nahiv kitabı. :: Şüzûru'z-Zeheb
+İbn Hişâm'ın رحمة الله عليه Elfiyye şerhi. :: Evdahu'l-Mesâlik
+İbn Mâlik رحمة الله عليه Endülüs'ün bu şehrinde doğmuştur. :: Ceyyân (Jaén)
+İbn Âcurrûm رحمة الله عليه Fas'ın bu şehrinde yaşamıştır. :: Fes
+Nahve dair erken dönem eseri "el-Cümel"i bu âlim yazmıştır. :: ez-Zeccâcî رحمة الله عليه
+Şiraz yakınlarından olan Sîbeveyh رحمة الله عليه bu asıldandır. :: Fars (İranlı)
+Sîbeveyh'in رحمة الله عليه başlıca hocası. :: Halîl b. Ahmed رحمة الله عليه
+Yaygın bir görüşe göre "Sîbeveyh" رحمة الله عليه kelimesi Farsçada bu anlama gelir. :: Elma kokusu
+el-Üşmûnî'nin رحمة الله عليه İbn Mâlik'in Elfiyye'sine yazdığı büyük şerh. :: Menhecü's-Sâlik (Şerhu'l-Üşmûnî)
+es-Sabbân'ın رحمة الله عليه Üşmûnî şerhine yazdığı hâşiye. :: Hâşiyetü's-Sabbân
+es-Süyûtî'nin رحمة الله عليه nahivcilerin biyografilerine dair kitabı. :: Buğyetü'l-Vuât
+es-Süyûtî'nin رحمة الله عليه nahvin usûlüne dair kitabı. :: el-İktirâh
+"Uktub" (yaz) örneğindeki gibi gizli zamirin nahivdeki adı. :: Zamîr-i müstetir
+İ'râb hâlini meydana getiren kelimenin nahivdeki adı. :: Âmil
+"İyyâke na'büdü"de "iyyâke" budur. :: Öne alınmış mef'ûl (mef'ûlün bih mukaddem)
+"Hattâ"dan sonra muzâri fiil, bu gizli edatla mansûb olur. :: En
+Emir veya nefiyden sonra gelen sebebiyet "fâ"sı fiili bu hâle sokar. :: Nasb
+"Lillâh"taki "lâm", bu anlamı bildiren bir harf-i cerdir. :: Hak ediş (istihkak)
+## 500
+İbn Mâlik'in رحمة الله عليه, Elfiyye'nin özetini oluşturduğu daha büyük nahiv manzumesi. :: el-Kâfiyetü'ş-Şâfiye
+İbn Mâlik'ten رحمة الله عليه önce yazılan ve onun girişinde andığı Elfiyye manzumesi. :: Elfiyyetü İbn Mu'tî
+İbnü'l-Hâcib'in رحمة الله عليه nahiv kitabı. :: el-Kâfiye
+Fars âlimi Câmî'nin رحمة الله عليه Kâfiye'ye yazdığı, medreselerde okutulan meşhur şerh. :: el-Fevâidü'z-Ziyâiyye (Şerh-i Câmî, Molla Câmî)
+Abdülkâhir el-Cürcânî'nin رحمة الله عليه yeni başlayanlar için âmiller hakkındaki kitabı. :: el-Avâmilü'l-Mie
+el-Cürcânî'nin رحمة الله عليه "el-Avâmil" kitabındaki âmillerin sayısı. :: 100
+el-İmrîtî'nin رحمة الله عليه Âcurrûmiyye'yi nazma çektiği manzume. :: Nazmü'l-Âcurrûmiyye (ed-Dürretü'l-Behiyye)
+İbn Akîl رحمة الله عليه bu ülkenin başkadısıydı. :: Mısır
+İbn Hişâm el-Ensârî رحمة الله عليه bu yıl vefat etmiştir. :: h. 761 (m. 1360)
+Basralıların "zamîrü'l-fasl" dediği şeyin Kûfelilerdeki adı. :: İmâd
+Cer hâlinin Kûfelilerdeki adı. :: Hafd
+Basralıların görüşü: türetmenin aslı budur. :: Masdar
+Kûfelilerin görüşü: türetmenin aslı budur. :: Fiil
+İbn Hişâm رحمة الله عليه, "Muğni'l-Lebîb"i okuyanın başka bir şeye ihtiyaç duymayacağını söylemiş ve onu bu konuda bir kitap olarak tanıtmıştır. :: Edatlar ve cümle hükümleri
+Şekli değişmediği için "leyse" fiiline bu ad verilir. :: Fiil-i câmid
+Zünbûriyye meselesinde Sîbeveyh رحمة الله عليه "fe-izâ hüve hiye" demiş; el-Kisâî رحمة الله عليه bunu da caiz görmüştür. :: "Fe-izâ hüve iyyâhâ"
+el-Müberred'in رحمة الله عليه büyük nahiv kitabı. :: el-Muktedab
+el-Müberred'in رحمة الله عليه rakibi olan, "el-Fasîh"i yazan Bağdatlı Kûfe ekolü nahivcisi. :: Sa'leb رحمة الله عليه
+İbnü's-Serrâc'ın رحمة الله عليه nahvin esaslarını düzenli biçimde ortaya koyan kitabı. :: el-Usûl fi'n-Nahv
+el-Harîrî'nin رحمة الله عليه nahve yeni başlayanlar için yazdığı manzume. :: Mülhatü'l-İ'râb
+Hâlid el-Ezherî'nin رحمة الله عليه, İbn Hişâm'ın رحمة الله عليه Evdahu'l-Mesâlik'ine yazdığı şerh. :: Şerhu't-Tasrîh ale't-Tavdîh
+İbn Mâlik رحمة الله عليه bu yıl Şam'da vefat etmiştir. :: h. 672 (m. 1274)
+## translate
+Fâil :: Fiili yapan: fiilin öznesi
+Mef'ûlün bih :: Düz tümleç (doğrudan nesne)
+Mübtedâ :: İsim cümlesinin öznesi
+Haber :: Yüklem: mübtedâ hakkında söylenen
+Na't :: Niteleyen kelime (sıfat)
+Harf-i cer :: Edat (cer harfi, ön edat)

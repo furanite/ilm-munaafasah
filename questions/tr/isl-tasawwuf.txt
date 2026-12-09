@@ -1,0 +1,121 @@
+# Turkish for isl-tasawwuf.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Tasavvuf ve İhsan
+## 100
+Allah'a, O'nu görüyormuş gibi ibadet ettiğin din mertebesi. :: İhsan
+İlmü's-sülûk da denen, kalbi arındırma ilmi. :: Tasavvuf (tezkiye)
+Şems sûresinden alınan, nefsi arındırmanın Arapça adı. :: Tezkiyetü'n-nefs
+Allah'ı anmak. :: Zikir
+Günahtan Allah'a dönmek. :: Tövbe
+Allah'tan bağışlanma dilemek. :: İstiğfar
+Allah'a güvenip dayanmak. :: Tevekkül
+Amelleri yalnızca Allah için yapmak, samimiyet. :: İhlâs
+Günahtan koruyan Allah korkusu ve Allah bilinci. :: Takvâ
+Kalpte dünya sevgisi taşımamak. :: Zühd
+Şüpheli şeylerden titizlikle sakınmak. :: Vera'
+Allah'a giden yoldaki kişi. :: Sâlik (mürid)
+Yolcuya yol gösteren hoca. :: Şeyh (mürşid)
+İtaat ederek Allah'a yakın olan, Allah'ın dostu. :: Velî
+“Allah'ın dostlarına hiçbir korku yoktur, onlar üzülmeyeceklerdir” (meali) âyeti bu sûrededir. :: Yûnus sûresi (10:62)
+Allah sevgisi. :: Muhabbet
+Namaz için gece uyanık kalmak. :: Kıyâmü'l-leyl (gece namazı)
+Allah'ın rahmetini ummak. :: Recâ
+Şuarâ sûresinde geçen, o günde kurtulacak kalp. :: Kalb-i selîm (selim bir kalp)
+Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ salât ü selam getirmek. :: Salavât (es-salâtü ale'n-Nebî)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ vahiyden önce bu mağarada inzivaya çekilirdi. :: Hira Mağarası
+Ramazan'ın son on gecesinde mescitte inzivaya çekilmek. :: İ'tikâf
+## 200
+İhyâ'nın müellifi, “Hüccetü'l-İslâm” diye anılan büyük âlim. :: İmam Ebû Hâmid el-Gazâlî رحمة الله عليه
+Gazâlî'nin رحمة الله عليه yakîne nasıl ulaştığını anlattığı kitabı. :: el-Munkız mine'd-Dalâl
+h. 298 (m. 910) yılında vefat eden, “Seyyidü't-Tâife” diye anılan Bağdat sûfîlerinin önderi. :: Cüneyd-i Bağdâdî رحمة الله عليه
+Cüneyd رحمة الله عليه, bu yolun Kitap'a ve buna bağlı olduğunu söyledi (özetle). :: Sünnet
+Ebü'l-Kāsım el-Kuşeyrî'nin رحمة الله عليه meşhur tasavvuf el kitabı. :: er-Risâletü'l-Kuşeyriyye
+Kalp üzerine vaazlarıyla tanınan, h. 110 (m. 728) yılında vefat eden Basralı tâbiî. :: Hasan-ı Basrî رحمة الله عليه
+Allah sevgisiyle meşhur Basralı kadın. :: Râbia el-Adeviyye رحمة الله عليها
+Zühd hayatı için saltanatını bırakan Horasanlı. :: İbrâhim b. Edhem رحمة الله عليه
+h. 227 (m. 841) yılında vefat eden, “el-Hâfî” (yalınayak) diye bilinen Bağdatlı âlim. :: Bişr-i Hâfî رحمة الله عليه
+İbn Atâullah el-İskenderî'nin رحمة الله عليه hikmetli sözler kitabı. :: el-Hikemü'l-Atâiyye
+Kādirî tarikatına adını veren Bağdatlı büyük Hanbelî âlim ve sûfî. :: Şeyh Abdülkādir-i Geylânî رحمة الله عليه
+Ebü'l-Hasen eş-Şâzelî'nin رحمة الله عليه adını taşıyan tarikat. :: Şâzelîlik (eş-Şâzeliyye)
+Bahâeddin Nakşibend'in رحمة الله عليه adını taşıyan tarikat. :: Nakşibendîlik
+Ahmed er-Rifâî'nin رحمة الله عليه adını taşıyan tarikat. :: Rifâîlik
+Muînüddin Çiştî'nin رحمة الله عليه Hindistan'a getirdiği, adını Çişt kasabasından alan tarikat. :: Çiştiyye
+Allah'ı birlikte anmak için yapılan toplantı. :: Zikir meclisi (meclisü'z-zikr)
+“Allah ve melekleri ﵈, Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ salât ederler” (meali) âyeti. :: Kur'ân-ı Kerîm, 33:56
+İmam Cezûlî'nin رحمة الله عليه Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ salavât üzerine meşhur kitabı. :: Delâilü'l-Hayrât
+Şeyh Muînüddin Çiştî رحمة الله عليه, Hindistan'ın bu şehrinde medfundur. :: Ecmer
+“Bilesiniz ki kalpler ancak Allah'ı anmakla huzur bulur” (meali) âyeti bu sûrededir. :: Ra'd sûresi (13:28)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, zikrin en faziletlisinin bu olduğunu söyledi (özetle). :: Lâ ilâhe illallah
+“Ben kulumun beni zannı üzereyim” (meali) hadisi bu tür bir hadistir. :: Hadîs-i kudsî
+## 300
+Çabayla kazanılan yolun duraklarına bu ad verilir. :: Makāmât
+Lütuf olarak verilen, kalbin gelip geçici hâllerine bu ad verilir. :: Ahvâl
+Allah'ın gördüğünü bilerek kendini gözetmek. :: Murâkabe
+Kendini hesaba çekmek. :: Muhâsebe
+Nefse karşı mücadele. :: Mücâhede
+Yûsuf sûresinden alınan, kötülüğü emreden nefis. :: Nefs-i emmâre
+Kıyâme sûresinden alınan, kendini kınayan nefis. :: Nefs-i levvâme
+Fecr sûresinden alınan, huzura ermiş nefis. :: Nefs-i mutmainne
+Allah'ın takdirinden razı olmak. :: Rızâ
+İmanın kesinliği. :: Yakîn
+Kalben Allah'ın huzurunda olmak. :: Huzur
+Bir süre ibadet için yalnızlığa çekilmek. :: Halvet
+Her gün okunan belirli miktarda zikir ya da Kur'ân-ı Kerîm. :: Vird (evrâd)
+Bir tarikatın Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ kadar uzanan zinciri. :: Silsile
+İmam Bûsîrî'nin رحمة الله عليه Sevgilimiz ve Efendimiz Hz. Muhammed'i ﷺ öven meşhur kasidesi. :: Kasîde-i Bürde
+Kūtü'l-Kulûb'u yazan Basra ve Bağdatlı âlim. :: Ebû Tâlib el-Mekkî رحمة الله عليه
+Kelâbâzî'nin رحمة الله عليه sûfîlerin inançlarını açıklayan kitabı. :: et-Taarruf li-Mezhebi Ehli't-Tasavvuf
+## 400
+Kuşeyrî رحمة الله عليه bu yılda vefat etti. :: h. 465 (m. 1072)
+Lahorlu Hücvîrî'nin رحمة الله عليه tasavvufa dair ilk Farsça kitaplardan biri. :: Keşfü'l-Mahcûb
+Şehâbeddin Ömer es-Sühreverdî'nin رحمة الله عليه tasavvuf yolu üzerine kitabı. :: Avârifü'l-Maârif
+Abdülkādir-i Geylânî'nin رحمة الله عليه tasavvuf yolu ve fıkıh üzerine kitabı. :: el-Gunye li-Tâlibî Tarîki'l-Hak
+Abdülkādir-i Geylânî'nin رحمة الله عليه “Rabbânî fetih” (meali) adlı vaazlar derlemesi. :: el-Fethu'r-Rabbânî
+Gazâlî'nin رحمة الله عليه “Dinin kırk esası” (meali) üzerine kitabı. :: Kitâbü'l-Erbaîn fî Usûli'd-Dîn
+Gazâlî'nin رحمة الله عليه “Âbidlerin yolu” adlı kitabı. :: Minhâcü'l-Âbidîn
+Gazâlî'nin رحمة الله عليه Nişabur'daki hocası. :: İmâmü'l-Haremeyn el-Cüveynî رحمة الله عليه
+Gazâlî'nin رحمة الله عليه ayrılmadan önce ders verdiği Bağdat medresesi. :: Nizâmiye
+Adı, kendini sürekli hesaba çekmesinden gelen erken dönem Bağdat sûfîsi. :: Hâris el-Muhâsibî رحمة الله عليه
+Mısırlı sûfî Zünnûn-i Mısrî رحمة الله عليه bu hicri yüzyılda vefat etti. :: h. 3. yüzyıl (h. 245 / m. 859)
+Cüneyd'in رحمة الله عليه dayısı ve hocası. :: Seriyy-i Sakatî رحمة الله عليه
+Seriyy-i Sakatî'nin رحمة الله عليه, Bağdat'ın Kerh semtinden olan hocası. :: Ma'rûf-i Kerhî رحمة الله عليه
+İbn Acîbe'nin رحمة الله عليه el-Hikem şerhi. :: Îkāzü'l-Himem
+İbn Abbâd er-Rundî'nin رحمة الله عليه el-Hikem şerhi. :: Gaysü'l-Mevâhibi'l-Aliyye
+Şeyh Ahmed Zerrûk'un رحمة الله عليه tasavvufun kaidelerini ortaya koyan kitabı. :: Kavâidü't-Tasavvuf
+“Kulum bana, kendisine farz kıldığım şeylerden daha sevimli bir şeyle yaklaşamaz” (meali) diye gelen velî hadisi bu kitaptadır. :: Sahîh-i Buhârî
+Velî hadîs-i kudsîsinde kul, farzlardan sonra bunlarla yaklaşmaya devam eder. :: Nâfile ibadetler (nevâfil)
+h. 725 (m. 1325) yılında vefat eden Delhili Çiştî şeyhi. :: Nizâmeddin Evliyâ رحمة الله عليه
+İbn Atâullah'ın رحمة الله عليه Şâzelî ile Mürsî'nin رحمة الله عليهما hayatını anlatan kitabı. :: Letâifü'l-Minen
+İmam Gazâlî رحمة الله عليه bu yılda vefat etti. :: h. 505 (m. 1111)
+Şeyh Abdülkādir-i Geylânî رحمة الله عليه bu yılda vefat etti. :: h. 561 (m. 1166)
+Serrâc'ın رحمة الله عليه tasavvufa dair ilk dönem kitabı. :: Kitâbü'l-Luma'
+## 500
+Gazâlî'nin رحمة الله عليه, kendisi de sûfî ve vaiz olan küçük kardeşi. :: Ahmed el-Gazâlî رحمة الله عليه
+“Muhtesibü'l-Ulemâ ve'l-Evliyâ” diye anılan Faslı sûfî ve âlim. :: Ahmed Zerrûk رحمة الله عليه
+İbn Atâullah el-İskenderî رحمة الله عليه bu yılda vefat etti. :: h. 709 (m. 1309)
+İbn Atâullah'ın رحمة الله عليه, Şâzelî'nin رحمة الله عليه halifesi olan hocası. :: Ebü'l-Abbâs el-Mürsî رحمة الله عليه
+İbn Atâullah'ın رحمة الله عليه zikir üzerine kitabı. :: Miftâhu'l-Felâh
+İbn Atâullah'ın رحمة الله عليه tedbiri Allah'a bırakmak üzerine kitabı. :: et-Tenvîr fî İskāti't-Tedbîr
+Kuşeyrî'nin رحمة الله عليه tasavvuftaki hocası; kızıyla evlendiği zât. :: Ebû Ali ed-Dekkāk رحمة الله عليه
+Tabakātü's-Sûfiyye'yi yazan Nişaburlu sûfî. :: Ebû Abdurrahman es-Sülemî رحمة الله عليه
+Ebû Nuaym el-İsfahânî'nin رحمة الله عليه evliyanın hayatına dair kitabı. :: Hilyetü'l-Evliyâ
+Nakşibendî esası “halvet der encümen” bu anlama gelir. :: Kalabalık içinde yalnızlık
+Nakşibendî tarikatı bu tür zikriyle bilinir. :: Hafî zikir (kalbî, sessiz zikir)
+“Müceddid-i Elf-i Sânî” diye anılan Hindistanlı Nakşibendî âlim. :: İmam-ı Rabbânî Ahmed Sirhindî رحمة الله عليه
+Şeyh Ahmed Sirhindî'nin رحمة الله عليه meşhur mektupları. :: Mektûbât
+“el-Hadîkatü'n-Nediyye”yi yazan Şamlı Hanefî sûfî âlim. :: Abdülganî en-Nablusî رحمة الله عليه
+Şa'rânî'nin رحمة الله عليه sûfîlerin hayatını anlatan kitabı. :: et-Tabakātü'l-Kübrâ (Levâkıhu'l-Envâr)
+Ömer b. Abdülazîz'e رحمة الله عليه zühd üzerine yazdığı mektuplarıyla meşhur Basralı tâbiî. :: Hasan-ı Basrî رحمة الله عليه
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ gök kubbe altında sözü en doğru kişi olarak vasfettiği sahâbî (özetle). :: Hz. Ebû Zer el-Gıfârî ﵁
+el-Hikem şöyle başlar: amele güvenmenin bir alameti, insan sürçtüğünde budur (özetle). :: Sürçtüğünde ümidinin azalması
+“Tabakātü'ş-Şâfiiyyeti'l-Kübrâ”yı yazan ve sûfîleri savunan Şâfiî âlim. :: Tâceddin es-Sübkî رحمة الله عليه
+Sevgilimiz ve Efendimiz Hz. Muhammed'i ﷺ öven “Hemziyye” kasidesinin şairi. :: İmam Bûsîrî رحمة الله عليه
+Ebü'l-Hasen eş-Şâzelî رحمة الله عليه, hac yolunda Mısır'ın doğu çölündeki bu yerde vefat etti. :: Humeysira
+## translate
+Tevbe :: Tövbe: Allah'a dönmek
+Tevekkül :: Allah'a güvenip dayanmak
+İhlâs :: Samimiyet: bir ameli yalnızca Allah için yapmak
+Murâkabe :: Gözetim: Allah'ın seni gördüğünü bilmek
+Zühd :: Kalben dünyaya bağlanmamak
+Sabır :: Sıkıntıya katlanmak, Allah için dayanmak
+Şükr :: Şükür, minnettarlık
+Huşû' :: Kalbin Allah'ın huzurunda alçak gönüllülükle sükûnet bulması

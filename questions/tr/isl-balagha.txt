@@ -1,0 +1,114 @@
+# Turkish for isl-balagha.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Belâgat
+## 100
+Fasih Arapçanın, sözü içinde bulunulan duruma uygun söyleme ilmi. :: Belâgat
+Belâgat ilminin üç dalı. :: Meânî, beyân, bedî'
+Bir şeyi başka bir şeye benzetme; "o, aslan gibidir" sözü gibi. :: Teşbih
+Benzetme edatı olmadan ve taraflardan biri düşürülerek yapılan benzetme; cesur adam için "bir aslan konuştu" demek gibi. :: İstiare
+Bir söz söyleyip onunla bağlantılı bir anlamı kastetmek; uzun boylu için "kılıç kayışı uzun" demek gibi. :: Kinaye
+Söylenişi birbirine benzeyen ama anlamları farklı olan kelimeler. :: Cinas
+Zıtları bir araya getirmek; gece ile gündüz gibi. :: Tıbâk
+Nesirde cümle sonlarının kafiyeli olması. :: Seci'
+Teşbihin dört unsuru: benzetilen iki taraf, benzetme edatı ve bu. :: Ortak nitelik (vech-i şebeh)
+Teşbihte benzetilen şey. :: Müşebbeh
+Teşbihte kendisine benzetilen şey. :: Müşebbehün bih
+"Ke-" (gibi) ve "misl" edatları bunun örnekleridir. :: Edât-ı teşbih
+Belâgatın sözü güzelleştirmekle ilgilenen dalı. :: İlm-i bedî'
+Belâgatın cümleyi duruma uygun kılmakla ilgilenen dalı. :: İlm-i meânî
+Emir veya soru gibi doğru ya da yalan olma ihtimali taşımayan söz. :: İnşâ
+Az sözle tam anlamı ifade etmek. :: Îcâz
+Bir amaç için sözü uzatmak. :: Itnâb
+Ali el-Cârim ve Mustafa Emîn'in رحمة الله عليهما yazdığı modern okul belâgat kitabı. :: el-Belâgatü'l-Vâzıha
+"İyyâke na'büdü" ifadesinde mef'ûlün öne alınması bu anlamı verir. :: Hasr / tahsis ("Yalnız Sana")
+"Onlar sizin için bir elbisedir" (Bakara 2:187, meali) ifadesi bu tür bir sanattır. :: Teşbîh-i belîğ
+## 200
+Hem edatı hem ortak niteliği düşürülmüş, en güçlü teşbih türü. :: Teşbîh-i belîğ
+Bütün bir tabloyu bütün bir tabloya benzeten teşbih. :: Teşbîh-i temsîlî
+Benzetileni düşürüp kendisine benzetileni anan istiare. :: İstiâre-i tasrîhiyye
+Kendisine benzetileni düşürüp onun bir özelliğini bırakan istiare. :: İstiâre-i mekniyye
+Bir kelimeyi ilgili bir şey için kullanmak; iyilik için "el" demek gibi. :: Mecâz-ı mürsel
+Bir kelimeyi asıl (ilk) anlamında kullanmak. :: Hakikat
+Bir kelimeyi bir ilgiyle asıl anlamının dışında kullanmak. :: Mecaz
+Bütün yerine parçayı söylemek; casus için "göz" demek gibi. :: Cüz'iyyet (parça-bütün ilgisi)
+Halkı yerine yeri söylemek; "köye sor" ifadesi gibi (Yusuf 12:82, meali). :: Mahalliyyet
+Harfleri, sıralaması ve harekeleri aynı, anlamları farklı kelimeler. :: Cinâs-ı tâm
+Tam olmayan, tek bir yönden farklılaşan benzer kelimeler. :: Cinâs-ı nâkıs
+İki anlamı yan yana koyup sonra karşıtlarını aynı sırayla getirmek. :: Mukâbele
+Bir şeye, gerçek sebebi olmayan güzel bir sebep göstermek. :: Hüsn-i ta'lîl
+Yakın ve uzak iki anlamı olan bir söz söyleyip uzak anlamı kastetmek. :: Tevriye
+Yergiye benzeyen övgü. :: Te'kîdü'l-medh bimâ yüşbihü'z-zem
+Normalde sonra gelen bir kelimeyi, vurgu için öne almak. :: Takdîm
+"İnnemâ" veya "mâ ... illâ" ile yapılan sınırlama. :: Kasr (hasr)
+Anlaşıldığı için kelimeleri söylemeden bırakmak. :: Hazf
+Cümleleri "ve" ile birbirine bağlamak. :: Vasl
+Cümleleri bağlaçsız bırakmak. :: Fasl
+"Onlar uykuda oldukları hâlde sen onları uyanık sanırsın" (Kehf 18:18) zıtları bir araya getirir; bu sanat (meali). :: Tıbâk
+"Az gülsünler, çok ağlasınlar" (Tevbe 9:82) ikiyi ikiyle karşılaştırır; bu sanat (meali). :: Mukâbele
+## 300
+Abdülkâhir el-Cürcânî'nin رحمة الله عليه beyân ilmi ve tasvir üzerine kitabı. :: Esrârü'l-Belâga
+Abdülkâhir el-Cürcânî'nin رحمة الله عليه meânî ilmi ve söz dizimi üzerine kitabı. :: Delâilü'l-İ'câz
+Abdülkâhir el-Cürcânî'nin رحمة الله عليه anlamın söz dizimiyle ortaya çıktığını savunan teorisi. :: Nazm
+Hatîb el-Kazvînî'nin رحمة الله عليه Miftâhu'l-Ulûm'a yazdığı özet. :: Telhîsü'l-Miftâh
+Teftâzânî'nin رحمة الله عليه et-Telhîs'e yazdığı uzun şerh. :: el-Mutavvel
+Teftâzânî'nin رحمة الله عليه et-Telhîs'e yazdığı kısa şerh. :: Muhtasarü'l-Meânî
+Ahdarî'nin رحمة الله عليه belâgata dair manzum eseri. :: el-Cevherü'l-Meknûn
+Hifnî Nâsıf ve arkadaşlarının yazdığı, yaygın okutulan belâgat kitabı. :: Durûsü'l-Belâga
+Kitâbü'l-Bedî' adlı ilk bedî' kitaplarından birini yazan halife oğlu şair. :: İbnü'l-Mu'tez رحمة الله عليه
+Öğrenmek için değil, şaşkınlık veya inkâr göstermek için soru sormak. :: İstifhâm-ı inkârî
+Gerçek emir olmayan, alttakinin üsttekinden istediği emir kipi. :: Duâ
+Eşitten eşite yapılan emir. :: İltimâs
+"Gücün yetiyorsa yap" anlamındaki emir. :: Ta'cîz (acze düşürme)
+Sözde şahıs değişikliği; "O"ndan "Sen"e geçmek gibi. :: İltifat
+Fâtiha sûresi "O"ndan buna dönerken iltifat yapar. :: "Yalnız Sana ibadet ederiz"
+Vurgulamak için bir kelimeyi veya fikri tekrar etmek. :: Tekrar
+"Onlara tevazu kanadını indir" (İsrâ 17:24) bu sanatı kullanır (meali). :: İstiare (mekniyye)
+"Baş ağarmakla alevlendi" (Meryem 19:4) bu sanatı kullanır (meali). :: İstiare
+"Parmaklarını kulaklarına tıkarlar" (Bakara 2:19), parmak uçları kastedilerek, bu ilgiyle mecazdır. :: Parça yerine bütün (külliyyet)
+Tek bir anlamı farklı açık yollarla ifade etmeyi inceleyen dal. :: İlm-i beyân
+Doğru ya da yalan olma ihtimali taşıyan söz. :: Haber
+Kevser sûresinde "Biz sana verdik" ifadesi "Rabbin için namaz kıl" ifadesine döner; bu sanat (meali). :: İltifat
+## 400
+Konuşanın sözünü başlangıcına uyan bir ifadeyle bitirdiği sanat. :: Reddü'l-acüz ale's-sadr
+Saygıyla, bir âyete veya hadîs-i şerîfe işaret eden kelime içeren söz. :: İktibas
+Başka bir şairin mısrasını kendi şiirine almak. :: Tazmin
+Bir konuşmaya veya şiire, konusunu sezdiren bir şeyle başlamak. :: Berâat-i istihlâl
+Girişten ana konuya akıcı biçimde geçmek. :: Hüsn-i tahallüs
+Sözü tamamlanmış hissi veren bir şekilde bitirmek. :: Hüsn-i hitam
+Harf harf tersten okunduğunda da aynı okunan cümle. :: Mâ lâ yestehîlü bi'l-in'ikâs
+Bir şeyi, söz sanatı olarak mümkün olanın ötesinde anlatmak. :: Gulüv (aşırı mübalağa)
+Şüphe edene söylenen haber bunu gerektirir. :: Bir te'kid aracı
+İnkâr edene söylenen haber bunu gerektirir. :: Birden fazla te'kid aracı
+Hiçbir fikri olmayana söylenen, te'kide ihtiyaç duymayan haberin adı. :: İbtidâî
+Şüphe edene söylenen haber türü. :: Talebî
+İnkâr edene söylenen haber türü. :: İnkârî
+"Müsâvât" bu tür sözü ifade eder. :: Lafzı anlamına eşit söz
+Kendisine benzetilenin özellikleriyle sürdürülen istiare. :: İstiâre-i müreşşaha
+Benzetilenin özellikleriyle sürdürülen istiare. :: İstiâre-i mücerrede
+Bütün bir sözü bütün bir duruma benzeten, atasözü gibi istiare. :: İstiâre-i temsîliyye
+el-Îzâh adlı eseriyle et-Telhîs'i genişleten âlim. :: Hatîb el-Kazvînî رحمة الله عليه
+Kazvînî رحمة الله عليه bu şehrin başkadısıydı. :: Dımaşk (sonra Kahire)
+Duruma uygun sözü ifade eden, belâgatın temeli olan terim. :: Mukteza-yı hâl
+"Kısasta sizin için hayat vardır" (Bakara 2:179) bunun meşhur bir örneğidir (meali). :: Îcâz (anlam yüklü kısalık)
+"Kıyamet (sâat) koptuğu gün suçlular bir saatten (sâat) fazla kalmadıklarına yemin ederler" (Rûm 30:55) bunu gösterir (meali). :: Cinâs-ı tâm
+## 500
+İ'câzü'l-Kur'ân'ı yazan Eş'arî kadı. :: Bâkıllânî رحمة الله عليه
+Süyûtî'nin رحمة الله عليه et-Telhîs'i nazma döktüğü manzume. :: Ukûdü'l-Cümân
+Bir tarafı iki kelimenin birleşmesinden oluşan cinas türü. :: Cinâs-ı mürekkeb
+Kelimelerin harf sıralamasında farklılaştığı cinas türü. :: Cinâs-ı kalb
+Kelimelerin yalnızca noktalarda farklılaştığı cinas türü. :: Cinâs-ı tashîf
+Benzetmenin açıkça söylenmeyip gizli olduğu teşbih. :: Teşbîh-i zımnî
+Tersine çevrilip zayıf olanın örnek alındığı teşbih. :: Teşbîh-i maklûb
+Birkaç şeyi sayıp sonra onların karşılıklarını aynı sırayla verme sanatı. :: Leff ü neşr
+Birkaç şeyi sayıp sonra onların karşılıklarını karışık sırayla verme sanatı. :: Leff ü neşr-i gayr-i müretteb
+Birkaç şeyi tek bir hüküm altında toplama sanatı. :: Cem'
+Ortak bir hükmü paylaşan şeyleri birbirinden ayırma sanatı. :: Tefrîk
+Asıl kelimesi isim değil, fiil veya harf olan istiare. :: İstiâre-i tebeiyye
+Asıl kelimesi isim olan istiare. :: İstiâre-i asliyye
+Mecaza izin veren bağın adı. :: Alâka
+Bir kelimenin gerçek anlamında kullanılmadığını gösteren işaret. :: Karîne
+İsnatta yapılan mecaz; kişinin oruç tuttuğunu kastederek "gün oruç tuttu" demek gibi. :: Mecâz-ı aklî
+Bir sıfattan kinaye; uzun boyun için "küpeleri uzakta" demek gibi (meali). :: Sıfattan kinaye
+el-Cevherü'l-Meknûn ve es-Süllem'in yazarı Ahdarî رحمة الله عليه bu ülkede yaşadı. :: Cezayir
+"Rabbim, ben onu kız doğurdum" (Âl-i İmrân 3:36) bilgi vermek için değil, bunu göstermek için söylenmiş bir haberdir (meali). :: Hüzün ve tevazu (tahassür)
+Abdülkâhir el-Cürcânî رحمة الله عليه bu yılda vefat etti. :: h. 471 (m. 1078) (474 diyenler de var)
+İbnü'l-Mu'tez'in رحمة الله عليه temel bedî' türleri olarak saydığı tür sayısı. :: 5

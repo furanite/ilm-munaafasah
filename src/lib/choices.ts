@@ -104,7 +104,7 @@ export async function clueChoices(g: Game, c: number, l: number, lang: Lang): Pr
   const clue = g.clues[c]?.[l]
   if (!clue) return null
   // Choices come from the same language as the clue's answer (Arabic or Urdu when the clue has it).
-  const key = lang === 'ar' && clue.aAr ? 'aAr' : lang === 'ur' && clue.aUr ? 'aUr' : 'a'
+  const key = lang === 'ar' && clue.aAr ? 'aAr' : lang === 'ur' && clue.aUr ? 'aUr' : lang === 'tr' && clue.aTr ? 'aTr' : 'a'
   const right = clue[key] ?? clue.a
   const cat = await categoryPool(g.cats[c].id)
   const pool = cat ? cat.levels.map((lv) => lv.map((q) => (key === 'a' ? q.a : q[key] ?? ''))) : [[], [], [], [], []]

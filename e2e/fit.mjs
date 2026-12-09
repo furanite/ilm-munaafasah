@@ -34,7 +34,7 @@ const SIZES = {
 }
 const pick = (env, all) => (process.env[env] ? process.env[env].split(',') : all)
 const sizes = pick('SIZES', Object.keys(SIZES))
-const langs = pick('LANGS', ['en', 'ar', 'ur'])
+const langs = pick('LANGS', ['en', 'ar', 'ur', 'tr'])
 const themes = pick('THEMES', ['amethyst', 'neon'])
 
 // Long names the board and setup must cope with.
@@ -87,7 +87,7 @@ async function run(size, lang, theme) {
   const home = async () => { await tap('.brand'); await page.waitForSelector('.logo-card, [data-testid="study-files"]') }
   // The built-in categories with the longest names (playable ones only).
   const longest = async (n) => page.$$eval('.cat-pick[data-cat]:not([disabled])', (els, n) => els.map((e) => [e.dataset.cat, e.textContent.length]).filter(([id]) => !id.startsWith('c-')).sort((a, b) => b[1] - a[1]).slice(0, n).map(([id]) => id), n)
-  const newGame = async () => { await page.getByTestId('new-game').or(page.getByRole('button', { name: /new game|لعبة جديدة|نیا کھیل/i })).first().click(); await page.waitForSelector('.cat-pick') }
+  const newGame = async () => { await page.getByTestId('new-game').or(page.getByRole('button', { name: /new game|لعبة جديدة|نیا کھیل|yeni oyun/i })).first().click(); await page.waitForSelector('.cat-pick') }
 
   try {
     await page.goto(URL)
@@ -100,7 +100,7 @@ async function run(size, lang, theme) {
     }
     await check('home')
     if (await has('study-files')) { await page.getByTestId('study-files').click(); await page.waitForSelector('[data-testid="study"]'); await check('question files'); await home() }
-    await page.getByRole('button', { name: /category builder|منشئ الفئات|الفئات|زمرہ ساز/i }).first().click(); await page.waitForTimeout(400); await check('builder'); await home()
+    await page.getByRole('button', { name: /category builder|منشئ الفئات|الفئات|زمرہ ساز|kategori oluşturucu/i }).first().click(); await page.waitForTimeout(400); await check('builder'); await home()
 
     // Single game, with every long name and the fun extras on.
     await newGame()

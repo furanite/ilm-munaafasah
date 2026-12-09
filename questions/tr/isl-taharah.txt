@@ -1,0 +1,264 @@
+# Turkish for isl-taharah.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Fıkıh: Temizlik (Tahâret)
+## 100
+Dinî temizliğin Arapça adı. :: Tahâret
+Namazdan önce yüzü, kolları, başı ve ayakları yıkayıp meshetmek. :: Abdest
+Bütün bedeni kapsayan dinî yıkanma. :: Gusül
+Su bulunmadığında temiz toprakla temizlenmek. :: Teyemmüm
+Abdest, gusül ve teyemmümü bildiren âyet bu sûrededir. :: Mâide sûresi (5:6)
+Kur'ân-ı Kerîm'de abdestte ilk sayılan iş bunu yıkamaktır. :: Yüz
+Kollar bunlar dahil yıkanır. :: Dirsekler
+Ayaklar bunlar dahil yıkanır. :: Topuklar (aşık kemikleri)
+Abdestte yıkanmayıp meshedilen uzuv. :: Baş
+Yel çıkması abdeste bunu yapar. :: Bozar
+Tuvalet ihtiyacını gidermek (idrar veya dışkı) abdeste bunu yapar. :: Bozar
+İdrar ve kan gibi pisliğin Arapça adı. :: Necâset
+Tuvaletten sonra su ile temizlenmek. :: İstincâ
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ kullanmayı sevdiği diş temizleme çubuğu. :: Misvak
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ temizliğin bunun yarısı olduğunu buyurmuştur (mealen). :: İman
+Abdesti bozulan kimsenin namazı, bunu yapana kadar kabul olunmaz (mealen). :: Abdest alır
+Âlimlerin çoğuna göre abdeste bunu söyleyerek başlamak sünnettir (Hanbelî mezhebi hatırlandığında vâcib sayar). :: Besmele
+Abdestte ağza su vermek. :: Mazmaza
+Abdestte burna su vermek. :: İstinşâk
+Eşler arası birliktelikten sonra gusül gerektiren hâl. :: Cünüplük
+Abdestte her uzvun sünnet olarak yıkanma sayısı. :: 3
+Abdestte her uzvun geçerli sayılan en az yıkanma miktarı. :: Bir kez
+Abdeste sünnet olarak bunları yıkayarak başlanır. :: Eller
+Kollar ve ayaklar yıkanırken başlanan taraf. :: Sağ
+Hanefî, Mâlikî ve Şâfiî mezheplerinde başı meshettikten sonra bunları meshetmek abdestin sünnetidir. :: Kulaklar
+Gökten inen ve temizleyen su. :: Yağmur
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, ümmetine zor gelmeyecek olsa her namazdan önce bunu emredeceğini buyurmuştur (mealen). :: Misvak
+Abdest sonrası duada kelime-i şehâdet vardır; tövbe edenlerden ve bunlardan olmak istenir. :: Temizlenenler
+Necâsetin zıddı. :: Tahâret
+Teyemmüm, temiz toprakla bunları meshetmektir. :: Yüz ve eller
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ tuvaletten sonra bu iş için sağ elin kullanılmasını yasaklamıştır. :: Temizlenmek (istincâ)
+Sünnet olarak tuvalete bu ayakla girilir. :: Sol
+Sünnet olarak mescide bu ayakla girilir. :: Sağ
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ kabir azabının çoğunun bundan sakınmamaktan olduğunu buyurmuştur (mealen). :: İdrar
+Teyemmümde kullanılan temiz toprak veya kuma bu ad verilir. :: Saîd
+Uyuyan kişinin abdesti, uyku bunu yapmadıkça bozulmaz. :: Şuuru gidermek
+Kan, idrar ve dışkı bunun örnekleridir. :: Necâset (pislik)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, müminin bedeninin cünüp iken bile böyle olduğunu buyurmuştur (mealen). :: Necis değildir
+Bu iki bayram gününün namazından önce gusül sünnettir. :: İki bayram
+Defnetmeden önce ölünün yıkanması. :: Ölü yıkama (gaslü'l-meyyit)
+Ölüyü yıkamak toplum üzerine bu türden bir görevdir. :: Farz-ı kifâye
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Allah'ın güzel olduğunu ve bunu sevdiğini buyurmuştur (mealen). :: Güzellik
+Bunları kesmek fıtrat sünnetlerindendir. :: Tırnaklar
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ tırnak ve bıyık kesmek dahil bu yaratılış yolunun beş işini saymıştır. :: Fıtrat
+İhtiyaçtan fazla su harcanarak alınan abdest böyledir. :: Mekruh (israf)
+Tuvalete bunlardan Allah'a sığınma duasıyla girilir. :: Erkek ve dişi şeytanlar (el-hubüs ve'l-habâis)
+Tuvaletten çıkınca bağış dileyerek bu kelime söylenir. :: Gufrâneke
+Temizlik bu ibadetin şartıdır. :: Namaz
+Abdest uzuvlarından elbiseye sıçrayan kullanılmış su elbiseyi böyle bırakır. :: Yine temiz
+## 200
+Ayakları yıkamak yerine deri mestler üzerine meshetmek. :: Mestler üzerine mesh (el-meshu ale'l-huffeyn)
+Çoğunluğa göre mukim için mest üzerine mesh süresi. :: Bir gün bir gece
+Çoğunluğa göre yolcu için mest üzerine mesh süresi. :: Üç gün üç gece
+Mestler bu hâlde giyilmelidir. :: Tam temizlik hâlinde (abdestten sonra)
+Suyu bulmak teyemmüme bunu yapar. :: Sona erdirir
+Yağmur veya deniz suyu gibi hem temiz hem temizleyici su. :: Tahûr (mutlak su)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, bunun suyunun temizleyici, ölüsünün helal olduğunu buyurmuştur (mealen). :: Deniz
+Yan yatarak derin uyumak abdeste bunu yapar. :: Bozar
+Aklın gitmesi veya bayılmak abdeste bunu yapar. :: Bozar
+Kadının aylık hâlinin bitiminde gusül gerekir; bu hâlin adı. :: Hayız
+Doğumdan sonra gelen kanın bitiminde gusül gerekir; bu kanın adı. :: Nifas (lohusalık)
+Haftanın bu gününde gusül müekked sünnettir. :: Cuma
+Yara üzerindeki sargı veya cebire üzerine meshedilir; buna bu ad verilir. :: Cebîre
+Abdestte bir uzvun küçük bir kısmını kuru bırakmak abdesti böyle yapar. :: Geçersiz (orası yıkanmalıdır)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ bu konuda "Vay ateşten topukların hâline!" (mealen) diye uyarmıştır. :: Ayakları tam yıkamamak
+Abdestte bir uzvu üç defadan fazla yıkamak böyledir. :: Mekruh
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ yaklaşık bu kadar su ile gusül abdesti alırdı. :: Bir sâ' (beş müdde kadar)
+Teyemmüm su bulunmadığında veya şu durumda caizdir. :: Suyu kullanmak zarar verecekse (hastalık)
+Teyemmüm bunun yerine geçer. :: Abdest ve gusül
+Toprakta yuvarlanarak teyemmüm ettiği olay Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ tarafından düzeltilen sahâbî. :: Ammâr b. Yâsir (رِضْوَانُ اللَّهِ عَلَيْهِمَا)
+Teyemmüm âyeti, Hz. Âişe ﵂ bir yolculukta bunu kaybedince inmiştir. :: Gerdanlık
+Şehvetle, doruğa ulaşmadan önce gelen ve yalnızca abdest gerektiren sıvı. :: Mezî
+İdrardan sonra gelebilen, yalnızca abdest gerektiren koyu beyaz sıvı. :: Vedî
+Şehvetle çıkması gusül gerektiren sıvı. :: Menî
+Uykuda olsa bile gusül gerektiren hâl. :: İhtilâm (rüyada boşalma)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ Hz. Ümmü Süleym'e ﵂, kadının rüyadan sonra bunu görürse gusletmesi gerektiğini bildirmiştir. :: Islaklık (sıvı)
+Hanefî, Mâlikî ve Şâfiî mezheplerinde cünübe yasak olanlar arasında namaz, Mushaf'a dokunmak ve bu vardır. :: Mescidde kalmak
+Hayızlı kadın namaz kılamaz, oruç tutamaz ve Kâbe etrafında bu ibadeti yapamaz. :: Tavaf
+Hz. Âişe ﵂, kadınlara oruçları kaza etmelerinin emredildiğini ama bunun emredilmediğini söylemiştir. :: Namaz
+Fıkıh kitaplarında ele alınan, hayızdan sonra gelen sarımtırak veya bulanık akıntı. :: Sufre ve kudre
+İdrar bulaşmış elbise, bu gidene kadar yıkanır. :: Pisliğin izi
+Yıkadıktan sonra çıkması zor olan pislik rengi veya kokusu böyledir. :: Affedilir
+Çoğunluğa göre mestin bu kısmı meshedilir. :: Üstü
+Meshettikten sonra mesti çıkarmak bunu yapar. :: Meshi sona erdirir (ayaklar yıkanmalıdır)
+Bu hâlin guslünde mest üzerine mesh asla caiz değildir; ayaklar yıkanmalıdır. :: Cünüplük
+Sünnete uygun gusül elleri, sonra avret yerini yıkamakla başlar; ardından bu gelir. :: Abdest
+Sünnete uygun gusülde başa bu kadar defa su dökülür. :: 3
+Saçı örülü kadın, su bunlara ulaşırsa gusülde örgüsünü çözmek zorunda değildir. :: Saç dipleri
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ kedinin necis olmadığını, çünkü bunlardan olduğunu buyurmuştur (mealen). :: Aranızda dolaşanlar
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ mescide küçük abdestini yapan bu adamın idrarına bir kova su dökülmesini emretmiştir. :: Bir bedevî
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ ashâbına (رِضْوَانُ اللَّهِ عَلَيْهِمْ) bedevîye müdahale etmemelerini söyledi ki bunu yaparken zarar görmesin. :: Küçük abdestini yapmak
+İdrar emmiş toprak bununla temizlenir. :: Üzerine su dökmek
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ ayakkabının altının buna sürtülerek temizlendiğini buyurmuştur (mealen). :: Toprak
+Fıkıh kitaplarında abdesti bozan şeylere bu ad verilir. :: Nevâkızu'l-vudû
+Abdestte ıslak parmakları el ve ayak parmaklarının arasından geçirmek. :: Hilâl (tahlîl)
+İbn Hacer el-Askalânî'nin رحمة الله عليه Sahîh-i Buhârî şerhinin adı. :: Fethu'l-Bârî
+"Ameller ancak niyetlere göredir" (mealen) hadîsi, Şâfiîlere göre abdestin bunu gerektirdiğinin delilidir. :: Niyet
+## 300
+Hanefî mezhebinde abdestin farzlarının sayısı. :: 4
+Şâfiî mezhebinde abdestin farzlarının sayısı. :: 6
+Şâfiî mezhebinin Kur'ân'daki dört farza eklediği iki şey. :: Niyet ve tertip (sıra)
+Mâlikî mezhebinde niyetle birlikte bu ikisi de abdestin farzlarındandır. :: Muvâlât (ara vermemek) ve delk (ovmak)
+Hanefî mezhebinde başın meshedilmesi farz olan miktarı. :: Dörtte biri
+Mâlikî ve Hanbelî mezheplerinde başın meshedilmesi farz olan miktarı. :: Başın tamamı
+Şâfiî mezhebinde başın meshedilmesi farz olan miktarı. :: Herhangi bir kısmı, az da olsa
+Hanefî mezhebinde abdestte niyet böyledir. :: Sünnet (şart değil)
+Hanbelî mezhebinde abdestte ağza ve burna su vermek böyledir. :: Farz
+Hanefî mezhebinde ağza ve burna su vermek bunda farzdır. :: Gusül
+Şâfiî mezhebinde İmam Nevevî'nin رحمة الله عليه Minhâc'ında sayılan guslün iki farzı. :: Niyet ve bütün bedeni yıkamak
+Hanefî mezhebinde bedenden akan kan abdeste bunu yapar. :: Bozar
+Şâfiî mezhebinde nikâh düşen karşı cinsten birine tenin değmesi abdeste bunu yapar. :: Bozar
+Hanefî mezhebinde avret yerine dokunmak abdeste bunu yapar. :: Bozmaz
+Hanbelî mezhebinde deve eti yemek abdeste bunu yapar. :: Bozar
+Hanefî mezhebinde rükûlu ve secdeli bir namazda kahkaha ile gülmek bunu yapar. :: Namazı da abdesti de bozar
+Şâfiî mezhebinde kişi bu şekilde uyursa uyku abdesti bozmaz. :: Oturağı yere sağlam yerleşmiş olarak oturarak
+Tuvaletten sonra su yerine taşla temizlenmek. :: İsticmâr
+Şâfiî ve Hanbelî mezheplerinde taşla silmenin en az sayısı. :: 3
+Hanefî mezhebinde hayvan derisi bununla temizlenir; domuz derisi (ve hürmetinden insan derisi) hariç. :: Tabaklama (dibâğ)
+Hanefî mezhebinde kusmuk bu miktarda olunca abdesti bozar. :: Ağız dolusu
+Şâfiî mezhebinde kusmak abdeste bunu yapar. :: Bozmaz
+Şâfiî mezhebinde yaradan akan kan abdeste bunu yapar. :: Bozmaz
+Şâfiî mezhebinde avret yerine avuç içiyle dokunmak abdeste bunu yapar. :: Bozar
+Hanefî mezhebinde karşı cinse dokunmak abdeste bunu yapar. :: Bozmaz
+Mâlikî mezhebinde karşı cinse dokunmak, bu varsa abdesti bozar. :: Lezzet (veya lezzet kastı)
+Hanbelî mezhebinde karşı cinse dokunmak bununla olursa abdesti bozar. :: Şehvet
+Şâfiî mezhebinde anne gibi bir mahreme dokunmak abdeste bunu yapar. :: Bozmaz
+Hanefî mezhebinde kişi bu hâlde uyursa uyku abdesti bozar. :: Yan yatarak veya dayanak çekilse düşecek şekilde yaslanarak
+Mâlikî mezhebinde uykunun hükmü uykunun böyle olup olmamasına bağlıdır. :: Ağır veya hafif
+Şâfiî mezhebinde abdestte niyet bu anda yapılır. :: Yüzü yıkamaya başlarken
+Hanefî mezhebinde teyemmüm bu cinsten her şeyle caizdir. :: Toprak cinsinden (kum, taş, kil)
+Şâfiî mezhebinde teyemmüm yalnızca bununla sahih olur. :: Tozu olan temiz toprak (turâb)
+Şâfiî mezhebinde teyemmüm ancak bundan sonra sahih olur. :: Namaz vakti girdikten
+Hanefî mezhebinde namaz vakti girmeden teyemmüm böyledir. :: Sahih
+Hanefî mezhebinde vakit çıkmadan su bulmayı uman kişiye bu tavsiye edilir. :: Namazı suyu beklemek için ertelemek
+Hanefî mezhebinde teyemmüme izin veren sudan uzaklık. :: Yaklaşık bir mil
+Şâfiî mezhebinde yarasında sargı olan kişi sağlam yerleri yıkar, sargıyı meshederek bunu da yapar. :: Teyemmüm
+Hanefî mezhebinde sargılı kişi sağlam yerleri yıkar ve teyemmüm etmeden bunu yapar. :: Sargının üzerine mesheder
+Şâfiî mezhebinde köpek ve domuz ile onlardan çıkanlar böyledir. :: Necis
+Mâlikî mezhebinde canlı köpek böyledir. :: Temiz (tâhir)
+Mâlikî mezhebinde köpeğin su içtiği kabı yedi kez yıkamak böyledir. :: Taabbüdî bir ibadet
+Hanefî mezhebinde muteber görüşe göre köpeğin bedeni böyledir. :: Aynı necis değildir (salyası necistir)
+Şâfiî mezhebinde ölüler necistir; şu üçü hariç. :: İnsan, balık ve çekirge
+Hanefî mezhebinde helal kesimden sonra etin içinde kalan kan böyledir. :: Temiz (affedilmiş)
+Hanefî mezhebinde kılıç veya ayna üzerindeki pislik bununla temizlenir. :: Silmek
+Hanefî mezhebinde üzerinde pislik bulunan kuru toprak bu olunca namaz için temiz olur. :: Kuruyup izi gidince
+Şâfiî mezhebinde gözün göremeyeceği kadar az pislik böyledir. :: Affedilir
+Hanefî mezhebinde cünüplük ve cuma guslüne tek gusülle birlikte niyet etmek bunu sağlar. :: İkisi için de geçerli olur
+Hanbelî mezhebinde ölü yıkamak, yıkayanın abdestine bunu yapar. :: Bozar
+Mâlikî mezhebinde ovmak ve ara vermemek dahil abdestin farzları bu sayıdadır. :: 7
+Mâlikî mezhebinde abdestte ağza su vermenin hükmü. :: Sünnet
+Mâlikî mezhebinde abdestte kulakları meshetmenin hükmü. :: Sünnet
+Hanbelî mezhebinde tertip ve ara vermemek dahil abdestin farzları bu sayıdadır. :: 6
+Hanbelî mezhebinde bir ölüyü yıkamak, yıkayanın abdestine bunu yapar. :: Bozar
+Hanbelî mezhebinde abdestte kulaklar bunun parçası olarak meshedilir. :: Baş
+Hanefî mezhebinde abdestin farzları bu sayıdadır. :: 4
+Şâfiî mezhebinde niyet ve tertip dahil abdestin farzları bu sayıdadır. :: 6
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Müslüman olduğunda Hz. Kays b. Âsım'a ﵁ su ve sidr yapraklarıyla bunu yapmasını söylemiştir. :: Gusül
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ yaklaşık bu kadar su ile abdest alırdı. :: Bir müd
+Çay gibi, suya karışıp adını değiştiren temiz bir şey suyu bu türden yapar. :: Temizleyici olmayan (mutlak olmayan) su
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ "Durgun suya küçük abdest bozmayın" (mealen) buyurdu ve ardından bunu ekledi. :: Sonra da onda yıkanmak
+## 400
+Şâfiî ve Hanbelî mezheplerinde köpeğin salyası, biri toprakla olmak üzere bu kadar kez yıkanır. :: 7
+Hanefî mezhebinde köpeğin salyası bu kadar kez yıkanır. :: 3
+Şâfiî mezhebinde su bu miktara ulaşırsa az bir pislikten etkilenmez. :: İki kulle (kulleteyn)
+Hanefî mezhebinde büyük havuz bu ölçü birimiyle "on'a on"dur. :: Arşın (zirâ')
+Hanefî mezhebinde hayzın en çok gün sayısı. :: 10
+Şâfiî ve Hanbelî mezheplerinde hayzın en çok gün sayısı. :: 15
+Hanefî mezhebinde hayzın en az gün sayısı. :: 3
+Şâfiî ve Hanbelî mezheplerinde en kısa hayız süresi. :: Bir gün bir gece
+Hanefî ve Hanbelî mezheplerinde nifasın en çok gün sayısı. :: 40
+Şâfiî ve Mâlikî mezheplerinde nifasın en çok gün sayısı. :: 60
+Hayız veya nifasın olağan günleri dışında gelen kan. :: İstihâze
+Hanefî mezhebinde istihâzeli kadın bunun için abdest alır. :: Her namaz vakti
+Şâfiî mezhebinde bir teyemmüm yalnızca bunun için geçerlidir. :: Tek bir farz namaz
+Hanefî mezhebinde teyemmüm abdest gibidir ve bu olana kadar sürer. :: Bozulana veya su bulunana kadar
+Hanbelî mezhebinde teyemmümde toprağa bu kadar vuruş yapılır. :: Bir
+Hanefî ve Şâfiî mezheplerinde teyemmümde bu kadar vuruş yapılır. :: İki
+Hanefî mezhebinde elbisedeki ağır pislik bu paranın büyüklüğüne kadar affedilir. :: Dirhem
+Şâfiî mezhebinde bu tür çocuğun idrarı su serpilerek temizlenir. :: Yalnızca süt emen erkek bebek
+"Mezîsi çok olan bir adamdım" (mealen) sözüyle mezînin gusül değil abdest gerektirdiği hükmünü belirleyen sahâbî. :: Hz. Ali b. Ebî Tâlib ﵁
+Hanefî mezhebinde içine fare düşüp ölen kuyu bu kadar kova su çekilerek temizlenir. :: 20 ila 30
+Hanefî mezhebinde kuyuda köpek veya insan ölürse bu kadar su çekilir. :: Tamamı
+Hanefî mezhebinde muteber görüşe göre abdestte kullanılmış su (müsta'mel) böyledir. :: Temiz ama temizleyici değil
+Mâlikî mezhebinde kullanılmış su (müsta'mel) böyledir. :: Temizleyici, ama kullanmak mekruh
+Mâlikî mezhebinde su, şu olmadıkça pislikle necis olmaz. :: Rengi, tadı veya kokusu değişmedikçe
+"Su temizdir, onu hiçbir şey necis kılmaz" (mealen) hadîsi bu kuyu hakkındadır. :: Bi'r-i Budâa
+İki kulle hadîsini rivayet eden sahâbî. :: Abdullah b. Ömer (رِضْوَانُ اللَّهِ عَلَيْهِمَا)
+Şâfiî mezhebinde içine pislik düşen iki kulleden az su, değişmese bile böyle olur. :: Necis
+Şâfiî mezhebinde kanını renginden ayırt edebilen istihâzeli kadına bu ad verilir. :: Mümeyyize
+Şâfiî mezhebinde bilinen bir âdeti olan istihâzeli kadına bu ad verilir. :: Mu'tâde
+Şâfiî mezhebinde âdetini unutan ve kanını ayırt edemeyen kadına bu ad verilir. :: Mütehayyire
+Hanefî mezhebinde iki hayız arasındaki en az temizlik süresi. :: 15 gün
+Şâfiî mezhebinde iki hayız arasındaki en az temizlik süresi. :: 15 gün
+Hanefî mezhebinde nifasın en az süresi. :: En azı yoktur
+Hanefî mezhebinde kanın hayız sayılabileceği en küçük yaş. :: 9 yaş
+Uzun süren istihâzesini Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ soran sahâbî kadın. :: Hz. Fâtıma bint Ebî Hubeyş ﵂
+Hz. Zeyneb bint Cahş'ın ﵂ kız kardeşi olan ve istihâzesi yedi yıl süren sahâbî kadın. :: Hz. Ümmü Habîbe bint Cahş ﵂
+Hanefî mezhebinde kanaması veya yel kaçırması namaz kılacak kadar bile durmayan kişiye bu ad verilir. :: Ma'zûr (özürlü)
+Hanefî mezhebinde rahatsızlık bu kadar sürünce kişi ma'zûr olur. :: Bir namaz vaktinin tamamı
+Hanefî mezhebinde ma'zûrun abdesti bu olunca sona erer. :: Namaz vakti çıkınca
+Şâfiî mezhebinde sürekli kanaması olan kişi bunların her biri için abdest alır. :: Farz namaz
+Şâfiî mezhebinde ayağın bir kısmını gösteren delikli mestler üzerine mesh böyledir. :: Sahih değil
+Hanefî mezhebinde mestteki delik, ayağın bu kadarını göstermedikçe affedilir. :: Üç küçük parmak
+Hanefî mezhebinde baş yerine sarık üzerine meshetmek böyledir. :: Yeterli değil
+Hanbelî mezhebinde çene altından dolanan sarık üzerine mesh böyledir. :: Caiz
+Şâfiî mezhebinde başın bir kısmını meshedip sarık üzerinde tamamlamak böyledir. :: Sünnet
+Hanefî mezhebinde ne suyu ne toprağı olan kişi namaz vaktinde bunu yapar. :: Namaz kılar gibi hareket eder, sonra namazı iade eder
+Şâfiî mezhebinde ne suyu ne toprağı olan kişi vaktin hürmetine farzı kılar, sonra bunu yapar. :: Namazı iade eder
+Şâfiî mezhebinde şarap böyledir. :: Necis
+Hanefî mezhebinde eti yenen hayvanların idrarı böyledir. :: Hafif necâset (hafîfe)
+Mâlikî ve Hanbelî mezheplerinde eti yenen hayvanların idrarı ve gübresi böyledir. :: Temiz
+Hanefî ve Şâfiî mezheplerinde mestin mesh süresi bu andan başlar. :: Giydikten sonra abdestin ilk bozulduğu andan
+## 500
+Şâfiî mezhebinde necâsetin üç derecesi. :: Ağır (köpek, domuz), hafif (erkek bebek idrarı), orta (diğerleri)
+Hanefî mezhebi necâseti bu iki dereceye ayırır. :: Galîza ve hafîfe
+Hanefî mezhebinde hafif (hafîfe) necâset elbisenin bu kadarına kadar affedilir. :: Dörtte birinden az
+Mâlikî mezhebinde mest üzerine mesh süresi hakkındaki meşhur görüş. :: Belirli bir süre yoktur
+Hanefî mezhebinde kalın çoraplar (deri olmayan) üzerine mesh, böyle olurlarsa caizdir. :: İçinde yürünebilecek ve kendiliğinden durabilecek kalınlıkta
+"Din rey ile olsaydı, mestin üstünden çok altı meshedilirdi" (mealen) diyen sahâbî. :: Hz. Ali b. Ebî Tâlib ﵁
+Hanefî mezhebinde mestin meshedilmesi farz olan miktarı. :: Üç parmak genişliği
+Boşalma olmasa bile iki sünnet yerinin buluşması gusül gerektirir; bu, şu hadîs lafzına dayanır. :: "İki sünnet yeri birleştiğinde"
+Hanefî mezhebinde abdest uzuvlarını sırayla yıkamak böyledir. :: Sünnettir, farz değil
+Hanbelî mezhebinde abdestte ara vermemek (muvâlât) böyledir. :: Farz
+Şürünbülâlî'nin رحمة الله عليه ibadetlere dair meşhur Hanefî muhtasarı. :: Nûru'l-Îzâh
+Ebû Şücâ' el-İsfahânî'nin رحمة الله عليه meşhur Şâfiî muhtasarı. :: Metnü'l-Gâye ve't-Takrîb
+Haccâvî'nin رحمة الله عليه meşhur Hanbelî muhtasarı. :: Zâdü'l-Müstakni'
+İbn Âşir'in رحمة الله عليه ibadetlere dair meşhur Mâlikî muhtasarı. :: el-Mürşidü'l-Muîn
+Abdestte daha önce kullanılmış suya bu ad verilir. :: Mâ-i müsta'mel
+Şâfiî mezhebinde sıcak bir bölgede madenî kaplarda güneşle ısınmış suyu kullanmak böyledir. :: Mekruh
+Gusül hakkında soru soran ve Hz. Âişe'nin ﵂, utanmanın öğrenmelerine engel olmadığı için Ensar kadınlarını övmesine vesile olan sahâbî kadın. :: Hz. Esmâ bint Şekel ﵂
+Nûru'l-Îzâh şerhi olan Hanefî eseri Merâki'l-Felâh'ı bu âlim رحمة الله عليه yazmıştır. :: Şürünbülâlî رحمة الله عليه (kendi metnine)
+Tahtâvî'nin رحمة الله عليه Merâki'l-Felâh üzerine yazdığı hâşiyenin adı. :: Hâşiyetü't-Tahtâvî
+Metn-i Ebî Şücâ' şerhi olan Şâfiî eseri Fethu'l-Karîb bu âlime رحمة الله عليه aittir. :: İbn Kâsım el-Gazzî
+Bâcûrî'nin رحمة الله عليه Fethu'l-Karîb üzerine yazdığı hâşiyenin adı. :: Hâşiyetü'l-Bâcûrî
+Yeni başlayanlara okutulan Şâfiî eseri Sefînetü'n-Necâ'yı bu âlim رحمة الله عليه yazmıştır. :: Sâlim b. Sümeyr el-Hadramî
+Şâfiî eseri Umdetü's-Sâlik'i bu âlim رحمة الله عليه yazmıştır. :: İbnü'n-Nakîb el-Mısrî
+Temizlik ve namaza dair Mâlikî eseri el-Ahdarî, adını bu âlimden رحمة الله عليه alır. :: Abdurrahman el-Ahdarî
+Hanefî eseri Bedâiu's-Sanâi'i bu âlim رحمة الله عليه yazmıştır. :: Kâsânî رحمة الله عليه
+Otuz ciltlik Hanefî eseri el-Mebsût'u bu âlim رحمة الله عليه yazdırmıştır. :: Serahsî رحمة الله عليه
+Serahsî رحمة الله عليه el-Mebsût'un çoğunu burada tutulurken yazdırmıştır. :: Hapiste (bir kuyuda)
+el-Hidâye üzerine Hanefî şerhi Fethu'l-Kadîr'i bu âlim رحمة الله عليه yazmıştır. :: İbnü'l-Hümâm رحمة الله عليه
+Hanefî eseri el-Bahru'r-Râik'i bu âlim رحمة الله عليه yazmıştır. :: İbn Nüceym رحمة الله عليه
+Şâfiî eseri Ravzatü't-Tâlibîn'i bu âlim رحمة الله عليه yazmıştır. :: İmam Nevevî رحمة الله عليه
+Râfiî'nin رحمة الله عليه el-Vecîz üzerine yazdığı büyük Şâfiî şerhinin adı. :: Fethu'l-Azîz (eş-Şerhu'l-Kebîr)
+Şâfiî metni el-Vecîz'i bu âlim رحمة الله عليه yazmıştır. :: İmam Gazâlî رحمة الله عليه
+Halîl'in رحمة الله عليه Mâlikî eseri el-Muhtasar'ın Harşî'ye ait meşhur bir şerhi vardır; Harşî buranın şeyhiydi. :: el-Ezher
+Hanbelî eseri Keşşâfü'l-Kınâ'ı bu âlim رحمة الله عليه yazmıştır. :: Buhûtî
+Hanbelî eseri Müntehe'l-İrâdât'ı bu âlim رحمة الله عليه yazmıştır. :: İbnü'n-Neccâr el-Fütûhî
+İmam Nevevî'nin رحمة الله عليه Sahîh-i Müslim şerhinin adı. :: el-Minhâc (Şerhu Sahîhi Müslim)
+Bedreddin el-Aynî'nin رحمة الله عليه Sahîh-i Buhârî şerhinin adı. :: Umdetü'l-Kârî
+Hanefî mezhebinde katı olan ağır pislik bu ağırlığa kadar affedilir. :: Bir miskal (yaklaşık bir dirhem ağırlığı)
+Hanefî mezhebinde sıvı ağır pislikte dirhem büyüklüğü, yaklaşık bunun büyüklüğü demektir. :: Avuç içi çukuru
+Hanefî mezhebi abdestte niyetin şart olmadığını, suyun tabiatı gereği temizlediğini, tıpkı bunu gidermek gibi olduğunu söyleyerek savunur. :: Maddî kir (necâset)
+Hanbelîler "Allah'ın adını anmayanın abdesti yoktur" (mealen) hadîsiyle besmeleyi böyle sayar. :: Vâcib (hatırlandığında)
+Mâlikî mezhebinde abdestte uzuvları ovmak (delk) böyledir. :: Farz
+Şâfiî mezhebinde abdestte uzuvların sırası (tertip) böyledir. :: Farz
+Şâfiî mezhebinde kadının kocasına perdesiz dokunması bunu bozar. :: İkisinin de abdestini
+## tf
+Su bulunamadığında temiz toprakla teyemmüm edilebilir. :: Doğru: Mâide sûresindeki teyemmüm âyeti bunu bildirir
+Abdestten sonra giyilen deri mestler (huffeyn) üzerine mesh, ayakları yıkamanın yerine geçebilir. :: Doğru: Sahîh-i Müslim'de sabittir
+Yüzü yıkamak abdestin farzlarındandır. :: Doğru: Mâide sûresindeki abdest âyetinde emredilmiştir

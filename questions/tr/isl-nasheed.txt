@@ -1,0 +1,283 @@
+# Turkish for isl-nasheed.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Neşîdeler, İlâhiler ve Na'tlar
+## 100
+Sevgilimiz ve Efendimiz Hz. Muhammed'i ﷺ öven şiirin Arapça adı. :: el-Medhu'n-Nebevî (Nebevî medih)
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ, onun adına şiirle cevap versin diye mescitte minber kurdurduğu sahâbî şair. :: Hz. Hassân b. Sâbit ﵁
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Rûhu'l-Kudüs olan bu zâtın Hz. Hassân b. Sâbit'i ﵁ desteklemesi için dua etti. :: Hz. Cebrail ﵇ (Rûhu'l-Kudüs)
+Bûsîrî'nin رحمة الله عليه bir hırkanın adıyla bilinen en meşhur medhiyesi. :: Kasîde-i Bürde (el-Bürde)
+Sahâbî Hz. Ka'b b. Züheyr'in ﵁ Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ huzurunda okuduğu, "Bânet Suâd" diye başlayan kaside. :: Bânet Suâd (Kasîde-i Bürde diye de anılır)
+"Tala'a'l-bedru aleynâ" sözleri, zayıf bir rivayette Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ bu şehre gelişiyle ilişkilendirilir. :: Medine-i Münevvere
+Tek kafiye ve tek vezinle yazılan uzun şiirin Arapça adı; medhiyelerin çoğu bu biçimdedir. :: Kaside
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ mübarek doğumunu nesir ve nazımla anlatan, meclislerde okunan eser. :: Mevlid-i Şerif
+İskenderiye'de yaşayıp orada medfun olan Bûsîrî'nin رحمة الله عليه ülkesi. :: Mısır
+Faslı İmam Cezûlî'nin رحمة الله عليه Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ salavât (salât ü selam) üzerine yazdığı meşhur eser. :: Delâilü'l-Hayrât
+Delâilü'l-Hayrât'ın müellifi İmam Cezûlî'nin رحمة الله عليه ülkesi. :: Fas
+Svahili dilinde Arapçadan gelen, medhiye şiir veya ilahi anlamındaki kelime. :: Kasida (kaswida)
+Mevlid-i Şerif ve onun okunmasının Svahilice adı; Lamu'daki festivalde olduğu gibi. :: Maulidi
+Sevgilimiz ve Efendimiz Hz. Muhammed'i ﷺ Arapça, Fulfulde ve Hausa dillerinde öven pek çok şiir yazan Sokoto Hilafeti'nin kurucusu. :: Şeyh Osman b. Fûdî (Usman dan Fodio) رحمة الله عليه
+"Hasâid" denen medhiyeleri Tuba'da topluca okunan Senegalli âlim. :: Şeyh Ahmedu Bamba رحمة الله عليه
+Moritanya ve Mağrib'de Sevgilimiz ve Efendimiz Hz. Muhammed'i ﷺ ezgiyle övmeye verilen Arapça ad. :: Medih (medh)
+Camilerde ve tekkelerde okunan, Allah'ı öven manzum eserin Türkçe adı. :: İlâhi
+Sevgilimiz ve Efendimiz Hz. Muhammed'i ﷺ öven, "vasfetmek" anlamındaki Arapça kelimeden gelen şiirin Türkçe adı. :: Na't (na't-ı şerif)
+Doğumlarda, vefatlarda ve mübarek gecelerde okunan, mübarek doğumu anlatan manzumenin Türkçe adı. :: Mevlid
+Türkçe Mevlid'in mübarek doğum bölümü, mısralarında tekrarlanan bu hoş geldin sözüyle anılır. :: Merhaba (Merhaben)
+İran, Orta Asya ve Güney Asya'da kullanılan, Sevgilimiz ve Efendimiz Hz. Muhammed'i ﷺ öven şiirin Farsça adı. :: Na't
+Uzun bir manzumede genellikle na'ttan önce gelen, Allah'ı öven şiirin Farsça adı. :: Hamd
+Mevlânâ Celâleddîn-i Rûmî'nin رحمة الله عليه bir neyin şikâyetiyle başlayan büyük Farsça eseri. :: Mesnevî
+Mevlânâ Celâleddîn-i Rûmî'nin رحمة الله عليه yaşadığı, ders verdiği ve medfun olduğu Anadolu şehri. :: Konya
+Gülistan ve Bostan'ı yazan Şirazlı Fars şairi. :: Sa'dî رحمة الله عليه
+"Hâtemü'ş-şuarâ" (şairlerin sonuncusu) diye anılan, Nakşibendî âlimi Heratlı Fars şairi. :: Mevlânâ Abdurrahman Câmî رحمة الله عليه
+"Mantıku't-Tayr"ı (Kuşların Dili) yazan Nişaburlu Fars şairi. :: Ferîdüddîn Attâr رحمة الله عليه
+Ahmed Yesevî'nin رحمة الله عليه büyük türbesinin bulunduğu, eski adı Yesi olan Kazakistan şehri. :: Türkistan
+Sevgilimiz ve Efendimiz Hz. Muhammed'i ﷺ öven şiirin Urduca adı. :: Na't (naat)
+Allah'ı öven şiirin Urduca adı. :: Hamd
+Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ selam sunan, çoğu zaman meclisin sonunda ayakta okunan şiir. :: Selam
+Bir veliyi veya Ehl-i Beyt'i (رِضْوَانُ اللَّهِ عَلَيْهِمْ) öven şiirin Urduca adı. :: Menkıbe (menkabat)
+Na't divanının adı "Hadâik-i Bahşiş" olan Bareilly'li âlim. :: İmam Ahmed Rıza Han رحمة الله عليه
+Nizâmeddin Evliyâ'nın رحمة الله عليه talebesi olan, Farsça ve Hindavî yazan Delhili şair ve sûfî. :: Emîr Hüsrev رحمة الله عليه
+Urducada na't okuyan kişiye verilen ad. :: Na't-hân (naat khwan)
+Na't meclislerinin (mevlid meclisi) en çok düzenlendiği ay. :: Rebîülevvel
+Arapça "salavât" kelimesinden gelen, Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ salavât ilahilerinin Endonezyaca adı. :: Sholawat (selawat)
+Arapça "neşîd" kelimesinden gelen, İslami şarkı veya ilahinin Malayca adı. :: Nasyid
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ Mevlid-i Şerif'inin Endonezyaca adı. :: Maulid Nabi
+Yeni doğan bebek misafirler arasında dolaştırılırken okunan Malayca hoş geldin sözü. :: Marhaban
+Sholawat meclislerinin stadyumları doldurduğu, dünyanın en kalabalık Müslüman nüfusuna sahip ülkesi. :: Endonezya
+Mevlid-i Şerif ve sholawatın her hafta okunduğu Cava'daki yatılı İslami okullar. :: Pesantren
+Bürde ve diğer medhiyeleri okuma sanatına Fas'ta "es-Semâ' ve'l-Medîh" denir; "medîh" şu anlama gelir. :: Övgü (Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ)
+Hadramî soyundan gelen ve "Habib" diye anılan âlimler pek çok sholawat meclisine öncülük eder; "Habib" şu anlama gelir. :: Sevgili
+## 200
+Bûsîrî'nin رحمة الله عليه Bürde'sinin her beyti bu harfle biter; bu yüzden ona "Mîmiyye" de denir. :: Mim
+Bûsîrî'nin رحمة الله عليه hemze kafiyeli ikinci büyük medhiyesi. :: Hemziyye (Ümmü'l-Kurâ)
+Önce İslam'a karşı iken sonra Müslüman olup "Bânet Suâd"ı yazan sahâbî şair. :: Hz. Ka'b b. Züheyr ﵁
+Hz. Hassân'ın ﵁ yanında Kureyş şairlerine şiirle cevap veren, Ensar'dan bir sahâbî şair. :: Abdullah b. Revâha veya Ka'b b. Mâlik (رِضْوَانُ اللَّهِ عَلَيْهِمَا)
+Ca'fer el-Berzencî'nin رحمة الله عليه İslam dünyasının her yerinde okunan Mevlid-i Şerif'i bu adla bilinir. :: Mevlid-i Berzencî (Ikdü'l-Cevher)
+Meşhur Mevlid-i Şerif'in müellifi Ca'fer el-Berzencî رحمة الله عليه, bu şehrin Şâfiî müftüsüydü. :: Medine-i Münevvere
+Zebîdli hadis âlimi Abdurrahman ed-Deyba'ın رحمة الله عليه yazdığı Mevlid-i Şerif. :: Mevlid-i Deyba'î
+Deyba'ın رحمة الله عليه memleketi Zebîd'in bulunduğu ülke. :: Yemen
+"Simtu'd-Dürer" adlı Mevlid-i Şerif'i, Yemen'deki bu vadiden Habib Ali el-Habeşî رحمة الله عليه yazdı. :: Hadramut (Seyûn)
+20. yüzyılda "Nehcü'l-Bürde"yi yazan, "Emîrü'ş-Şuarâ" (şairlerin emîri) diye anılan şair. :: Ahmed Şevkî رحمة الله عليه
+Her yıl büyük bir Mevlid-i Şerif'in (Gamou) yapıldığı, El Hac Malik Sy'nin رحمة الله عليه Senegal'deki şehri. :: Tivaouane
+El Hac Malik Sy'nin رحمة الله عليه Siyer-i Nebî üzerine uzun şiirinin adı "Hilâsü'z-Zeheb"dir; anlamı budur. :: Saf altın
+Maulidi festivalinin başladığı Lamu'daki Riyâza Camii'ni kuran âlim. :: Habib Salih Cemelülleyl رحمة الله عليه
+Svahilice "Utendi wa Hamziyya" şiiri, bu Arapça medhiyenin tercümesidir. :: Bûsîrî'nin رحمة الله عليه Hemziyye'si
+Eski surlarıyla bilinen, İslami ilim ve tasavvufi şiir merkezi Etiyopya şehri. :: Harar
+Çoğunlukla Amharca veya Oromo dilinde okunan Etiyopya'ya özgü dinî şiir türü. :: Manzuma
+Berava'lı, Kâdirî yolundan, Arapça ve Somalice şiirler yazan büyük Somalili âlim. :: Şeyh Üveys el-Berâvî رحمة الله عليه
+Sankore Camii'yle bilinen, eski yazmaları arasında pek çok medhiye bulunan Mali şehri. :: Timbuktu
+Mevlevî âyininin başında okunan meşhur Na't-ı Şerif'i besteleyen Osmanlı bestekârı. :: Buhûrîzâde Mustafa Itrî رحمة الله عليه
+Itrî'nin رحمة الله عليه bestelediği Na't-ı Şerif'in sözleri, Konyalı bu büyük şaire aittir. :: Mevlânâ Celâleddîn-i Rûmî رحمة الله عليه
+Hat sanatındaki hilye levhasının klasik düzenini belirleyen Osmanlı hattatı. :: Hâfız Osman رحمة الله عليه
+Türkçe manzum hilyelerin en meşhuru "Hilye-i Hâkânî"yi yazan Osmanlı şairi. :: Hâkânî Mehmed Bey رحمة الله عليه
+Celvetî yolunun kurucusu, ilahileri hâlâ okunan Üsküdarlı Osmanlı sûfîsi. :: Azîz Mahmud Hüdâyî رحمة الله عليه
+"Müzekki'n-Nüfûs"u ve pek çok ilahiyi yazan İznikli Anadolu sûfîsi. :: Eşrefoğlu Rûmî رحمة الله عليه
+Cuma namazından önce veya bir vefatı duyurmak için minareden okunan, Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ salavât içeren nida. :: Sela
+Osmanlı geleneğinde üç aylarda (Receb, Şaban ve Ramazan) gece vakitlerinde minarelerden okunan ilahiler. :: Temcid
+Bosna'da "kaside" ile birlikte okunan ilahilerin Boşnakça adı. :: Ilahije
+Çağatay Türkçesiyle yazan, Câmî'nin رحمة الله عليه dostu ve talebesi olan Heratlı şair. :: Ali Şîr Nevâî رحمة الله عليه
+Câmî ile Nevâî'nin رحمة الله عليهما yaşadığı, bugün Afganistan'da bulunan şehir. :: Herat
+"Hadîkatü'l-Hakîka"sı tasavvufi mesnevilere örnek olan Gazneli Fars şairi. :: Senâî رحمة الله عليه
+Beş uzun manzumesine "Hamse" denen Gence'li şair. :: Nizâmî-i Gencevî رحمة الله عليه
+Pek çok uzun Farsça manzume hamd, ardından na't, ardından Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ bu mübarek gecesini anlatan bir bölümle başlar. :: Mi'rac (İsrâ ve Mi'rac)
+Nizâmî'nin رحمة الله عليه övgü ve öğütlerle dolu beş manzumesinin ilki. :: Mahzenü'l-Esrâr
+Rûmî'nin رحمة الله عليه gazel külliyatı, manevi dostunun adını taşır. :: Dîvân-ı Şems-i Tebrîzî (Dîvân-ı Kebîr)
+Câmî'nin رحمة الله عليه "Nesîmâ cânib-i Bathâ güzer kün" diye başlayan Farsça şiiri, selamları bu rüzgârın götürmesini ister. :: Seher yeli (nesîm)
+Bir veliyi veya Ehl-i Beyt'i (رِضْوَانُ اللَّهِ عَلَيْهِمْ) öven şiirin Farsça adı. :: Menkıbe (menkabat)
+Câmî'nin رحمة الله عليه ve Buharalı Bahâeddin Nakşibend'in رحمة الله عليه tarikatı. :: Nakşibendîlik
+"Aj sik mitran di vadheri ae" diye başlayan Pencapça na'tı yazan Golra Şerif sûfîsi. :: Pîr Mehr Ali Şah رحمة الله عليه
+Pîr Mehr Ali Şah'ın رحمة الله عليه yaşadığı ve medfun olduğu, İslamabad yakınındaki yer. :: Golra Şerif
+Kâşî'den Mathura'ya giden bulutlarla başlayan na't kasidesiyle meşhur Kakorili Urdu şairi. :: Muhsin Kakorvî رحمة الله عليه
+Uzun manzumesi "Seyfü'l-Mülûk" hamd ve na'tla başlayan Keşmirli Pencap sûfî şairi. :: Mian Muhammed Bahş رحمة الله عليه
+Şiirleri "Şah jo Risalo"da toplanan Bhit Şahlı Sindhî sûfî şair. :: Şah Abdüllatif Bhittâî رحمة الله عليه
+Na't divanı "Zevk-i Na't" olan, İmam Ahmed Rıza Han'ın رحمة الله عليه kardeşi. :: Hasan Rıza Han رحمة الله عليه
+İslam tarihini anlatan uzun destan "Şehnâme-i İslam"ı yazan Urdu şairi. :: Hafîz Calandharî رحمة الله عليه
+Mübarek doğumu na'tlar ve selamla anmak için yapılan meclisin Urducadaki adı. :: Mehfil-i Mîlâd (Mîlâd-ı şerif)
+Güney Asya'da çok sevilen, "Nesîmâ cânib-i Bathâ güzer kün" diye başlayan Farsça na't, bu Heratlı şairindir. :: Mevlânâ Câmî رحمة الله عليه
+Bebeğin ilk saçının kesildiği, marhaban ve berzanji ile yapılan Malay merasimi. :: Cukur jambul
+Pesantrenlerde yaygın olan, Deyba'ın رحمة الله عليه Mevlid-i Şerif'ini okumanın Cava dilindeki adı. :: Diba'an
+Kiai Ali Mansur'un رحمة الله عليه yazdığı, Bedir ashâbı (رِضْوَانُ اللَّهِ عَلَيْهِمْ) hakkındaki meşhur Endonezya sholawatı. :: Sholawat Badar
+Yogyakarta ve Surakarta saraylarında bir hafta süren Mevlid-i Şerif kutlaması. :: Sekaten
+Sekaten'i bitiren, saraydan dağ gibi yiyecek yığınlarının taşındığı Cava alayı. :: Grebeg Maulud
+Cava'da İslam'ı yayan, öğretmek için ilahilerden yararlanmalarıyla anılan dokuz veli. :: Walisongo (Wali Sanga)
+Malezya ve Endonezya'daki ilahi yarışmalarında kıraat ve nasyidin yanında çoğu zaman bu Arapça şiir türü de bulunur. :: Kaside
+"Assalamu'alaika ya Rasulallah" diye başlayan Malayca selam, genellikle cemaat bunu yaparken okunur. :: Ayağa kalkmak (berdiri)
+Mevlid, geleneksel olarak Rebîülevvel ayında mübarek doğum günü olan bu tarihin gecesinde okunur. :: 12'si
+Ahmed Şevkî'nin رحمة الله عليه "Nehcü'l-Bürde"si, bu şairin Bürde'sine naziredir. :: Bûsîrî رحمة الله عليه
+Yunus Emre'nin رحمة الله عليه şiirleri bu tür kitapta toplanmıştır. :: Divan
+Geleneğe göre Ramazan'ın 27. gecesi ihya edilen beşinci kandil gecesi. :: Kadir Gecesi (Leyletü'l-Kadr)
+Urduca "selam" genellikle bu duruşta okunur. :: Ayakta (kıyam)
+Pek çok Malay ve Endonezyalı topluluk, haftanın bu gecesinde Yâsîn sûresi, tehlil ve sholawat okumak için toplanır. :: Perşembe akşamı (Cuma gecesi, malam Jumaat)
+## 300
+Bûsîrî رحمة الله عليه, kendi anlatımına göre Bürde'yi bu hastalığa yakalanmışken yazdı. :: Felç, vücudun yarısının tutmaması (fâlic)
+Rivayet edilen kendi anlatımına göre Bûsîrî رحمة الله عليه, Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ bunu yaptığı bir rüyadan sonra şifa buldu. :: Onu mesh etti veya hırkasıyla örttü
+Bûsîrî'nin رحمة الله عليه Bürde'si Arap şiirinin bu vezniyle yazılmıştır. :: Basît
+Bûsîrî'nin رحمة الله عليه Bürde'si yaklaşık bu kadar beyittir. :: Yaklaşık 160
+Şevkî'nin رحمة الله عليه "Nehcü'l-Bürde"si gibi, eski bir şiire aynı vezin ve kafiyeyle cevap veren şiir. :: Muâraza (nazire)
+Bir şiirin her beytinin önüne üç yeni mısra ekleyerek onu beş mısraya çıkarma. :: Tahmis
+Divanı ve "er-Râtib" adlı virdi Hadramut'ta ve başka yerlerde her gün okunan Hadramî âlim. :: İmam Abdullah b. Alevî el-Haddâd رحمة الله عليه
+Sevgilimiz ve Efendimiz Hz. Muhammed'i ﷺ öven şiirleriyle meşhur, Moğollar h. 656 (m. 1258) yılında Bağdat'ı alınca şehit edilen Bağdatlı Hanbelî şair. :: Yahyâ es-Sarsarî رحمة الله عليه
+Binlerce medhiyeyi "el-Mecmûatü'n-Nebhâniyye"de toplayan, Filistin doğumlu âlim ve kadı. :: Yûsuf en-Nebhânî رحمة الله عليه
+Berzencî'nin رحمة الله عليه Mevlid-i Şerif'i Arapçada "Ikdü'l-Cevher" diye bilinir; anlamı budur. :: Cevher gerdanlık
+İmam Cezûlî رحمة الله عليه, "Yedi Veli"sinden biri olarak bu Fas şehrinde medfundur. :: Marakeş
+İmam Cezûlî رحمة الله عليه bu yılda vefat etti. :: h. 869 (m. 1465)
+İmam Cezûlî'ye رحمة الله عليه nispet edilen, Şâzelî yolunun bir kolu olan tarikat. :: Cezûlîyye
+Bûsîrî'nin رحمة الله عليه Hemziyye'sinin bir versiyonu olan "Utendi wa Hamziyya", bu Doğu Afrika dilinin tarihli en eski eserlerindendir. :: Svahilice
+Şeyh Ahmedu Bamba'nın رحمة الله عليه kurduğu tarikat. :: Murîdiyye (Mouride yolu)
+Şeyh Ahmedu Bamba'nın رحمة الله عليه sürgününü anmak için Tuba'da her yıl yapılan büyük buluşma. :: Büyük Magal (Grand Magal)
+Şeyh Osman b. Fûdî رحمة الله عليه bu yılda vefat etti. :: h. 1232 (m. 1817)
+Şeyh Osman b. Fûdî'nin رحمة الله عليه devletinin başkenti olan Nijerya şehri. :: Sokoto
+El Hac Malik Sy ile Şeyh İbrahim Niyas'ın رحمة الله عليهما bağlı olduğu tarikat. :: Ticânîlik
+Şeyh Ahmedu Bamba'nın رحمة الله عليه Fransızlar tarafından yedi yıl sürgün edildiği ülke. :: Gabon
+Süleyman Çelebi رحمة الله عليه Mevlid'ini bu yılda tamamladı. :: h. 812 (m. 1409)
+Süleyman Çelebi رحمة الله عليه bu yılda vefat etti. :: h. 825 (m. 1422)
+Bir kişinin vefatından sonra çoğu zaman bu günde mevlid okutulur. :: 40. gün
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ mübarek doğumunun kandil gecesi. :: Mevlid Kandili
+İsrâ ve Mi'rac'ın kandil gecesi. :: Mi'rac Kandili
+Şaban ayının ortasındaki kandil gecesi. :: Berat Kandili
+Receb ayının ilk cumasından önceki kandil gecesi. :: Regaib Kandili
+Yunus Emre'nin رحمة الله عليه meşhur ilahisi, gıcırdayan bu düzeneğe seslenip neden inlediğini sorar. :: Su dolabı (dolap)
+Mevlânâ Rûmî رحمة الله عليه, bugün Afganistan'da bulunan bu şehirde doğdu. :: Belh
+Mevlânâ Rûmî رحمة الله عليه bu yılda vefat etti. :: h. 672 (m. 1273)
+Câmî رحمة الله عليه bu yılda vefat etti. :: h. 898 (m. 1492)
+Nevâî رحمة الله عليه bu yılda vefat etti. :: h. 906 (m. 1501)
+Yaygın rivayete göre Ahmed Yesevî رحمة الله عليه bu yılda vefat etti. :: h. 562 (m. 1166)
+Türkistan'daki Ahmed Yesevî'nin رحمة الله عليه büyük türbesini yaptıran hükümdar. :: Timur
+Câmî'nin رحمة الله عليه sûfî velilerin hayatını anlatan eseri. :: Nefehâtü'l-Üns
+Câmî'nin رحمة الله عليه yedi uzun manzumesi bu ad altında toplanır. :: Heft Evreng (Yedi Taht)
+Nevâî رحمة الله عليه kendi "Hamse"sini bu dilde yazdı. :: Çağatay Türkçesi
+Mevlânâ Rûmî'nin رحمة الله عليه büyük eserine adını veren, beyitleri kendi içinde kafiyeli Farsça nazım şekli. :: Mesnevî
+İmam Ahmed Rıza Han رحمة الله عليه bu yılda vefat etti. :: h. 1340 (m. 1921)
+İmam Ahmed Rıza Han'ın رحمة الله عليه Kur'ân-ı Kerîm'in Urduca meali bu adı taşır. :: Kenzü'l-Îmân
+İmam Ahmed Rıza Han'ın رحمة الله عليه büyük fetva külliyatı. :: el-Atâya'n-Nebeviyye fi'l-Fetâva'r-Rızaviyye (Fetâvâ-yı Rızaviyye)
+Emîr Hüsrev رحمة الله عليه, şeyhinden kısa bir süre sonra bu yılda vefat etti. :: h. 725 (m. 1325)
+Emîr Hüsrev رحمة الله عليه, şeyhinin yakınında, bu şehirde medfundur. :: Delhi
+Pîr Mehr Ali Şah رحمة الله عليه bu yılda vefat etti. :: h. 1356 (m. 1937)
+Şah Abdüllatif Bhittâî رحمة الله عليه bu yılda vefat etti. :: h. 1165 (m. 1752)
+"Şah jo Risalo"nun dili. :: Sindhîce
+Muhsin Kakorvî'nin رحمة الله عليه meşhur na't kasidesinin adı "Medîh-i Hayrü'l-Mürselîn"dir; anlamı budur. :: Peygamberlerin ﵈ en hayırlısı Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ medhi
+Urdu şairi Emîr Mînâî'nin رحمة الله عليه yazdığı na't divanı. :: Mahâmid-i Hâtemü'n-Nebiyyîn
+Malay dünyasına gelen Hadramî âlimler, Seyûn'a ait bu Mevlid-i Şerif'i çoğu zaman yanlarında getirdi. :: Simtu'd-Dürer
+İmam Haddâd'ın رحمة الله عليه râtibi (virdi) Endonezya ve Malezya'da yaygın olarak okunan tarikat. :: Alevî yolu, Bâ Alevî (Râtibü'l-Haddâd)
+İslami hikâye ve öğütler için kullanılan, dört mısralı kafiyeli bentlerden oluşan uzun şiirin Malayca adı. :: Syair
+Destanları ve dinî ezgileri Maranao dilinde okunan Mindanao'nun Müslüman halkı. :: Maranaolar
+Endonezya'da 12 Rebîülevvel'de sholawat meclisleriyle mübarek doğumun anıldığı gece. :: Malam Maulid (Mevlid gecesi)
+Endonezya ve Malezya'da sholawat okuyan def ve ses topluluğu. :: Hadra (hadroh)
+Düğünlerde selawat okunurken sıra sıra çalınan Malay defi. :: Kompang
+Hadramî Mevlid-i Şerif "Simtu'd-Dürer", pek çok mecliste okunduğu Endonezya'da bu adla anılır. :: Simtudduror
+Bûsîrî'nin رحمة الله عليه Bürde'sinin tam adı "el-Kevâkibü'd-Dürriyye" ile başlar; anlamı budur. :: Parlayan yıldızlar
+Her yıl yapılan Maulidi festivaliyle meşhur Kenya'daki ada kasabası. :: Lamu
+Şeyh Ahmedu Bamba'nın رحمة الله عليه kurduğu Senegal'deki mübarek şehir. :: Tuba
+Sade Türkçe şiirleri hâlâ ilahi olarak okunan, h. 7-8. yüzyıl Anadolu sûfî şairi. :: Yunus Emre رحمة الله عليه
+Minarelerin ışıklandırıldığı beş mübarek gecenin, yağ lambası anlamındaki kelimeden gelen Türkçe adı. :: Kandil
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ mübarek vasıflarını anlatan, çoğu zaman hat levhası olarak çerçevelenen yazının Osmanlıca adı. :: Hilye (hilye-i şerif)
+"Dîvân-ı Hikmet"i Orta Asya'nın her yerinde okunan Yesili Türk sûfî şairi. :: Hoca Ahmed Yesevî رحمة الله عليه
+Berzencî'nin رحمة الله عليه Mevlid-i Şerif'ini okumanın Malayca ve Endonezyaca adı. :: Berzanji (barzanji)
+Sholawat ve kasidelerle birlikte çalınan defin Malayca ve Endonezyaca adı. :: Rebana
+## 400
+Bûsîrî رحمة الله عليه bu yılda doğdu. :: h. 608 (m. 1212)
+İbn Hacer el-Heytemî رحمة الله عليه, Bûsîrî'nin رحمة الله عليه bu şiirine uzun bir şerh yazdı. :: Hemziyye
+Ezher'de okumuş, Bürde'ye meşhur bir şerh yazmış Mısırlı âlim. :: İbrâhim el-Bâcûrî رحمة الله عليه
+Berzencî رحمة الله عليه bu yılda vefat etti. :: h. 1177 (m. 1764)
+Mevlid-i Şerif müellifi Deyba' رحمة الله عليه bu yılda vefat etti. :: h. 944 (m. 1537)
+Simtu'd-Dürer'in müellifi Habib Ali el-Habeşî رحمة الله عليه bu yılda vefat etti. :: h. 1333 (m. 1915)
+Suyûtî'nin رحمة الله عليه Mevlid-i Şerif meclisini savunan kısa risalesi. :: Hüsnü'l-Maksıd fî Ameli'l-Mevlid
+Her yıl büyük bir Mevlid-i Şerif düzenlemesiyle meşhur, Eyyûbîler dönemi Erbil hükümdarı. :: Muzafferüddin Gökbörü رحمة الله عليه
+İbn Dihye رحمة الله عليه, Gökbörü رحمة الله عليه için bu adla bir mevlid kitabı yazdı. :: et-Tenvîr fî Mevlidi's-Sirâci'l-Münîr
+Nana Esmâ رحمة الله عليها bu yılda vefat etti. :: h. 1280 (m. 1864)
+Şeyh Ahmedu Bamba رحمة الله عليه bu yılda vefat etti. :: h. 1346 (m. 1927)
+El Hac Malik Sy رحمة الله عليه bu yılda vefat etti. :: h. 1340 (m. 1922)
+Şeyh Üveys el-Berâvî رحمة الله عليه bu yılda vefat etti. :: h. 1327 (m. 1909)
+Cezûlî رحمة الله عليه ve talebeleri hakkında "Mümti'u'l-Esmâ"ı yazan Faslı âlim. :: el-Mehdî el-Fâsî رحمة الله عليه
+Delâilü'l-Hayrât, her biri için bir bölüm olmak üzere kısımlar hâlinde okunur. :: Haftanın günleri
+"Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ hizmetkârı" (Hâdimü'r-Resûl) diye anılan Senegalli âlim ve şair. :: Şeyh Ahmedu Bamba رحمة الله عليه
+Şeyh İbrahim Niyas رحمة الله عليه bu yılda vefat etti. :: h. 1395 (m. 1975)
+Medhiyeler yazıp okuyan Moritanyalı âlimler bu tür çöl medresesinde ders verirdi. :: Mahdara
+Sokoto âlimlerinin dinî şiirleri için kullanılan, şiir anlamındaki Hausa kelimesi. :: Waka
+Itrî رحمة الله عليه bu yılda vefat etti. :: h. 1123 (m. 1712)
+Hâfız Osman رحمة الله عليه bu yılda vefat etti. :: h. 1110 (m. 1698)
+Azîz Mahmud Hüdâyî رحمة الله عليه bu yılda vefat etti. :: h. 1038 (m. 1628)
+Itrî'nin رحمة الله عليه meşhur Na't-ı Şerif'inin makamı. :: Rast
+Halvetî yolunun ağır ve vakur okunan Osmanlı ilahi türü. :: Durak
+Zikir meclislerinde ilahilerin okunduğu sûfî mekânının Türkçe adı. :: Tekke (dergâh)
+Yunus Emre'nin رحمة الله عليه h. 707 (m. 1307-08) yılında yazdığı, mesnevi şeklindeki uzun öğretici manzumesi. :: Risâletü'n-Nushiyye
+Boşnakçayı Arap harfleriyle ilahije olarak yazan, Travnik'te idam edilen Žepčeli Boşnak şair. :: Abdulvehab İlhâmî رحمة الله عليه
+İlahije ve kasideler için kullanılan, Boşnakçayı Arap harfleriyle yazma usulü. :: Arebica
+Hâfız Osman'ın رحمة الله عليه hilye düzeninde, Sevgilimiz ve Efendimiz Hz. Muhammed'i ﷺ âlemlere rahmet olarak anan âyet yer alır; bu sûredendir. :: Enbiyâ sûresi (21:107)
+Sa'dî'nin رحمة الله عليه hamdle, ardından Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ övgüyle başlayan "Bostan"ı bu yılda tamamlandı. :: h. 655 (m. 1257)
+Senâî رحمة الله عليه yaklaşık bu yılda vefat etti. :: h. 525 (m. 1131)
+Özbek şair Sûfî Allahyâr'ın رحمة الله عليه yazdığı, Orta Asya medreselerinde okunan Türkçe öğüt ve iman kitabı. :: Sebâtü'l-Âcizîn
+"Sultânü'l-Ulemâ" diye anılan âlim, Mevlânâ Rûmî'nin رحمة الله عليه babası. :: Bahâeddin Veled رحمة الله عليه
+Rûmî'nin رحمة الله عليه babasının vaaz ve keşiflerini içeren eseri. :: el-Maârif
+Rûmî'nin رحمة الله عليه Mevlevî yolunu oğlu teşkilatlandırdı. :: Sultan Veled رحمة الله عليه
+Câmî'nin رحمة الله عليه Hz. Yusuf ﵇ ile Züleyhâ'nın kıssasını anlatan, Farsça olarak onların adını taşıyan mesnevisi. :: "Yûsuf u Züleyhâ" (Hz. Yusuf ﵇ ve Züleyhâ)
+Câmî'nin رحمة الله عليه "Tuhfetü'l-Ahrâr"ı, Nizâmî'nin رحمة الله عليه bu manzumesini örnek alır. :: Mahzenü'l-Esrâr
+Mian Muhammed Bahş رحمة الله عليه bu yılda vefat etti. :: h. 1324 (m. 1907)
+Muhsin Kakorvî رحمة الله عليه bu yılda vefat etti. :: h. 1323 (m. 1905)
+Emîr Mînâî رحمة الله عليه bu yılda vefat etti. :: h. 1318 (m. 1900)
+İmam Ahmed Rıza Han'ın رحمة الله عليه doğup medfun olduğu Uttar Pradeş kasabası. :: Bareilly
+Pencaplı sûfî Mian Muhammed Bahş رحمة الله عليه, Azad Keşmir'deki bu kasabada yaşadı. :: Khari Şerif
+İmam Ahmed Rıza Han'ın رحمة الله عليه "Mustafâ cân-ı rahmet" selamı yaklaşık bu kadar beyittir. :: Yaklaşık 170
+Urducada pek çok na't için kullanılan, beyitlerin ikinci mısralarının kafiyelendiği Fars nazım şekli. :: Gazel
+Pîr Mehr Ali Şah'ın رحمة الله عليه nübüvvetin sona erdiğini savunan kitabı. :: Seyf-i Çiştiyâî
+Delhili hadis âlimi Şeyh Abdülhak'ın رحمة الله عليه Siyer-i Nebî üzerine Farsça eseri. :: Medâricü'n-Nübüvve
+Emîr Hüsrev'in رحمة الله عليه şeyhi olan Delhili sûfî. :: Nizâmeddin Evliyâ رحمة الله عليه
+Sekaten sırasında çalınan Cava vurmalı çalgı topluluğu. :: Gamelan (Sekati gamelanı)
+Mevlid-i Şerif ve sholawat gibi pesantren geleneklerini yaşatan Endonezya İslami teşkilatı. :: Nahdlatul Ulama
+Grup hâlinde karşılıklı okunan "dikir barat"ıyla bilinen, doğu kıyısındaki Malezya eyaleti. :: Kelantan
+Sumatra'nın kuzey ucunda, "Mekke'nin Verandası" (Serambi Mekkah) denen Endonezya eyaleti. :: Aceh
+Bilinen bir açıklamaya göre "Sekaten" bu Arapça ifadeden gelir. :: Şehâdeteyn (iki şehadet)
+Geleneğe göre hükümdarları Sekaten'i başlatan, Cava'nın ilk Müslüman krallığı. :: Demak
+Eski Malayca medhiyelerde kullanılan, Arap harfli Malay yazısı. :: Cavi (Jawi)
+Arapça, Fulfulde ve Hausa dillerinde yazan, Şeyh Osman b. Fûdî'nin رحمة الله عليه âlim ve şair kızı. :: Nana Esmâ رحمة الله عليها
+En meşhur Türkçe Mevlid "Vesîletü'n-Necât"ı yazan Bursalı şair. :: Süleyman Çelebi رحمة الله عليه
+Süleyman Çelebi'nin رحمة الله عليه Mevlid'inin adı olan "Vesîletü'n-Necât"ın anlamı. :: Kurtuluş vesilesi
+İki minare arasına ışıklarla gerilen Ramazan yazısı; bir Osmanlı geleneği. :: Mahya
+Ahmed Yesevî'nin رحمة الله عليه manzum kısa sözlerine bu ad verilir. :: Hikmet (hikmetler)
+İmam Ahmed Rıza Han'ın رحمة الله عليه meşhur Urduca selamı bu sözlerle başlar. :: "Mustafâ cân-ı rahmet pe lâkhon selâm"
+İmam Ahmed Rıza Han'ın رحمة الله عليه na'tlarının, "Bağışlanma Bahçeleri" anlamındaki Farsça adı. :: Hadâik-i Bahşiş
+## 500
+İbnü'n-Nahvî'nin رحمة الله عليه "İşteddî ezmetü tenfericî" diye başlayan dua kasidesi. :: el-Münferice
+Bûsîrî'nin رحمة الله عليه hemze kafiyeli uzun şiiri, Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ diğer mübarek peygamberlerin ﵈ Onun ﷺ derecesine nasıl erişebileceğini sorarak başlar; ilk sözleri bunlardır. :: "Keyfe terkâ rukiyyeke'l-enbiyâü"
+Hadramî âlim Abdullah el-Haddâd رحمة الله عليه bu yılda vefat etti. :: h. 1132 (m. 1720)
+Rivayete göre Hz. Hassân b. Sâbit ﵁, yarısı İslam'dan önce yarısı İslam'da olmak üzere yaklaşık bu yaşa kadar yaşadı. :: 120 yıl
+Şamlı âlim Abdülganî en-Nablusî رحمة الله عليه, her beytinde bir söz sanatı kullanan uzun bir medhiye yazdı; bu tür şiire böyle denir. :: Bedîiyye
+Bürde'nin on bölümü arasında doğum, mucizeler, Kur'ân-ı Kerîm, İsrâ ve savaş konulu bu bölüm vardır. :: Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ cihadı (gazveleri)
+Yûsuf en-Nebhânî رحمة الله عليه bu yılda vefat etti. :: h. 1350 (m. 1932)
+Hz. Ka'b b. Züheyr'in ﵁ "Bânet Suâd" kasidesinin her beyti bu harfle biter. :: Lâm
+Bûsîrî رحمة الله عليه yaklaşık bu yılda vefat etti. :: h. 696 (m. 1297); rivayetler h. 694-697 arası
+Şeyh Ahmedu Bamba'nın رحمة الله عليه müntesiplerinin Arap harfleriyle yazdığı Wolofal şiirlerinin dili. :: Wolofça
+Hausa ve Fulfulde şiirlerinde olduğu gibi bir Afrika dilini Arap harfleriyle yazmaya verilen ad. :: Acemî
+İmam Cezûlî'nin رحمة الله عليه tam adı, Sûs bölgesindeki bu Berberi kabilesinin adıyla biter. :: Cezûle
+Muhammed el-Mehdî el-Fâsî رحمة الله عليه, Delâilü'l-Hayrât'a bu şerhi de yazdı. :: Metâliu'l-Meserrât
+Nana Esmâ'nın رحمة الله عليها Sokoto topraklarında eğittiği kadın talebe gruplarına bu ad verilirdi. :: 'Yan Taru
+Şeyh Osman b. Fûdî'nin رحمة الله عليه kardeşi, "Tezyînü'l-Varakât"ı yazan âlim şair. :: Abdullahi b. Fûdî رحمة الله عليه
+"ed-Dürrü'l-Munazzam" adlı kitabıyla Mağrib'de Mevlid-i Şerif kutlanmasına çağıran Septeli âlim. :: Ebü'l-Abbâs el-Azefî رحمة الله عليه
+Nana Esmâ رحمة الله عليها, halk öğrenebilsin diye babasının pek çok şiirini bu dile aktardı. :: Hausaca
+Süleyman Çelebi'nin رحمة الله عليه Mevlid'inin vezni; Rûmî'nin رحمة الله عليه Mesnevî'siyle aynıdır. :: Remel
+Abdulvehab İlhâmî رحمة الله عليه bu yılda idam edildi. :: h. 1236 (m. 1821)
+Hâkânî Mehmed Bey رحمة الله عليه bu yılda vefat etti. :: h. 1015 (m. 1606)
+Kırk gün duadan sonra bir pınarın açıldığı söylenen kayaya Haziran'da yapılan Bosna ziyareti. :: Ajvatovica
+Hâfız Osman رحمة الله عليه hattı, başkaları yanında bu üstattan da öğrendi. :: Suyolcuzâde Mustafa Eyyûbî رحمة الله عليه
+Kalbi Allah'ın kurduğu bir şehre benzeten şiirin sahibi Hacı Bayram Velî رحمة الله عليه bu şehirde medfundur. :: Ankara
+Attâr'ın رحمة الله عليه "Mantıku't-Tayr"ında kuşlar bu padişahı aramaya çıkar. :: Sîmurg
+Rûmî'nin رحمة الله عليه Mesnevî'si bu kadar ciltten oluşur. :: 6
+Rûmî'nin رحمة الله عليه Mesnevî'sini bu mürid yazıya geçirdi. :: Hüsâmeddin Çelebi رحمة الله عليه
+Câmî'nin رحمة الله عليه Sa'dî'nin Gülistan'ını örnek alan mensur eseri. :: Bahâristan
+Nevâî'nin رحمة الله عليه, şiir için Türkçenin Farsça kadar zengin olduğunu savunan eseri. :: Muhâkemetü'l-Lugateyn
+Nevâî'nin رحمة الله عليه, Câmî'nin رحمة الله عليه Nefehât'ına dayanan evliya menkıbeleri kitabı. :: Nesâyimü'l-Mahabbe
+Ahmed Yesevî'nin رحمة الله عليه Türkistan'daki halifesi, o da hikmet şairi. :: Hakîm Ata (Süleyman Bakırgânî) رحمة الله عليه
+Attâr'ın رحمة الله عليه evliyanın hayatını anlatan mensur eseri. :: Tezkiretü'l-Evliyâ
+Sa'dî'nin رحمة الله عليه "Gülistan"ı bu yılda tamamlandı. :: h. 656 (m. 1258)
+Emîr Hüsrev'e رحمة الله عليه "Hindistan'ın papağanı" anlamında bu unvan verildi. :: Tûtî-i Hind
+Hafîz Calandharî رحمة الله عليه bunun da sözlerini yazdı. :: Pakistan'ın millî marşı
+Şair Bîdem Şah Vârisî رحمة الله عليه, Dewa Şerif'teki bu sûfînin müridiydi. :: Hacı Vâris Ali Şah رحمة الله عليه
+Şeyh Abdülhak Muhaddis-i Dihlevî رحمة الله عليه bu yılda vefat etti. :: h. 1052 (m. 1642)
+"Şah jo Risalo"nun her biri bir ezginin adını taşıyan bölümlerine bu ad verilir. :: Sur
+İmam Ahmed Rıza Han رحمة الله عليه bu yılda doğdu. :: h. 1272 (m. 1856)
+Pîr Mehr Ali Şah رحمة الله عليه, Ecmerli Hâce Muînüddin'in رحمة الله عليه yolu olan bu tarikatın şeyhiydi. :: Çiştiyye
+Sekaten sırasında çalınan Yogyakarta'nın iki kutsal gamelan takımı. :: Kyai Gunturmadu ve Kyai Nogowilogo
+Pesantrenlerde dinî şiirler için kullanılan, Arap harfleriyle yazılmış Cava dili. :: Pegon
+Geleneğe göre dokuz velinin İslam'ı öğretmek için kullandığı Cava ezgili nazım şekli. :: Macapat
+Rebîülevvel ayının, Mevlid-i Şerif anlamındaki Arapça kelimeden gelen Cava dilindeki adı. :: Mulud
+h. 1043 (m. 1633) yılında hicri ayları Cava takvimine katan Mataram sultanı. :: Sultan Agung رحمة الله عليه
+Simtu'd-Dürer'in müellifi Habib Ali el-Habeşî'nin رحمة الله عليه yıllık hevl (anma) meclisi bu Cava şehrinde yapılır. :: Surakarta (Solo)
+Solo'ya yerleşip oradaki Riyâz Camii'ni kuran, Habib Ali el-Habeşî'nin رحمة الله عليه oğlu. :: Habib Alevî b. Ali el-Habeşî رحمة الله عليه

@@ -4,7 +4,7 @@ import { APP_NAME, APP_NAME_AR } from '../lib/edition'
 import type { Lang } from '../lib/types'
 
 /**
- * Two in-page pop-ups, in English, Arabic and Urdu:
+ * Two in-page pop-ups, in English, Arabic, Urdu and Turkish:
  * study tips (shown once to first-time visitors, after the Terms pop-up) and the rules of the game
  * (from the Rules button at the top of the title screen).
  */
@@ -239,13 +239,89 @@ const RULES_AR: Section[] = [
   },
 ]
 
+const TIPS_TR: typeof TIPS = {
+  title: 'Birlikte, eğlenerek öğrenin',
+  intro: `${APP_NAME} bir ders halkası, bir sınıf ya da bir aile için çok uygundur. Birlikte tekrar etmek için şöyle kullanın.`,
+  sections: [
+    {
+      title: 'Soruları hocanızdan alın',
+      items: [
+        'Hocanızdan ya da öğretmeninizden sınıfınız için soru dosyasını isteyin. E-posta, WhatsApp ya da ders sayfasıyla paylaşılabilen tek bir küçük dosyadır.',
+        'Başlangıç ekranında Soru dosyaları\'na, sonra Dosya aç\'a basıp dosyayı seçin. Oyunu kurarken konuları en üstte görünür.',
+        'Hocanız aynı dosyanın daha yeni bir kopyasını gönderirse aynı şekilde açın; eskisinin yerini alır.',
+        'Hocalar ve anne babalar: Soru dosyaları\'na, sonra Dosya yap\'a basın. Soruları doğrudan bir tablodan yapıştırabilirsiniz.',
+      ],
+    },
+    {
+      title: 'Eğlenceli (ve akılda kalıcı) yapın',
+      items: [
+        'Küçük takımlar hâlinde oynayın ve sırayla cevap verin; en küçükler dahil herkes söz alsın.',
+        'Her cevaptan sonra biri cevabı kendi sözleriyle açıklasın. Açıklamak, hatırlamanın en iyi yoludur.',
+        'Isınmak için 100 ve 200\'lük karelerle başlayın. 500\'lükleri grup iyice ısındığında açın.',
+        'Grubun bilemediği soruları not edin ve bir dahaki sefere tekrar oynayın.',
+        'Bir konuyu öğrenirken süreyi kapatın, sınava hazırlanırken açın.',
+        'Her üye Kategori oluşturucu\'da bir ders hakkında beş soru yazsın. İyi soru yazmak da tekrardır.',
+        'Oturumları kısa tutun: bir tahta, sonra mola.',
+        'Fıkıh soruları için kurulumda mezhebinizi seçin. Bir şey açık değilse ehil bir hocaya sorun.',
+        'Puanlar sadece eğlence için. Oyunu nazik ve saygılı tutun, yanlış görünen bir soruyu hocanıza bildirin.',
+      ],
+    },
+  ],
+}
+
+const RULES_TR: Section[] = [
+  {
+    title: 'Tahta',
+    items: [
+      'En fazla 6 kategori ve 2 ile 4 arası takım seçin. Her kategoride 100\'den (ısınma) 500\'e (uzman) beş kare vardır; zor kareler daha değerlidir.',
+      'Sunucu kurulumda genel zorluğu seçer: Kolay, Dengeli, Standart veya Zor. Karelerdeki puanlar aynı kalır; yalnızca arkalarındaki soruların zorluğu değişir.',
+      'Takımlar sırayla bir kare seçer.',
+      'Geri dönüş açıksa sıradaki kareyi son sıradaki takım seçer.',
+    ],
+  },
+  {
+    title: 'Cevap verme',
+    items: [
+      'Sunucu soruyu okur. Cevabın soru biçiminde olması gerekmez; Türkçe, Arapça ya da İngilizce olabilir.',
+      'Doğru cevap: takım karenin puanını kazanır.',
+      'Yanlış cevap: “Yanlış cevaplarda puan düş” açıksa takım karenin puanını kaybeder. Diğer takımlar yine deneyebilir.',
+      'Kimse bilemezse sunucu cevabı gösterir ve kimse puan almaz.',
+    ],
+  },
+  {
+    title: 'Özel kareler',
+    items: [
+      'Altın kare: çift puan.',
+      'Çalma: doğru cevap veren takım puanları başka bir takımdan alır.',
+      'Seyirci: kareyi seçen takım adına seyircilerden biri cevap verir.',
+      'Seri bonusu: arka arkaya üç doğru cevap takıma 100 ek puan kazandırır.',
+    ],
+  },
+  {
+    title: 'Tahtadan sonra',
+    items: [
+      'Şimşek turu: 60 saniyelik hızlı sorular. Her doğru cevap 100 puan, puan düşülmez.',
+      'Final sorusu: her takım cevabını gizlice yazar. Doğru bilen her takıma 500 puan.',
+    ],
+  },
+  {
+    title: 'Kazanma',
+    items: [
+      'Sonunda en çok puanı olan takım kazanır.',
+      'Takımlar zirvede berabereyse sunucu eşitlik bozma oynatabilir: yalnızca berabere takımlara her seferinde bir soru, ilk doğru cevap 100 puan kazanır. Yanlış cevap bir şey kaybettirmez. Sorular biterse takımlar birinciliği paylaşır.',
+      'Sunucunun kararı kesindir. Sunucu bir puanı elle düzeltebilir, örneğin bir karar değiştirildikten sonra. Kazanılan ve kaybedilen her puan oyun kaydındadır, böylece bir itiraz turun sonunda kontrol edilebilir.',
+    ],
+  },
+]
+
 const WORDS = {
   en: { close: 'Close', openFiles: 'Open question files', gotIt: 'Got it, let’s play', howTo: 'How to play', studyTips: 'Study group tips', buzzers: 'Buzzers', buzzQ: 'Using a buzzer box or the Raspberry Pi?', buzzLink: 'Open the setup guide with pictures', buzzPrint: '(it prints too).' },
   ar: { close: 'إغلاق', openFiles: 'افتح ملفات الأسئلة', gotIt: 'فهمت، لنلعب', howTo: 'طريقة اللعب', studyTips: 'نصائح لحلقة الدراسة', buzzers: 'الأجراس', buzzQ: 'تستخدم صندوق الأجراس أو جهاز راسبيري باي؟', buzzLink: 'افتح دليل التركيب المصوّر (بالإنجليزية)', buzzPrint: '(ويمكن طباعته).' },
   ur: { close: 'بند کریں', openFiles: 'سوالات کی فائلیں کھولیں', gotIt: 'سمجھ گئے، کھیلتے ہیں', howTo: 'کھیلنے کا طریقہ', studyTips: 'مطالعہ کے حلقے کے لیے مشورے', buzzers: 'بزر', buzzQ: 'بزر باکس یا راسبیری پائی استعمال کر رہے ہیں؟', buzzLink: 'تصویروں والی ترتیب کی گائیڈ کھولیں (انگریزی میں)', buzzPrint: '(اسے پرنٹ بھی کیا جا سکتا ہے)۔' },
+  tr: { close: 'Kapat', openFiles: 'Soru dosyalarını aç', gotIt: 'Anladım, oynayalım', howTo: 'Nasıl oynanır', studyTips: 'Ders halkası ipuçları', buzzers: 'Butonlar', buzzQ: 'Buton kutusu ya da Raspberry Pi mi kullanıyorsunuz?', buzzLink: 'Resimli kurulum rehberini açın (İngilizce)', buzzPrint: '(yazdırılabilir).' },
 }
-const pick = (lang?: Lang): Lang => (lang === 'ur' || lang === 'ar' ? lang : 'en')
-const rtl = (lang?: Lang) => pick(lang) !== 'en'
+const pick = (lang?: Lang): Lang => (lang === 'ur' || lang === 'ar' || lang === 'tr' ? lang : 'en')
+const rtl = (lang?: Lang) => pick(lang) === 'ar' || pick(lang) === 'ur'
 
 function Sections({ list }: { list: Section[] }) {
   return (
@@ -285,7 +361,7 @@ function GuideDialog({ id, title, children, actions, onClose, lang }: { id: stri
 
 /** First-visit tips for studying together. Closing it in any way counts as seen. */
 export function TipsDialog({ onClose, onOpenFiles, lang }: { onClose: () => void; onOpenFiles: () => void; lang?: Lang }) {
-  const tips = { en: TIPS, ar: TIPS_AR, ur: TIPS_UR }[pick(lang)]
+  const tips = { en: TIPS, ar: TIPS_AR, ur: TIPS_UR, tr: TIPS_TR }[pick(lang)]
   const w = WORDS[pick(lang)]
   return (
     <GuideDialog
@@ -330,7 +406,7 @@ export function RulesDialog({ onClose, onTips, lang }: { onClose: () => void; on
         </>
       }
     >
-      <Sections list={{ en: RULES, ar: RULES_AR, ur: RULES_UR }[pick(lang)]} />
+      <Sections list={{ en: RULES, ar: RULES_AR, ur: RULES_UR, tr: RULES_TR }[pick(lang)]} />
       <section>
         <h2>{w.buzzers}</h2>
         <p>

@@ -86,6 +86,36 @@ export const ISLAMIC_THEME_LOCAL: Partial<Record<ThemeId, [string, string, strin
   mawlid: ['الاثنين: ورود ونور وذهب', 'مولدِ مبارک', 'پیر: گلاب، نور اور سونا'],
 }
 
+/** Turkish theme names and blurbs on Munaafasatul Ilm: [name, blurb]. */
+export const ISLAMIC_THEME_TR: Partial<Record<ThemeId, [string, string]>> = {
+  amethyst: ['Kurtuba Geceleri', 'Mor, altın yıldızlar ve rozetler'],
+  emerald: ['Zümrüt Mihrap', 'Kemerler, kandiller ve pirinç'],
+  neon: ['İznik Çinileri', 'Kobalt, turkuaz ve laleler'],
+  onyx: ['Tezhip', 'Siyah ve altın yazma sanatı'],
+  rivals: ['Semerkant', 'Kırmızı ve mavi çini işi'],
+  ember: ['Osmanlı Lalesi', 'Kırmızı, laleler ve karanfiller'],
+  rawdah: ['Ravza', 'Yapraklar, çiçekler ve asmalar'],
+  fajr: ['Sabah', 'İlk ışık: çivit, gül ve şeftali'],
+  duha: ['Kuşluk', 'Turkuaz üstünde sabah güneşi'],
+  zuhr: ['Öğle', 'Tam öğle: gök mavisi ve beyaz altın'],
+  asr: ['İkindi', 'İkindinin kehribarı ve altını'],
+  maghrib: ['Akşam', 'Gün batımı kızılından alacakaranlık morluğuna'],
+  isha: ['Yatsı', 'Gece mavisi, hilal ve yıldızlar'],
+  qiyam: ['Kıyâmü\'l-leyl', 'Teheccüd: derin gece ve bir kandil'],
+  mughal: ['Bâbürlü Mermeri', 'Hint alt kıtası: kumtaşı, mermer ve kakma çiçekler'],
+  sahel: ['Sahel Çamur Bezi', 'Batı Afrika: toprak, aşı boyası ve bogolan desenleri'],
+  swahili: ['Svahili Kıyısı', 'Doğu Afrika: oymalı kapılar, pirinç ve okyanus'],
+  nusantara: ['Nusantara Songketi', 'Güneydoğu Asya: bordo ve altın dokuma'],
+  zellige: ['Fas Zellicesi', 'Kuzey Afrika: yeşil, beyaz ve mavi çini işi'],
+  suzani: ['Buhara Suzanisi', 'Orta Asya: işlemeli kırmızı madalyonlar'],
+  bosnia: ['Boşnak Kilimi', 'Balkanlar: kırmızı, siyah ve beyaz dokuma baklavalar'],
+  tatar: ['Tatar İşlemesi', 'İdil: yeşil kadife üstüne ipek ve altın çiçekler'],
+  kubachi: ['Kubaçi Gümüşü', 'Kafkasya: oymalı gümüş ve siyah savat'],
+  hui: ['Hui Laki', 'Çin: kırmızı lake, altın bulutlar ve nilüfer'],
+  jumuah: ['Mü\'minlerin Bayramı', 'Cuma: fenerler, inci ve altın'],
+  mawlid: ['Mevlid-i Şerif', 'Pazartesi: güller, nur ve altın'],
+}
+
 // ---------- shapes ----------
 
 /** A pointed leaf from (0,0) to (len,0). */

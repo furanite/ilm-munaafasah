@@ -1,0 +1,131 @@
+# Turkish for isl-school-hanbali.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Hanbelî Mezhebi
+## 100
+Hanbelî mezhebinin adını aldığı imam. :: İmam Ahmed b. Hanbel رحمة الله عليه
+İmam Ahmed رحمة الله عليه bu şehirde doğdu, yaşadı ve vefat etti. :: Bağdat
+İmam Ahmed'in رحمة الله عليه sahâbîlere göre düzenlenmiş büyük hadis külliyatı. :: el-Müsned
+İmam Ahmed رحمة الله عليه başka bir mezhebin kurucusu olan bu imamdan fıkıh okudu. :: İmam Şâfiî رحمة الله عليه
+İmam Ahmed رحمة الله عليه mihne sırasında bu mesele konusunda sebat gösterdi. :: Kur'ân'ın mahlûk olup olmadığı (o, mahlûk olmayan kelâmullah dedi)
+el-Muğnî adlı büyük eseri yazan Hanbelî âlim. :: İbn Kudâme el-Makdisî رحمة الله عليه
+Fıkıhta Hanbelî olan, Kādiriyye yolunun kurucusu, Bağdat'ın büyük velîsi. :: Şeyh Abdülkādir-i Geylânî رحمة الله عليه
+Hanbelî mezhebinde bu eti yemek abdesti bozar. :: Deve eti
+Hanbelî mezhebinde abdestte ağza ve burna su vermenin hükmü. :: Farz
+Hanbelî mezhebinde kunut yalnızca bu namazda okunur. :: Vitir
+Hanbelî mezhebinde abdestte kulaklarla birlikte bu uzvun tamamının meshedilmesi gerekir. :: Başın tamamı
+Hanbelî mezhebinde abdestin başında "Bismillah" demenin hükmü; unutulursa düşer. :: Vâcib
+Mihnede sebat gösteren İmam Ahmed'e رحمة الله عليه bu topluluğun imamı denir. :: Ehl-i Sünnet
+Hanbelî mezhebinde namazda okunan teşehhüd, bu sahâbînin öğrettiği teşehhüddür. :: Hz. Abdullah b. Mes'ûd ﵁
+Hanbelî olan Şeyh Abdülkādir-i Geylânî رحمة الله عليه bu şehirde medfundur. :: Bağdat
+Hanbelî mezhebinde abdestin farzlarının sayısı. :: 6
+Hanbelî mezhebinde sesli okunan namazlarda Fâtiha'dan sonra "Âmîn" böyle söylenir. :: Sesli olarak
+Hanbelî mezhebinde teravih namazının rekât sayısı. :: 20
+Hanbelî mezhebinde vitir namazı en az bu kadar rekât olabilir. :: 1
+İmam Ahmed'in رحمة الله عليه zâhidlerin sözlerini ve hallerini anlatan kitabı. :: Kitâbü'z-Zühd
+İmam Ahmed'in رحمة الله عليه sahâbenin (رِضْوَانُ اللَّهِ عَلَيْهِمْ) faziletleri hakkındaki kitabı. :: Fezâilü's-Sahâbe
+Kur'ân'ın mahlûk olduğu meselesinde mihneyi başlatan Abbâsî halifesi. :: Me'mûn
+## 200
+İmam Ahmed رحمة الله عليه bu yılda doğdu. :: h. 164 (m. 780)
+İmam Ahmed رحمة الله عليه bu yılda vefat etti. :: h. 241 (m. 855)
+Müsned'i rivayet eden ve ona ilaveler yapan İmam Ahmed'in رحمة الله عليه oğlu. :: Abdullah b. Ahmed رحمة الله عليه
+Babasının cevaplarını (mesâil) rivayet eden, kadılık yapmış olan İmam Ahmed'in رحمة الله عليه diğer oğlu. :: Sâlih b. Ahmed رحمة الله عليه
+İmam Ahmed'in رحمة الله عليه mihnede kırbaçlandığı dönemin Abbâsî halifesi. :: Mu'tasım
+el-Muğnî'nin şerh ettiği, Hanbelî fıkhının ilk muhtasar kitabı. :: Muhtasarü'l-Hırakī
+İbn Kudâme'nin رحمة الله عليه yeni başlayanlar için yazdığı kısa Hanbelî kitabı. :: Umdetü'l-Fıkh
+Hanbelî mezhebinde birine dokunmak, bu varsa abdesti bozar. :: Şehvet
+Hanbelî mezhebinde hacamat oruca bunu yapar. :: Bozar (iki taraf için de)
+Hanbelî mezhebinde farz orucun niyeti bu zamanda yapılır. :: Her gece, fecirden önce
+Hanbelî mezhebinde namazda kıyamda eller buraya konur. :: Göbeğin altına
+İmam Ahmed رحمة الله عليه bu Arap kabilesindendi. :: Benî Şeybân
+Hanbelî âlim Abdülganî el-Makdisî رحمة الله عليه ahkâm hadislerine dair bu kitabı yazdı. :: Umdetü'l-Ahkâm
+Hanbelî mezhebinde namazda eller iftitah tekbirinde, rükûdan önce ve bu anda kaldırılır. :: Rükûdan kalkarken
+Hanbelî mezhebinde Kurban Bayramı'nda kurban kesmenin (udhiyye) hükmü. :: Sünnet-i müekkede
+Hanbelî mezhebinde fıtır sadakası bayramdan bu kadar önce verilebilir. :: Bir veya iki gün
+Hanbelî mezhebinde oruçluyken unutarak yiyen kişinin durumu. :: Orucu geçerlidir
+Hanbelî mezhebinde namazların kısaltılması için yolculuğun bu mesafeye ulaşması gerekir. :: On altı fersah (dört berîd)
+Hanbelî mezhebinde abdestte başın yerine, çene altından dolanmış olarak bunun üzerine meshetmek caizdir. :: Sarık (imâme)
+Sahîh'in müellifi olup İmam Ahmed'den رحمة الله عليه hadis dinleyen büyük muhaddis. :: İmam Buhârî رحمة الله عليه
+Hanbelî mezhebinde imama uyan kişinin Fâtiha okumasının hükmü. :: Farz değildir (imamın kıraati onun yerine geçer)
+Şeyh Abdülkādir-i Geylânî'nin رحمة الله عليه Bağdat'taki medresesinde yaptığı sohbetlerin derlemesi. :: el-Fethu'r-Rabbânî
+İbn Kudâme رحمة الله عليه ve kardeşi, h. 583 (m. 1187) yılında Kudüs'ü fetheden seferde bu sultanın ordusundaydı. :: Selâhaddîn-i Eyyûbî رحمة الله عليه
+Hanbelî mezhebinde nikâh akdi için gelin tarafında bu kişi gerekir. :: Velî
+## 300
+Hanbelî kitabı Zâdü'l-Müstakni'i yazan âlim. :: Haccâvî رحمة الله عليه
+Hanbelî âlim Buhûtî'nin رحمة الله عليه Zâdü'l-Müstakni' üzerine yazdığı şerh. :: er-Ravzü'l-Mürbi'
+Hanbelî âlim Buhûtî'nin رحمة الله عليه el-İknâ' üzerine yazdığı büyük şerh. :: Keşşâfü'l-Kınâ'
+Saydü'l-Hâtır ve Def'u Şübehi't-Teşbîh'i yazan, vaiz ve tarihçi Bağdatlı Hanbelî âlim. :: İbnü'l-Cevzî رحمة الله عليه
+Mâverdî رحمة الله عليه gibi el-Ahkâmü's-Sultâniyye adlı eseri yazan Hanbelî kadı. :: Kadı Ebû Ya'lâ el-Ferrâ رحمة الله عليه
+Hanbelî mezhebinde birinci rekâtta, açılış duasından sonra getirilen bayram tekbirlerinin sayısı. :: 6
+Hanbelî mezhebinde ikinci rekâttaki ilave bayram tekbirlerinin sayısı. :: 5
+Hanbelî mezhebinde vitir kunutu bu anda okunur. :: Rükûdan kalktıktan sonra
+Hanbelî mezhebinde bu miktardan az olan su, değişme olmasa bile içine necaset düşünce necis olur. :: İki kulle
+Hanbelî mezhebinde köpeğin veya domuzun dokunduğu şey, biri toprakla olmak üzere bu kadar defa yıkanır. :: 7
+Hanbelî mezhebinde cuma namazı için o yerde oturan en az bu kadar erkek gerekir. :: 40
+Hanbelî mezhebinde yolculuk ve yağmurun yanında bu sebeple de iki namaz cem edilebilir. :: Hastalık (her namazı vaktinde kılmayı zorlaştıran)
+Hanbelî mezhebinde hayzın en uzun süresi. :: 15 gün
+Hanbelî mezhebinde hayzın en kısa süresi. :: Bir gün bir gece
+Hanbelî mezhebinde yolculukta namazı kısaltmanın hükmü. :: Tam kılmaktan daha faziletlidir (sünnet)
+Hanbelî mezhebinde teverrük yalnızca bu oturuşta yapılır. :: İki teşehhüdü olan namazın son teşehhüdünde
+İbn Kudâme'nin رحمة الله عليه tövbe edenlerin kıssalarını anlatan kitabı. :: Kitâbü't-Tevvâbîn
+İbnü'l-Cevzî'nin رحمة الله عليه Hilyetü'l-Evliyâ'yı özetleyen, sâlihlerin hayatlarını anlatan kitabı. :: Sıfatü's-Safve
+Büyük fikir defterine el-Fünûn adı verilen Bağdatlı Hanbelî âlim. :: İbn Akīl رحمة الله عليه
+Zâdü'l-Müstakni', İbn Kudâme'nin رحمة الله عليه bu kitabının özetidir. :: el-Mukni'
+Tağlibî'nin رحمة الله عليه Delîlü't-Tâlib üzerine yazdığı şerh. :: Neylü'l-Meârib
+İmam Ahmed رحمة الله عليه San'a'nın bu âliminden hadis dinlemek için Yemen'e yolculuk etti. :: Abdürrezzâk es-San'ânî رحمة الله عليه
+Şeyh Abdülkādir-i Geylânî'nin رحمة الله عليه "hak yolunun talipleri için" yazdığı vaaz ve irşad kitabı. :: el-Gunye
+İmam Ahmed رحمة الله عليه ile Yemen'e yolculuk eden ve râvileri değerlendirmesiyle meşhur olan muhaddis. :: Yahyâ b. Maîn رحمة الله عليه
+## 400
+Hanbelî mezhebinde ağza ve burna su vermek bu diğer yıkanmada da farzdır. :: Gusül
+Hanbelî mezhebinde kadının mubah kullanım için taktığı altın takıların zekât açısından hükmü. :: Zekât gerekmez
+Hanbelî mezhebinde fıtır sadakası bu şekilde verilir. :: Yiyecek olarak (hurma, arpa, buğday, kuru üzüm veya kurutulmuş yoğurt)
+Hanbelî mezhebinde vitrin en fazla rekât sayısı. :: 11
+Hanbelî âlim Merdâvî'nin رحمة الله عليه her meselede en kuvvetli görüşü gösteren kitabı. :: el-İnsâf
+Zâdü'l-Müstakni'i de yazan, Hanbelî kitabı el-İknâ'ın müellifi. :: Haccâvî رحمة الله عليه
+Hanbelî kitabı Müntehe'l-İrâdât'ı yazan âlim. :: İbnü'n-Neccâr el-Fütûhî رحمة الله عليه
+Sonraki dönem Hanbelî mezhebi fetvada bu iki kitaba birlikte dayanır. :: el-İknâ' ve el-Müntehâ
+İbn Kudâme'nin رحمة الله عليه Umdetü'l-Fıkh ile el-Kâfî arasında yer alan orta seviyedeki Hanbelî kitabı. :: el-Mukni'
+Hanbelî âlim Mer'î el-Kermî'nin رحمة الله عليه öğrenciler için yazdığı kısa kitap. :: Delîlü't-Tâlib
+Hanbelî mezhebinde develerin barındığı yerlerde namaz kılmanın hükmü. :: Sahih değildir
+Hanbelî mezhebinde kanamanın hayız sayılabildiği en küçük yaş. :: 9 yaş
+Hanbelî mezhebinde kanamanın artık hayız sayılmadığı yaş. :: 50 yaş
+Hanbelî âlim İbn Kudâme'nin رحمة الله عليه usûl-i fıkha dair kitabı. :: Ravzatü'n-Nâzır
+Hanbelî mezhebinde Ramazan gününde cinsî münasebet bu durumda bile keffâret gerektirir. :: Unutarak yapıldığında
+Hanbelî mezhebinde muteber görüşe göre cuma namazı en erken bu vakitte kılınabilir. :: Bayram namazı vaktinde (öğleden önce)
+Sonraki Hanbelî kitaplarında tek başına "eş-Şeyh" denince bu âlim kastedilir. :: İbn Kudâme رحمة الله عليه
+Hanbelî kitaplarında tek başına "el-Kādî" denince bu âlim kastedilir. :: Ebû Ya'lâ el-Ferrâ رحمة الله عليه
+İbnü'l-Cevzî'nin رحمة الله عليه zeki ve hazırcevap insanların hikâyelerini anlatan kitabı. :: Ahbârü'l-Ezkiyâ
+İbnü'l-Cevzî'nin رحمة الله عليه dünya ve insanlarının tarihini yıl yıl anlatan büyük eseri. :: el-Muntazam
+Şeyh Abdülkādir-i Geylânî'nin رحمة الله عليه bâtınî yola dair yetmiş sekiz sohbetten oluşan kitabı. :: Fütûhu'l-Gayb
+İbn Kudâme'nin رحمة الله عليه el-Muğnî'sinin şerh ettiği Muhtasarü'l-Hırakī'nin müellifi. :: Ebü'l-Kāsım el-Hırakī رحمة الله عليه
+Hanbelî mezhebinde unutulduğunda sehiv secdesiyle telafi edilen namaz fiillerine verilen ad. :: Vâcibât (vâcibler)
+Hanbelî mezhebinde intikal tekbirleri ve ilk teşehhüd gibi namazın vâciblerinin sayısı. :: 8
+Kāsiyûn Dağı üzerinde, İbn Kudâme'nin رحمة الله عليه ailesinin kurduğu Şam semti. :: Sâlihiyye
+İbn Kudâme رحمة الله عليه, ailesi Şam'a göçmeden önce Nablus yakınlarındaki bu köyde doğdu. :: Cemmâîl
+İmam Ahmed'in رحمة الله عليه Bağdat'ta yaklaşık dört yıl ders aldığı ilk büyük hadis hocası. :: Hüşeym b. Beşîr رحمة الله عليه
+## 500
+Hanbelî kitaplarında "el-mezheb" genellikle bunu ifade eder. :: Sonraki dönem mezhebin muteber görüşü
+Hanbelî kitaplarında "er-rivâyetân" bunu ifade eder. :: Bir meselede İmam Ahmed'den رحمة الله عليه gelen iki rivayet
+İbn Ebî Ya'lâ'nın رحمة الله عليه Hanbelî âlimlerin tabakalarına dair kitabı. :: Tabakātü'l-Hanâbile
+İbn Ebû Ömer'in رحمة الله عليه el-İnsâf ile birlikte basılan el-Mukni' şerhi. :: eş-Şerhu'l-Kebîr
+İbn Kudâme'nin رحمة الله عليه el-Kâfî adlı kitabı, dört fıkıh kitabı arasında bu seviyededir. :: Üçüncü (el-Mukni'in üstünde, el-Muğnî'nin altında)
+Hanbelî âlim Buhûtî رحمة الله عليه bu diyardandı. :: Mısır
+Merdâvî'nin رحمة الله عليه el-İnsâf'ı, İbn Kudâme'nin رحمة الله عليه bu kitabının şerhidir. :: el-Mukni'
+Buhûtî'nin رحمة الله عليه Müntehe'l-İrâdât şerhinin adı. :: Dekāiku Üli'n-Nühâ
+Mer'î el-Kermî'nin رحمة الله عليه el-İknâ' ile el-Müntehâ'yı birleştiren Hanbelî kitabı. :: Gāyetü'l-Müntehâ
+Çok kısa Hanbelî metni Ahsarü'l-Muhtasarât'ı yazan Şamlı âlim. :: İbn Belbân رحمة الله عليه
+İmamların ittifak ve ihtilaf ettiği meselelere dair kitap yazan Abbâsîlerin Hanbelî veziri. :: İbn Hübeyre رحمة الله عليه
+Hanbelî âlim Ebü'l-Hattâb el-Kelvezânî'nin رحمة الله عليه yazdığı fıkıh kitabı. :: el-Hidâye
+Hanbelî kadı Ebû Ya'lâ'nın رحمة الله عليه usûl-i fıkha dair kitabı. :: el-Udde
+İbnü'n-Neccâr'ın رحمة الله عليه Müntehe'l-İrâdât'ı, el-Mukni' ile Merdâvî'nin رحمة الله عليه bu kitabını birleştirir. :: et-Tenkīh
+Hanbelî âlim İbn Ebû Ömer رحمة الله عليه, bu büyük Hanbelî âlimin yeğeniydi. :: İbn Kudâme رحمة الله عليه
+İmam Ahmed'in رحمة الله عليه oğlu Sâlih b. Ahmed رحمة الله عليه bu şehirde kadılık yaptı. :: İsfahan
+Hanbelî kitabı el-Muğnî, Hırakī'nin kitabını şerh eder ve onu bunların görüşleriyle karşılaştırır. :: Diğer mezhepler ve selef âlimleri
+Ebü'l-Hattâb el-Kelvezânî'nin رحمة الله عليه usûl-i fıkha dair kitabı. :: et-Temhîd
+Merdâvî'nin رحمة الله عليه et-Tahbîr'i, bu konudaki kendi kısa metninin şerhidir. :: Usûl-i fıkıh (et-Tahrîr)
+İbnü'l-Lahhâm'ın رحمة الله عليه usûl-i fıkha dair kısa Hanbelî kitabı. :: el-Muhtasar fî Usûli'l-Fıkh
+İbnü'l-Lahhâm'ın رحمة الله عليه Hanbelî mezhebindeki fıkıh kaidelerine dair kitabı. :: el-Kavâid ve'l-Fevâidü'l-Usûliyye
+Hanbelî âlim İbnü'n-Neccâr el-Fütûhî'nin رحمة الله عليه şerhiyle birlikte yazdığı usûl-i fıkıh kitabı. :: Şerhu'l-Kevkebi'l-Münîr
+Hanbelî mezhebinde imama uyanın sessiz namazlarda Fâtiha okuyup okumayacağına dair "iki rivayet" böyle sonuçlandırılır. :: Müstehabdır, farz değildir
+Hanbelî âlim Abdülganî el-Makdisî'nin رحمة الله عليه Kütüb-i Sitte râvilerine dair kitabı. :: el-Kemâl fî Esmâi'r-Ricâl
+Ruhaybânî'nin رحمة الله عليه Gāyetü'l-Müntehâ üzerine yazdığı şerh. :: Metâlibü Üli'n-Nühâ
+Hallâl'ın رحمة الله عليه "Gulâmü'l-Hallâl" diye tanınan Hanbelî talebesi. :: Abdülazîz b. Ca'fer رحمة الله عليه
+Tehzîbü'l-Ecvibe'yi yazan, Kadı Ebû Ya'lâ'nın رحمة الله عليه hocası. :: İbn Hâmid رحمة الله عليه
