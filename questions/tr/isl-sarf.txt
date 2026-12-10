@@ -1,0 +1,142 @@
+# Turkish for isl-sarf.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Sarf
+## 100
+Arapça kelimelerin yapılarını ve nasıl değiştiklerini inceleyen ilim. :: Sarf (Tasrîf)
+Diğer kelimeleri tartmak için kullanılan üç harfli kalıp kelime. :: Fe'ale (ف ع ل)
+Kökün birinci harfi kalıbın bu harfine denk gelir. :: Fe (ف)
+Kökün ikinci harfi bu harfe denk gelir. :: Ayın (ع)
+Kökün üçüncü harfi bu harfe denk gelir. :: Lam (ل)
+Geçmiş zaman fiiline bu ad verilir. :: Fiil-i mâzî
+Şimdiki/geniş zaman fiiline bu ad verilir. :: Fiil-i muzâri'
+Emir fiiline bu ad verilir. :: Fiil-i emr
+"Ketebe" "yazdı" demektir. Muzâri'i budur. :: Yektübü
+"Ketebe"nin "yazan" anlamındaki failî. :: Kâtib
+"Ketebe"den, "yazılmış" anlamındaki kelime. :: Mektûb
+"Ketebe"nin masdarı. :: Kitâbe (veya ketb)
+Kâtib gibi yapan kişiyi bildiren kalıbın adı. :: İsm-i fâil
+Mektûb gibi işi yapılanı bildiren kalıbın adı. :: İsm-i mef'ûl
+Fiil isminin (masdarın) adı. :: Masdar
+Kökü üç harfli olan kelimeye bu ad verilir. :: Sülâsî
+Kökü dört harfli olan kelimeye bu ad verilir. :: Rubâî
+Kökünde illet harfi (elif, vav, ye) bulunmayan kelimeye bu ad verilir. :: Sahîh
+Kökünde illet harfi bulunan kelimeye bu ad verilir. :: Mu'tel
+"Mekteb" (büro, masa) gibi bir işin yapıldığı yeri bildiren isim. :: İsm-i mekân
+"Fetaha" (açmak) fiilinin muzâri'i. :: Yeftahu
+"Ketebe" fiilinin emri. :: Üktüb
+"Celese" fiilinin emri. :: İclis
+"Mektebe" kelimesinin üç kök harfi. :: K-t-b
+"Mescid" kelimesinin üç kök harfi. :: S-c-d
+Secde yeri olan "mescid" bu tür bir isimdir. :: İsm-i mekân
+"Mescid" kelimesinin kırık çoğulu. :: Mesâcid
+"Kebîr" kelimesinin müennesi. :: Kebîre
+"Âlim" kelimesinin kırık çoğulu. :: Ulemâ
+"Kebîr" kelimesinin ism-i tafdîli. :: Ekber
+"Alleme" fiilinin masdarı. :: Ta'lîm
+"Ekrame" fiilinin masdarı. :: İkrâm
+"İstağfera" fiilinin masdarı. :: İstiğfâr
+"Celese" fiilinin mef'il kalıbındaki mekân ismi. :: Meclis
+"Kureyş" kelimesinin nisbeti (aidiyet sıfatı). :: Kureşî
+"Kâle" fiilinin ism-i fâili. :: Kâil
+"Kâle" fiilinin ism-i mef'ûlü. :: Makūl
+"Mekke" kelimesinin nisbeti (aidiyet sıfatı). :: Mekkî
+## 200
+Tekili bozmadan sonuna -ûne veya -îne eklenen çoğul. :: Cem-i müzekker sâlim (sağlam eril çoğul)
+Sonuna -ât eklenen çoğul. :: Cem-i müennes sâlim (sağlam dişil çoğul)
+Kitâb'dan kütüb gibi kelimenin şeklini değiştiren çoğul. :: Cem-i teksîr (kırık çoğul)
+"Kitâb" kelimesinin tesniyesi. :: Kitâbâni (kitâbeyni)
+"Küteyyib" (küçük kitap) gibi ismin küçültülmüş hâli. :: Tasğîr (küçültme)
+Üç harfli ismin tasğîr kalıbı. :: Fu'ayl
+"Fetâ" gibi uzun elifle biten isim. :: İsm-i maksûr
+"Kādî" gibi esreden sonra ye ile biten isim. :: İsm-i menkūs
+"Sahrâ" gibi elif ve hemze ile biten isim. :: İsm-i memdûd
+"Miftâh" (anahtar) gibi alet isminin kalıbı. :: Mif'âl
+Alet isminin adı. :: İsm-i âlet
+"Ekber" gibi üstünlük isminin kalıbı. :: Ef'al (ism-i tafdîl)
+"Vaade" gibi ilk harfi illetli olan kök. :: Misâl
+"Kâle" gibi orta harfi illetli olan kök. :: Ecvef (içi boş)
+"Remâ" gibi son harfi illetli olan kök. :: Nâkıs (eksik)
+"Vakā" gibi iki illet harfi olan kök. :: Lefîf
+"Ehaze" gibi hemzeli kök. :: Mehmûz
+"Medde" gibi ikinci ve üçüncü harfi aynı olan kök. :: Muzâaf
+"Kütibe" (yazıldı) gibi faili anılmayan fiil. :: Meçhul (edilgen)
+Arapça kalıplardaki zâid harfler bu ifadede toplanır. :: Seeltümûnîhâ
+"Fâtıma" ve "medrese" kelimelerinin sonundaki harf genellikle bunu gösterir. :: Müennesliği (yuvarlak te)
+"Ekber" kelimesinin müennesi. :: Kübrâ
+"Nasara" (yardım etmek) fiilinin ism-i fâili. :: Nâsır
+"Nasara" fiilinin ism-i mef'ûlü. :: Mansûr
+"Müslim" bu fiilin ism-i fâilidir. :: Esleme
+"Hasen" veya "kerîm" gibi kalıcı vasıf bildiren kelimeye bu ad verilir. :: Sıfat-ı müşebbehe
+"Yekūlü" fiilinin aslı. :: Yakvülü
+"Hüseyin" ismi bu ismin tasğîridir. :: Hasan
+"Kitâb" kelimesinin tasğîri. :: Küteyyib
+"Hanîfe" kelimesinin nisbeti ye harfini düşürerek bu olur. :: Hanefî
+## 300
+Mücerred sülâsî fiilin bab sayısı. :: 6
+Birinci bab olan "nasara yensuru"da orta harfin harekeleri. :: Mâzîde üstün, muzâri'de ötre
+"Daraba yadribu" babının orta harf harekeleri. :: Mâzîde üstün, muzâri'de esre
+"Fetaha yeftahu" babının kökünde genellikle bu harflerden biri bulunur. :: Bir boğaz harfi
+"Kerume yekrumu" babı bu tür bir anlamı gösterir. :: Kalıcı bir vasıf
+"Hasibe yahsibu" babının orta harf harekeleri. :: İkisinde de esre
+"Ekrame" gibi zâid harfli "ef'ale" kalıbı. :: IV. kalıp (if'âl bâbı)
+"Alleme" (öğretmek) gibi "fa''ale" kalıbı. :: II. kalıp (tef'îl bâbı)
+"Kātele" (biriyle savaşmak) gibi uzun a'lı "fâ'ale" kalıbı. :: III. kalıp (mufâale bâbı)
+"İstağfera" gibi çoğu zaman istemek anlamı veren "istef'ale" kalıbı. :: X. kalıp (istif'âl bâbı)
+"Tekâtebe" gibi çoğu zaman birlikte yapmak anlamı veren "tefâ'ale" kalıbı. :: VI. kalıp (tefâul bâbı)
+"İnkesera" gibi çoğu zaman edilgen bir sonuç anlamı veren "infe'ale" kalıbı. :: VII. kalıp (infiâl bâbı)
+"İctemea" gibi "ifte'ale" kalıbı. :: VIII. kalıp (iftiâl bâbı)
+"İhmerra" gibi renkler ve kusurlar için kullanılan "if'alle" kalıbı. :: IX. kalıp (if'ilâl bâbı)
+"Tealleme" (öğrenmek) gibi "tefa''ale" kalıbı. :: V. kalıp (tefa''ul bâbı)
+"Kātele" (III. kalıp) fiilinin iki masdarı. :: Mukātele ve kıtâl
+Zâid harfli bablarda ism-i fâil ötreli bu harfle başlar. :: Mim (mü-)
+"Tekelleme" fiilinin masdarı. :: Tekellüm
+"İctemea" fiilinin masdarı. :: İctimâ'
+"İnkesera" fiilinin masdarı. :: İnkisâr
+"Mücâhid" bu fiilin ism-i fâilidir. :: Câhede (III. kalıp)
+"Müteallim" (öğrenen) bu fiilin ism-i fâilidir. :: Tealleme (V. kalıp)
+"Karae" (okumak) fiilinin son kök harfi hemze olduğu için ona bu ad verilir. :: Mehmûzü'l-lâm
+"Kitâb" kelimesinin kırık çoğul kalıbı (kütüb). :: Fu'ûl
+"Racül" kelimesinin kırık çoğul kalıbı (ricâl). :: Fi'âl
+"Remâ" fiilinin ism-i mef'ûlü. :: Mermiyy
+"Racül" kelimesinin tasğîri. :: Rüceyl
+## 400
+Kolaylık için bir illet harfinin başka bir harfe dönüşmesine bu ad verilir. :: İ'lâl
+İki benzer harfi şeddeyle tek harfe katmaya bu ad verilir. :: İdğam
+S-b-r kökünden "ıstabera"da olduğu gibi bir harfi başka bir harfle değiştirmeye bu ad verilir. :: İbdâl
+V-s-l kökünden "ittasala"da vav bu harfe dönüşmüştür. :: Te
+S-b-r kökünden "ıstabera"da VIII. kalıbın te harfi bu harfe dönüşmüştür. :: Kalın tı (ط)
+Z-h-m kökünden "izdehame"de VIII. kalıbın te harfi bu harfe dönüşmüştür. :: Dal
+"Kâle" fiilinin, vavı elife dönüşmeden önceki aslı. :: Kavele
+"Mîzân" (terazi) kelimesinin, vavı yeye dönüşmeden önceki aslı. :: Mivzân
+Vavı düşen "vaade" fiilinin muzâri'i. :: Yaidü
+"Vaade" fiilinin emri. :: İd
+"Vakā" (korumak) fiilinin, vakıf hesiyle tek harf olan emri. :: Kıh
+"Gaffâr" gibi mübalağalı fail kalıbı. :: Fa''âl (mübalağa sîgası)
+"Gafûr" ve "sabûr" kelimelerinin mübalağa kalıbı. :: Fe'ûl
+"Celse" (bir oturuş) gibi bir defalık işi bildiren masdar. :: İsm-i merre
+"Cilse" (oturuş şekli) gibi işin yapılış tarzını bildiren masdar. :: İsm-i hey'e
+"Mev'id" gibi mim ile başlayan masdar. :: Masdar-ı mîmî
+"İnsâniyyet" gibi -iyyet eklenerek yapılan masdar. :: Masdar-ı sınâî
+Çoğulun çoğuluna bu ad verilir. :: Cem'u'l-cem'
+3'ten 10'a kadarki sayılar için kullanılan kırık çoğul kalıplarına bu ad verilir. :: Cem-i kıllet (az sayı çoğulu)
+"Yebîu" fiilinin aslı. :: Yebyiu
+"Müstakīm" kelimesinin aslı. :: Müstakvim
+"Semâ" (gök) kelimesinin sonundaki hemzenin aslında olduğu harf. :: Vav
+"Duâ" kelimesinin sonundaki hemzenin aslında olduğu harf. :: Vav
+## 500
+Cem-i kılletin dört kalıbı. :: Ef'ul, ef'âl, ef'ile, fi'le
+"Mesâcid" ve "mesâbîh" gibi en son çoğul kalıbı. :: Sîga-i müntehe'l-cumû'
+Bu kalıptaki isimler bu çekim özelliğini taşır. :: Gayr-i munsarif (memnû' mine's-sarf)
+İbn Mâlik'in رحمة الله عليه fiil kalıplarına dair meşhur manzumesi. :: Lâmiyyetü'l-Ef'âl
+Ahmed el-Hamelâvî'nin رحمة الله عليه tanınmış modern sarf ders kitabı. :: Şeze'l-Arf fî Fenni's-Sarf
+Osmanlı ve Güney Asya medreselerinde yeni başlayanların okuduğu, "Temel" anlamındaki klasik sarf kitabı. :: el-Binâ ve'l-Esâs (Binâ metni)
+İbnü'l-Hâcib'in رحمة الله عليه sarf kitabı. :: eş-Şâfiye
+"Remâ" fiilinin ism-i fâili. :: Râmin (er-râmî)
+"Şey'â'" kelimesinden geldiği söylenen "eşyâ"da olduğu gibi bir kök harfin yerini değiştirmeye bu ad verilir. :: Kalb-i mekânî
+Arapçanın kaçındığı, iki harekesiz harfin yan yana gelmesinin adı. :: İltikā-i sâkineyn
+"Deâ" (çağırmak) fiilinin ism-i mef'ûlü. :: Med'uvv
+"Dahrace" (yuvarlamak) gibi dört kök harfli fiilin kalıbı. :: Fa'lele
+"Tedahrace" gibi "tefa'lele" kalıbı, bu türden dört harfli bir fiildir. :: Rubâî mezîd (zâid harfli dörtlü)
+"Bismillâh"tan "besmele" gibi bir ifadenin parçalarından tek kelime yapmak. :: Naht
+"Ni'me" ve "bi'se" gibi tek kalıbı olan, muzâri'i ve emri bulunmayan fiiller. :: Câmid fiiller
+İbnü'l-Hâcib'in رحمة الله عليه, nahivdeki el-Kâfiye'sinin eşi olan kısa sarf kitabı. :: eş-Şâfiye
+Ahmed b. Ali b. Mes'ûd'un رحمة الله عليه, Osmanlı ve Hint medreselerinde uzun süre okutulan kısa sarf metni. :: Merâhu'l-Ervâh

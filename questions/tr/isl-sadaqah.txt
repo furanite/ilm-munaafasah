@@ -1,0 +1,257 @@
+# Turkish for isl-sadaqah.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Fıkıh: Sadaka
+## 100
+Gönüllü olarak verilen sadakanın Arapçası. :: Sadaka
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, sadakanın malı böyle yapmadığını buyurdu (mana olarak). :: Eksiltmez
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, kardeşine gülümsemenin bu olduğunu buyurdu (mana olarak). :: Sadaka
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, bunun yarısıyla da olsa kendinizi ateşten koruyun buyurdu (mana olarak). :: Hurma
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, üstteki elin bu elden daha hayırlı olduğunu buyurdu (mana olarak). :: Alttaki el
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, üstteki elin bu el olduğunu buyurdu. :: Veren el
+Ölümden sonra da sevap kazandırmaya devam eden sadaka. :: Sadaka-i câriye
+Ölümden sonra insana fayda veren üç şey: sadaka-i câriye, faydalı ilim ve bu. :: Kendisine dua eden salih evlat
+Gizli sadaka övülmüştür; Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, bu elin verdiğini sol elin bilmemesini buyurdu (mana olarak). :: Sağ el
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, güzel sözün bu olduğunu buyurdu (mana olarak). :: Sadaka
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, yoldan eziyet veren şeyi kaldırmanın bu olduğunu buyurdu (mana olarak). :: Sadaka
+Sevdiğiniz şeylerden harcamadıkça iyiliğe erişemeyeceğinizi bildiren sûre. :: Âl-i İmrân sûresi (3:92)
+Sadakanın ardından bunu başa kakmak ve eziyet etmek olmamalıdır. :: Minnet (el-men)
+Kur'ân-ı Kerîm, Allah yolunda harcamayı bu kadar başak bitiren bir taneye benzetir. :: Yedi
+Kur'ân-ı Kerîm'in Allah yolunda harcama misalinde her başakta bu kadar tane vardır. :: 100
+Meşhur bir rivayete göre sadaka istendiğinde bütün malını getiren sahâbî. :: Hz. Ebû Bekir ﵁
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, en faziletli sadakanın böyleyken verilen sadaka olduğunu buyurdu (mana olarak). :: Sağlıklı ve yaşamayı umarken
+Sol eli bilmeyecek kadar gizli sadaka veren ve kıyamet günü Allah'ın gölgelendireceği kişi. :: Gölgelendirilecek yedi kişiden biri
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ en çok bu ayda cömert olurdu. :: Ramazan
+Cimriliğin Arapçası. :: Buhl
+Allah yolunda harcamanın Arapçası. :: İnfak
+Sevgilimiz ve Efendimiz Hz. Muhammed'den ﷺ bir şey istendiğinde O ﷺ asla bu kelimeyle cevap vermedi. :: "Hayır"
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, "Sübhânallah" demenin bu olduğunu buyurdu (mana olarak). :: Sadaka
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, bir Müslümanın diktiği ağaçtan kuş, insan ya da hayvan yerse bunun onun için bu olduğunu buyurdu (mana olarak). :: Sadaka
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, suyun bunu söndürdüğü gibi sadakanın da günahları söndürdüğünü buyurdu (mana olarak). :: Ateş
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, namazın nur, sadakanın ise bu olduğunu buyurdu (mana olarak). :: Delil (burhan)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, verecek yarım hurması bile olmayanın kendini ateşten bununla korumasını buyurdu (mana olarak). :: Güzel bir söz
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, kardeşini bununla karşılamak da olsa hiçbir iyiliği küçük görmemeyi buyurdu (mana olarak). :: Güler yüz
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, her sabah bir meleğin ﵇ "Allah'ım, infak edene ___ ver" diye dua ettiğini buyurdu (mana olarak). :: Bedelini (halef)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, her sabah ikinci bir meleğin ﵇ "Allah'ım, cimrilik edene ___ ver" diye dua ettiğini buyurdu (mana olarak). :: Telef (kayıp)
+Sebe' sûresine göre her ne harcarsanız Allah bunu yapar (meali). :: Yerine yenisini verir
+Bakara sûresine göre şeytan vermeyesiniz diye sizi bununla korkutur (meali). :: Fakirlik
+Kur'ân-ı Kerîm israf edenleri bunların kardeşleri olarak niteler (meali). :: Şeytanlar
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, bir adamın bunu insanların yolundan kaldırdığı için bağışlandığını bildirdi (meali). :: Dikenli bir dal
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, bir kadının ne yedirdiği ne de salıverdiği bu hayvan yüzünden cehenneme girdiğini bildirdi (meali). :: Kedi
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, bir adamın bineğine binmesine yardım etmenin ya da yükünü bineğine yüklemenin bu olduğunu buyurdu (mana olarak). :: Sadaka
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, namaza atılan her adımın bu olduğunu buyurdu (mana olarak). :: Sadaka
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, bir oruçluya iftar ettirenin bunu kazandığını buyurdu (mana olarak). :: Onun sevabı kadar sevap, onunkinden bir şey eksilmeden
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Kendisinin ﷺ ve yetime bakan kimsenin cennette böyle olacağını buyurdu. :: Bitişik iki parmak gibi
+Kur'ân-ı Kerîm buyurur: "Yemeği, ona olan sevgilerine rağmen yoksula, yetime ve ___ yedirirler" (meali). :: Esire
+İnsan sûresinde yedirenler sizden ne bir karşılık ne de bunu istediklerini söylerler (meali). :: Teşekkür
+Kur'ân-ı Kerîm, güzel bir söz ve bağışlamanın arkasından bu gelen sadakadan daha hayırlı olduğunu bildirir (meali). :: Eziyet (ezâ)
+İnsanlara gösteriş için harcamaya bu ad verilir. :: Riya (gösteriş)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ Ramazan'da bundan daha cömert olurdu (mana olarak). :: Salıverilmiş rüzgâr
+Hz. Ebû Bekir'in ﵁ işkence gördükten sonra azat ettiği ve müezzin olan sahâbî. :: Hz. Bilâl b. Rebâh ﵁
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, kıyamet günü müminin gölgesinin bu olacağını buyurdu (mana olarak). :: Sadakası
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, dul ve yoksul için çalışanın bunu yapan gibi olduğunu buyurdu (mana olarak). :: Allah yolunda cihad eden
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, iyiliği emretmenin bu olduğunu buyurdu (mana olarak). :: Sadaka
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Allah için mescid yapana Allah'ın bunu yapacağını buyurdu. :: Cennette (benzeri) bir ev
+## 200
+Geliri ebediyen hayır işlerine giden bağış. :: Vakıf
+Hayber'deki arazisiyle ilk meşhur vakfı kuran sahâbî. :: Hz. Ömer b. Hattâb ﵁
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ "Aslını tut, meyvesini ver" (meali) buyurunca Hz. Ömer'in ﵁ vakfettiği hurmalığın adı. :: Semğ
+Hz. Osman'ın ﵁ satın alıp Müslümanlara bağışladığı kuyu. :: Rûme kuyusu
+3:92 âyeti inince en güzel bahçesi Beyruhâ'yı bağışlayan Ensârî sahâbî. :: Hz. Ebû Talha ﵁
+Doğru niyetle aileye harcamak böyledir. :: Sadaka
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, insanın eşinin ağzına koyduğu lokmanın bile bu olduğunu buyurdu (mana olarak). :: Sadaka
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, hediyeleşmenin buna yol açtığını buyurdu (mana olarak). :: Sevgi
+Hediyeyi geri almak hadiste bir köpeğin bunu yapmasına benzetilir. :: Kusmuğuna dönmesi
+Hediyenin Arapçası. :: Hediyye (hibe)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ bunu kabul eder, fakat sadaka yemezdi. :: Hediye
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ ailesine sadaka helal değildir, çünkü O ﷺ sadakanın bu olduğunu buyurdu (mana olarak). :: İnsanların mallarının kiri
+"Allah ribâyı mahveder, sadakaları artırır" (meali) diyen âyet. :: Bakara 2:276
+Malını gece gündüz, gizli ve açık harcamak bu âyette övülür. :: Bakara 2:274
+Bu sûrede açı doyurmak, köle azat etmek veya akraba yetimi doyurmak "sarp yokuş" olarak anılır. :: Beled sûresi
+Küçük yardımları (mâûn) esirgeyenleri kınayan sûre. :: Mâûn sûresi
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, "her iyiliğin" bu olduğunu buyurdu (meali). :: Sadaka
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, insanın her ekleminin her gün bir sadaka borcu olduğunu, bu namazın iki rekâtının hepsine yettiğini buyurdu (meali). :: Kuşluk (duhâ) namazı
+"Yarım hurmayla da olsa kendinizi ateşten koruyun" (meali) hadisini rivayet eden sahâbî. :: Hz. Adî b. Hâtim ﵁
+Hicretten sonra Abdurrahman b. Avf'a ﵁ malının yarısını teklif eden Ensârî. :: Hz. Sa'd b. Rebî' ﵁
+Abdurrahman b. Avf ﵁, Sa'd b. Rebî'e ﵁ teklifi için teşekkür edip kendisine bunun gösterilmesini istedi. :: Çarşı
+Hz. Ebû Bekir ﵁ malının tamamını getirdiğinde Hz. Ömer ﵁ malının bu kadarını getirdi. :: Yarısını
+Kendi ailesi aç kalırken misafiri yesin diye kandili söndüren Ensârî. :: Hz. Ebû Talha el-Ensârî ﵁
+Haşr sûresinde övülen, başkalarını kendine tercih etmek. :: Îsâr
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Ebû Talha'ya ﵁ Beyruhâ bahçesini bunlara vermesini söyledi. :: Akrabalarına
+İbn Mes'ûd'un eşi Zeyneb'e (رِضْوَانُ اللَّهِ عَلَيْهِمَا), kocasına verdiği sadaka için bu kadar sevap olduğu bildirildi. :: İki (akrabalık ve sadaka sevabı)
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ, kendisine sadaka olarak verilen et hakkında "Onun için sadaka, bizim için hediyedir" (meali) buyurduğu azatlı kadın. :: Hz. Berîre ﵂
+Çocukken ağzına sadaka hurması koyan ve kendisine "Kıh, kıh!" denen torun. :: Hz. Hasan b. Ali (رِضْوَانُ اللَّهِ عَلَيْهِمَا)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ bir hediyeyi kabul eder, sonra bunu yapardı. :: Karşılığında bir şey verirdi
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, misafiri ağırlamanın üç gün hak olduğunu, sonrasının bu olduğunu buyurdu (meali). :: Sadaka
+Bakara 2:273'teki fakirler insanlardan bu şekilde istemezler. :: Yüzsüzce ısrar ederek (ilhâfen)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, gerçek yoksulun kapı kapı dolaşan dilenci değil, bu kişi olduğunu buyurdu. :: İhtiyacını karşılayacak bir şey bulamayan, fark edilmeyen ve dilenmeyen
+Hadiste susuz bir köpeği sulayan adam bunu kuyudan suyla doldurdu. :: Mestini (huf)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, bu özelliği taşıyan her canlıda bir sevap olduğunu buyurdu. :: Yaş bir ciğer
+Güneş tutulduğunda Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ insanlara namaz kılmalarını, dua etmelerini, tekbir getirmelerini ve bunu yapmalarını emretti. :: Sadaka vermek
+Bir bedevi Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ hırkasını boynunda iz kalacak kadar sert çekti; O ﷺ dönüp güldü ve bunu yaptı. :: Ona bir şey verilmesini emretti
+Bakara 2:215'te harcama yapılacaklar listesinin ilki. :: Anne baba
+"Elini boynuna bağlı kılma, büsbütün de açma" (meali) diyen âyet. :: İsrâ 17:29
+Rahmân'ın kulları harcarken ne israf ne cimrilik eder, böyle davranırlar (meali). :: İkisi arasında (dengeli)
+İsrâ sûresinde geçen, savurganca harcamanın Arapçası. :: Tebzîr
+Ölüm anında birinin "Beni biraz erteleseydin de sadaka verseydim" dediği sûre (meali). :: Münâfikûn sûresi (63:10)
+Zekât âyetinde sayılan, kalpleri İslâm'a ısındırılacak olanlar. :: Müellefe-i kulûb
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ buyurdu: "Bize mirasçı olunmaz; bıraktığımız ___" (meali). :: Sadakadır
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, yanındaki komşusu böyleyken karnını doyuran kimsenin mümin olmadığını buyurdu (mana olarak). :: Aç
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, mümin bir köleyi azat edene Allah'ın her uzvunu bundan azat edeceğini buyurdu. :: Ateş (cehennem)
+Kur'ân-ı Kerîm buyurur: "Borçlu darlık içindeyse ona mühlet verin; eğer" bunu yaparsanız "bu daha hayırlıdır" (meali). :: Borcu sadaka olarak bağışlamak
+Hazineleriyle övünüp paylaşmayı reddeden Kârûn'un sonu. :: Yer onu ve evini yuttu
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, kul böyle olduğu sürece Allah'ın da onun yardımında olduğunu buyurdu. :: Kardeşinin yardımında
+Susuz bir köpeğe su verdiği için bağışlanan kadın. :: İsrâiloğullarından günahkâr bir kadın
+Mal zekâtı yılın (havl) sonunda gerekir. Sadaka ise bu zaman verilebilir. :: Her zaman
+## 300
+Âlimlere göre bütün malı sadaka olarak vermek bu şartla caizdir. :: Fakirliğe sabredebiliyor ve muhtaç bakmakla yükümlü olduğu kimse yoksa
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, malının çoğunu bağışlamak isteyen Sa'd'a ﵁ bu kadarının yeterli olduğunu buyurdu. :: Üçte bir; üçte bir de çoktur
+Hayır için yapılan vasiyet bunu geçemez. :: Terekenin üçte biri
+Mirasçıya yapılan vasiyet, diğer mirasçıların rızası olmadan böyledir. :: Geçersizdir
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, mirasçılarını zengin bırakmanın onları böyle bırakmaktan daha hayırlı olduğunu buyurdu. :: Fakir ve insanlara el açar halde
+İnsanların arasını bulmak için borç üstlenen ve borcunu ödeyene kadar istemesinin caiz olduğu bildirilen sahâbî. :: Hz. Kabîsa b. Muhârik ﵁
+Kabîsa ﵁ hadisinde üç kişi isteyebilir: barış için borç üstlenen, bir felakete uğrayan ve bu kişi. :: Üç şahitle fakirliğe düştüğü bilinen kişi
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, sürekli dilenen adamın kıyamet günü yüzünde bu olmadan geleceğini buyurdu. :: Et
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, ip alıp odun toplamanın bunu yapmaktan daha hayırlı olduğunu buyurdu. :: İnsanlardan dilenmek
+Âlimlere göre vefat etmiş anne babanın adına verilen sadaka bunu yapar. :: Onlara ulaşır ve fayda verir
+Vefat eden annesi için verdiği sadakanın ona fayda verip vermeyeceğini soran ve bir kuyu kazdıran sahâbî. :: Hz. Sa'd b. Ubâde ﵁
+Âlimlerin, ölülere ulaştığında ittifak ettiği iki amel: dua ve bu. :: Sadaka
+Aile fertlerinin kendi soyu için kurulan vakfa bu ad verilir. :: Ehlî (zürrî) vakıf
+Kamu yararı için kurulan vakfa bu ad verilir. :: Hayrî vakıf
+Vakfın yöneticisi. :: Nâzır (mütevelli)
+Hanefî mezhebinde Ebû Hanîfe'nin رحمة الله عليه görüşüne göre vakıf ancak bundan sonra bağlayıcı olur. :: Hâkim kararı (veya vasiyet olarak)
+Ebû Hanîfe'nin رحمة الله عليه iki talebesi vakfı bu olur olmaz bağlayıcı saydı. :: Yapılınca (Ebû Yûsuf) veya teslim edilince (Muhammed رحمة الله عليهما)
+Hanefî mezhebinde vakıf konusunda fetva bu görüşe göredir. :: İki talebenin görüşü (bağlayıcıdır)
+Birçok Hanefî âliminin caiz gördüğü Osmanlı para vakfı, bunun vakfıydı. :: Para (nukûd)
+Fakirler gelmesin diye meyvesini erkenden toplamayı planlayan bahçe sahiplerinin sûresi. :: Kalem sûresi (68:17)
+Kur'ân-ı Kerîm buyurur: "___ kastedip ondan infak etmeyin" (meali). :: Kötüsünü (el-habîs)
+Kur'ân-ı Kerîm buyurur: "Sana neyi infak edeceklerini soruyorlar; de ki:" bu (meali). :: İhtiyaçtan artanı (el-afv)
+Allah için harcamak, sağanak yağmur alınca bu kadar ürün veren tepedeki bir bahçeye benzetilir. :: İki kat
+Kur'ân-ı Kerîm, gösteriş için harcayanı üzerinde toprak bulunan ve sağanağın çıplak bıraktığı buna benzetir. :: Kaygan bir kaya (safvân)
+Cimrilerin esirgediği şey kıyamet günü boyunlarına bu yapılacaktır (meali). :: Tasma (halka)
+Hâkka sûresinde kitabı sol elinden verilen adam bunu teşvik etmezdi. :: Yoksulu doyurmayı
+"Sizi halef kıldığı şeylerden infak edin" (meali) bu sûrededir. :: Hadîd sûresi (57:7)
+Müfessirlere göre Leyl sûresindeki "malını arınmak için veren" âyetleri bu sahâbî hakkında indi (meali). :: Hz. Ebû Bekir ﵁
+Kur'ân-ı Kerîm buyurur: "Veren ve Allah'tan sakınana gelince, onu ___ kolaylaştıracağız" (meali). :: En kolaya (el-yüsrâ)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Allah'ın temiz olduğunu ve yalnızca bunu kabul ettiğini buyurdu. :: Temiz (helal) olanı
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, temizlik olmadan namazın, bundan da sadakanın kabul edilmediğini buyurdu (meali). :: Gulûl (ganimetten çalınan)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Allah'ın helal kazançtan verilen bir hurma kadar sadakayı kabul edip sizden birinin bunu büyüttüğü gibi büyüttüğünü buyurdu (mana olarak). :: Tay
+"Ver, sayma; yoksa Allah da sana sayarak verir" (meali) denen sahâbî. :: Hz. Esmâ bint Ebû Bekir (رِضْوَانُ اللَّهِ عَلَيْهِمَا)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, evinden israf etmeden yiyecek veren kadının, kocasının ve bu kişinin sevap alacağını buyurdu (meali). :: Hazinedarın (kilerci)
+Ebû Seleme'nin ﵁ çocuklarına harcadığı için sevap alıp almayacağını soran müminlerin annesi. :: Hz. Ümmü Seleme ﵂
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, en hayırlı sadakanın bundan verilen olduğunu buyurdu (mana olarak). :: İhtiyaçtan artandan (zahru ğınâ)
+En faziletli sadaka sorulunca Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ bunu da söyledi (mana olarak). :: Az malı olanın gücünün yettiği (cühdü'l-mukil)
+Bir câriyeyi azat eden ve onu dayılarına vermesinin daha çok sevap getireceği söylenen müminlerin annesi. :: Hz. Meymûne ﵂
+Hz. Âişe ﵂ bunun dışında bir koyunu dağıttı; Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, onun dışında hepsinin kaldığını buyurdu. :: Kürek kemiği (omuz)
+Bunu iki kızı arasında bölüştüren fakir anne; Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Allah'ın bu yüzden ona cenneti verdiğini buyurdu. :: Tek bir hurma
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, kulun "Malım, malım!" dediğini, oysa malının sadece yediği, giydiği ya da bu olduğunu buyurdu (meali). :: Sadaka olarak verip sakladığı
+İkindi namazından sonra Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, evde bir parça bunun kaldığını hatırlayınca eve acele etti ve onu dağıttırdı. :: Altın
+Bir vadiyi dolduran sürü verilen adam, Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ bundan korkmayan biri gibi verdiğini söyleyerek kavmine döndü. :: Fakirlik
+Huneyn'den sonra birçok deve verilen ve Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ kendisine en sevimsiz kişiyken en sevgili kişi olduğunu söyleyen Mekkeli lider. :: Hz. Safvân b. Ümeyye ﵁
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, zırhı bunun karşılığında rehinliyken vefat etti. :: Arpa (otuz sâ')
+Tebük'ten geri kalmasının tevbesi kabul edilince bütün malını vermek isteyen ve bir kısmını tutması söylenen sahâbî. :: Hz. Ka'b b. Mâlik ﵁
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ ile özel görüşmeden önce sadaka vermeyi emreden, sonra kaldırılan âyet. :: Mücâdele 58:12
+Zırhını ve teçhizatını Allah yolu için ayıran, menkul malların vakfına delil olan sahâbî. :: Hz. Hâlid b. Velîd ﵁
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, yalnız iki kişiye gıpta edilebileceğini buyurdu: kendisine hikmet verilip onunla amel eden ve bu kişi. :: Kendisine mal verilip onu hak yolda harcayan
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, bu sahâbîye su vermenin en hayırlı sadakalardan olduğunu buyurdu. :: Hz. Sa'd b. Ubâde ﵁
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, kadınlara bu bile olsa komşuya verilen hediyeyi küçümsememelerini buyurdu (mana olarak). :: Bir koyun paçası
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Ebû Zer'e ﵁ çorbaya bundan biraz daha katıp komşularıyla paylaşmasını söyledi. :: Su
+Vakfı, Kûfe'den başlayan hac yolu üzerinde su istasyonları yaptıran Hârûnürreşîd'in رحمة الله عليه eşi. :: Zübeyde bint Ca'fer رحمة الله عليها
+## 400
+Hanefî ve Şâfiî mezheplerinde hediye bununla bağlayıcı olur. :: Teslim almak (kabz)
+Mâlikî mezhebinde hediye bununla bağlayıcı olur. :: İcap ve kabulle (teslimden önce)
+Şâfiî ve Hanbelî mezheplerinde baba çocuğuna verdiği hediyeyi geri alabilir mi? :: Evet
+Hanefî mezhebinde yedi şey hediyenin geri alınmasına engel olur. Biri, veren ile alanın böyle olmasıdır. :: Yakın kan akrabası (mahrem)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Nu'mân'ın ﵁ babasına, bir çocuğa diğerlerinden fazla vermenin böyle olduğunu söyledi (mana olarak). :: Adaletsizlik (O ﷺ buna şahit olmadı)
+Babası, yalnızca ona verdiği bir hediyeye Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ şahit olmasını isteyen sahâbî. :: Nu'mân b. Beşîr (رِضْوَانُ اللَّهِ عَلَيْهِمَا)
+Ömür boyu verilen, verene ya da alanın mirasçılarına dönen hediye. :: Umrâ
+Daha uzun yaşayana kalması şartıyla verilen hediye. :: Rukbâ
+Allah rızası için verilen ödünç. :: Karz-ı hasen
+Kur'ân-ı Kerîm başka sûrelerin yanında bu sûrede de "Kim Allah'a güzel bir ödünç verir?" (meali) diye sorar. :: Bakara sûresi (2:245)
+Bir yıl boyunca ilan edilen buluntu mala bu ad verilir. :: Lukata
+Bir yıl ilan ettikten sonra bulan kişi bunu yapabilir. :: Kullanabilir, ama sahibi gelirse geri verir
+Hanefî mezhebinde zengin bulucu ilandan sonra buluntuyu kendisi kullanamaz; onun yerine bunu yapabilir (ya da sahibi için saklar). :: Sadaka olarak verir
+Çölde bulunan başıboş devenin hükmü. :: Bırakılır
+Çölde bulunan başıboş koyunun hükmü. :: Ya senindir, ya kardeşinin, ya da kurdun
+Mekke Haremi'ndeki kayıp eşya ancak bunu yapmak için alınabilir. :: İlan etmek
+Meşhur hadiste Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ buluntu malı soran sahâbî. :: Hz. Zeyd b. Hâlid el-Cühenî ﵁
+Sadaka vermek için yapılan adak (nezir), bunun için ise yerine getirilmelidir. :: Allah'a itaat
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, adağın hayır getirmediğini, sadece bunu yaptığını buyurdu (mana olarak). :: Cimriden mal çıkarır
+Hanefî mezhebinde son hastalıkta yapılan hediye bu sayılır. :: Vasiyet (üçte birden)
+Hanefî mezhebinde fakire verilen hediye bu sayılır, bu yüzden geri alınamaz. :: Sadaka
+Hanefî mezhebinde alınmış bir sadakanın geri alınıp alınamayacağı. :: Geri alınamaz
+Allah yolunda verdiği bir atı geri satın almak isteyen Hz. Ömer'e ﵁ söylenen. :: Bir dirheme bile olsa onu satın almaması
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, ömür boyu hediyenin (umrâ) bu kişiye ait olduğunu buyurdu. :: Kendisine verilene (ve mirasçılarına)
+Hanefî mezhebinde Ebû Yûsuf'un رحمة الله عليه görüşüne göre fetva, oğullara ve kızlara verilen hediyelerin böyle olmasıdır. :: Eşit
+Hanbelî mezhebinde çocuklara verilen hediyeler böyle bölünür. :: Miras gibi (oğula kızın iki katı)
+Mâlikî mezhebinde evli bir kadın, kocasının izni olmadan malının bu kadarını bağışlayabilir. :: Üçte bir
+Tebük sırasında Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ beyaz bir katır hediye eden hükümdar. :: Eyle kralı
+Bozulan yeminin kefareti bu kadar yoksulu doyurmakla başlar. :: On
+Oruç tutamayacak kadar yaşlı olan, her gün için bu kadar yoksulu doyurarak fidye öder. :: Bir
+Ramazan orucunu cimâ ile bozmanın kefareti, köle azat edemez ve oruç tutamazsa, bu kadar kişiyi doyurmaktır. :: Altmış
+İhramlıyken başındaki bitler sebebiyle oruç, kurban ya da altı yoksulu doyurma hükmü konan sahâbî. :: Hz. Ka'b b. Ucre ﵁
+"Bir koyunla da olsa düğün yemeği ver" (meali) emri bu sahâbîye verildi. :: Hz. Abdurrahman b. Avf ﵁
+Hz. Hasan'ın ﵁ akîkasında saçı tartıldı ve bu maden sadaka olarak verildi. :: Gümüş
+İnsanların örf olarak vakfettiği kitaplar gibi menkul malların vakfını caiz gören Hanefî talebe. :: Muhammed eş-Şeybânî رحمة الله عليه
+Hanefî mezhebinde iki talebeye göre vakıf bağlayıcı olunca mülkiyeti buna geçer. :: Allah'a (sahibinden çıkar, kimse ona sahip olmaz)
+Vakfın belli bir süre için yapılmasına izin veren mezhep. :: Mâlikî
+Bir kudsî hadiste Allah, "Ey Âdemoğlu, infak et, ___" buyurur (meali). :: Ben de sana infak edeyim
+Bir kudsî hadiste Allah kıyamet günü, "Senden yemek istedim de beni doyurmadın" buyurur; anlamı budur (meali). :: Aç kulunu doyursaydın, onu O'nun katında bulurdun
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, hanginizin mirasçısının malını kendi malından çok sevdiğini sordu, sonra kişinin asıl malının bu olduğunu buyurdu. :: Önden gönderdiği (hayattayken verdiği)
+Sekar ehli, "Biz namaz kılanlardan değildik, ___ da değildik" der (meali). :: Yoksulu doyuranlardan
+"Onların mallarından, kendilerini arındıracağın bir sadaka al" (meali) bu âyettir. :: Tevbe 9:103
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ, İbn Ebû Hadred'deki alacağının yarısını bırakmasını istediği sahâbî. :: Hz. Ka'b b. Mâlik ﵁
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, hizmetçisine darlıktaki borçlulara kolaylık göstermesini söyleyen eski zamanlardan bir adama Allah'ın böyle muamele ettiğini bildirdi. :: Bağışlandı (Allah da ona kolaylık gösterdi)
+Kur'ân-ı Kerîm buyurur: "Gizli konuşmalarının çoğunda hayır yoktur; ancak ___, iyilik ya da barışı emredenler müstesna" (meali). :: Sadakayı
+Müfessirlere göre sahâbenin (رِضْوَانُ اللَّهِ عَلَيْهِمْ) gayrimüslim fakir akrabalarına sadaka vermesine bu âyet izin verdi. :: Bakara 2:272 ("Onları hidayete erdirmek sana ait değildir")
+Üçte birden fazla vasiyet ancak bununla geçerlidir. :: Mirasçıların rızası
+Fakirlere gizlice sadaka vermenin sizin için daha hayırlı olduğunu bildiren âyet. :: Bakara 2:271
+Akrabaya verilen sadaka iki şey sayılır: sadaka ve bu. :: Sıla-i rahim
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, bakmakla yükümlü olduklarından başlamayı, önce bununla başlamayı buyurdu. :: Kendinden, sonra ailenden
+Kocasına sadaka verip veremeyeceğini soran Abdullah b. Mes'ûd'un ﵁ eşi. :: Hz. Zeyneb es-Sekafiyye ﵂
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, iki komşudan bu olana hediye göndermesini Hz. Âişe'ye ﵂ söyledi. :: Kapısı daha yakın olana
+Bollukta ve darlıkta infak eden ve öfkesini yutanlar bu âyette övülür. :: Âl-i İmrân 3:134
+## 500
+Vakıf hükümlerine dair el-İs'âf'ı yazan Hanefî âlim. :: Burhâneddin et-Trablusî رحمة الله عليه
+Hanefî âlim Hassâf رحمة الله عليه bu konuda meşhur bir kitap yazdı. :: Ahkâmü'l-evkāf
+Vâkıfın sözlerinin buna benzer kabul edildiğine dair Hanefî hükmü. :: Şâriin nassı (nassu'ş-şâri')
+Para vakfını caiz gören fetvayı veren büyük Osmanlı şeyhülislâmı. :: Ebüssuûd Efendi رحمة الله عليه
+Nûreddin Zengî'nin رحمة الله عليه kurduğu Şam'daki hastane vakfı. :: Bîmâristân-ı Nûrî
+Gelirini yitiren bir vakfı daha iyisiyle değiştirmenin Hanefî adı. :: İstibdâl
+Şâfiî mezhebinde harap olan bir mescid vakfı böyle olur. :: Ebediyen mescid olarak kalır
+Hanbelî mezhebinde harap olan mescid vakfı bunu yapabilir. :: Satılıp bedeli başka bir mescide harcanır
+"İnfak etmekle emrolunduk; biz de verecek bir şey kazanmak için yük taşırdık" (meali) diyen sahâbî. :: Hz. Ebû Mes'ûd el-Ensârî ﵁
+Münafıklar az verenlerle bu sûrede alay etti. :: Tevbe sûresi (9:79)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, "bir dirhem yüz bin dirhemi geçti" (meali) buyurdu, çünkü o bu idi. :: İki dirhemi olan fakirin verdiği dirhem
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, bir adamın gece yanlışlıkla bir hırsıza, günahkâr bir kadına ve bir zengine sadaka verdiğini bildirdi; sadakası böyle oldu. :: Kabul edildi
+Gece sadakası bir hırsıza, günahkâr bir kadına ve bir zengine giden adamın hadisinde, sadaka bu sebeple sevap kazandırdı. :: Niyet
+Âlimlere göre muhtaç bir gayrimüslime verilen sadaka böyledir. :: Caizdir (nafile sadaka)
+Gayrimüslim annesi ziyarete gelince Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ onunla bağını sürdürmesini söylediği sahâbî. :: Hz. Esmâ bint Ebû Bekir ﵂
+Hediyenin geri alınmasına engel olan yedi şeyin Hanefî hafıza kelimesi. :: Dem'u hazkah (دمع خزقه)
+Hanefî mezhebinde bölünebilen bir şeydeki bölünmemiş hissenin hediyesi böyledir. :: Geçerli değildir (bölünüp teslim edilene kadar)
+Şâfiî mezhebinde bölünmemiş hissenin (müşâ') hediyesi böyledir. :: Geçerlidir
+Karşılık şartıyla verilen hediye, iki taraf da teslim alınca buna benzer kabul edilir. :: Satış
+İlk Hanefî fakihlerinden Hilâl er-Re'y رحمة الله عليه bu konuda bir kitap yazdı. :: Vakıf (Ahkâmü'l-vakf)
+Mirasıyla h. 245 (m. 859) yılında Fas'taki Karaviyyîn Camii'ni kuran hanım. :: Fâtıma el-Fihriyye رحمة الله عليها
+Öğrencileri, yolcuları ve fakirleri doyuran, vakıfla işletilen Osmanlı aşevi. :: İmaret
+İbn Battûta رحمة الله عليه, hizmetçiler kırınca bunları yenileyen bir Şam vakfını anlattı. :: Tabaklar
+Mücâhid'in رحمة الله عليه rivayetine göre özel görüşmeden önce sadaka âyetiyle, kaldırılmadan önce amel eden tek sahâbî. :: Hz. Ali b. Ebû Tâlib ﵁
+Geceleri Medine fakirlerine yiyecek taşıyan, vefatında sırtındaki izler görülen, Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ torununun oğlu. :: Hz. Ali Zeynelâbidîn ﵁
+"Sadaka malı eksiltmez" hadisi devam eder: Allah bunu yapanı yükseltir (meali). :: Allah için tevazu göstereni
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, malını çoğaltmak için insanlardan isteyenin bunu istediğini buyurdu (mana olarak). :: Ateş korunu
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Hakîm b. Hizâm'a ﵁ gönül tokluğuyla alınan malın bereketli olduğunu, bununla alınanın ise bereketli olmadığını buyurdu. :: Hırs (aç gözlülük)
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ istemek hakkındaki nasihatinden sonra Hakîm b. Hizâm ﵁ ömrünün sonuna kadar bunu yaptı. :: Kimseden hiçbir şey almadı
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ buyurdu: Kim ihtiyaçsız olmak isterse, Allah onu böyle yapar. :: İhtiyaçsız (müstağni) kılar
+Bazılarının, düşen kamçısını uzatmak için bile kimseden bir şey istememeye söz verdiğini rivayet eden sahâbî. :: Hz. Avf b. Mâlik el-Eşceî ﵁
+"Mallarını Allah yolunda harcayanların misali" âyeti şöyle biter: Allah dilediğine kat kat verir; Allah böyledir (meali). :: Vâsi' ve Alîm (lütfu geniş, her şeyi bilen)
+Fıkıhta bir hâkime veya memura görevi sebebiyle verilen hediyeye bu ad verilir. :: Gulûl (rüşvet gibi haram)
+"Bu sizin, bu da bana verildi" deyip azarlanan zekât memuru (meali). :: İbnü'l-Lütbiyye
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, İbnü'l-Lütbiyye'nin neden burada oturup kendisine hediye gelip gelmeyeceğine bakmadığını sordu. :: Babasının ya da annesinin evinde
+Hanbelî görüşü, faydası kalmayan vakfın satılmasına izin verir. Bu değişimin Hanefî adı. :: İstibdâl
+Sultan Kalavun'un رحمة الله عليه h. 683 (m. 1284) yılında Kahire'de kurduğu vakıf hastanesi. :: Bîmâristân-ı Mansûrî
+Vakıfları Nizâmiye medreselerini finanse eden Selçuklu veziri. :: Nizâmülmülk رحمة الله عليه
+Darlıktaki borçluya mühlet vereni veya borcunu bağışlayanı Allah'ın gölgelendireceğini rivayet eden sahâbî. :: Hz. Ebü'l-Yeser ﵁
+"Ebü'l-Mesâkîn" (yoksulların babası) diye anılan, Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ amcasının oğlu. :: Hz. Ca'fer b. Ebû Tâlib ﵁
+"Ümmü'l-Mesâkîn" (yoksulların annesi) diye anılan müminlerin annesi. :: Hz. Zeyneb bint Huzeyme ﵂
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ: "Bana ilk kavuşacak olanınız eli en uzun olanınızdır" (meali) buyurdu. Çok sadaka veren bu müminlerin annesinin o kişi olduğu anlaşıldı. :: Hz. Zeyneb bint Cahş ﵂
+İmam Buhârî'nin رحمة الله عليه hediyeler ve komşulara dair birçok bölüm içeren ahlâk kitabı. :: el-Edebü'l-müfred
+Memlük ve Osmanlı topraklarında yolcular ve sûfîler için vakıfla işletilen tekke. :: Hankah (veya zâviye, tekke)
+Cömertliğin Arapçası. :: Kerem (veya sehâ)

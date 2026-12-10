@@ -1,0 +1,169 @@
+# Turkish for isl-food.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Fıkıh: Yiyecek ve İçecekler
+## 100
+Müslümanlara izin verilen yiyecek. :: Helal
+Yasaklanan yiyecek. :: Haram
+Kur'ân-ı Kerîm bu hayvanın etini adıyla yasaklar. :: Domuz
+Kur'ân-ı Kerîm kesilmeden ölen hayvanları yasaklar; bunlara bu ad verilir. :: Meyte (leş)
+Kur'ân-ı Kerîm akıtıldığında bunu yasaklar. :: Kan
+Kur'ân-ı Kerîm'de yasaklanan şarap ve her sarhoş edici içeceğin Arapça adı. :: Hamr
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ her sarhoş edicinin hamr, her hamrın da böyle olduğunu buyurmuştur (mealen). :: Haram
+Sünnet olarak yemekten önce söylenen söz. :: Besmele
+Sünnet olarak yiyip içmek için kullanılan el. :: Sağ el
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ küçük Ömer b. Ebî Seleme'ye (رِضْوَانُ اللَّهِ عَلَيْهِمَا) besmele çekmesini, sağ eliyle yemesini ve buradan yemesini söyledi. :: Önündekinden
+Yemeğin başında besmeleyi unutan kişi hatırlayınca bunu söyler (mealen). :: "Bismillâhi evvelehû ve âhirahû" (başında ve sonunda Allah'ın adıyla)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Allah'ın yemek yiyip ardından bunu yapan kuldan razı olduğunu buyurmuştur (mealen). :: Ona hamd eder (Elhamdülillah)
+Bir hayvanı İslâmî usulle kesmeye bu ad verilir. :: Zebh (zekât, boğazlama)
+İslâmî usulle kesilen ete bu ad verilir. :: Zebîha
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ koçlarını kurban ederken bu sözleri söylerdi. :: Bismillâh, Allâhu ekber
+Bir rivayete göre iki tür ölü hayvanı yemek helaldir: balık ve bu. :: Çekirge
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Âdemoğlunun bundan daha kötü bir kap doldurmadığını buyurmuştur (mealen). :: Midesi
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ midenin üçte birini yemeğe, üçte birini içeceğe, üçte birini buna ayırmayı tavsiye etmiştir (mealen). :: Nefes
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ yemeğe asla bunu yapmazdı: beğenirse yer, beğenmezse bırakırdı. :: Kusur bulmak
+Kurban Bayramı günlerinde kesilen kurban. :: Udhiye (kurban)
+Yeni doğan çocuk için kesilen kurban. :: Akîka
+Hadîse göre akîka doğumdan sonra bu günde kesilir. :: Yedinci gün
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ içerken bu kadar nefeste içerdi. :: Üç
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ içerken bunun içine nefes vermeyi yasaklamıştır. :: Kap (bardak)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ bu iki madenden yapılmış kaplardan yiyip içmeyi yasaklamıştır. :: Altın ve gümüş
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ yemekten sonra bunları yalamamızı söylemiştir (mealen). :: Parmaklar
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, düşen lokmanın temizlenip yenmesini ve buna bırakılmamasını buyurmuştur (mealen). :: Şeytan
+Ehl-i kitabın yiyeceğini Müslümanlara helal kılan âyet bu sûrededir. :: Mâide sûresi (5:5)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ iki kişinin yemeğinin bu kadar kişiye yeteceğini buyurmuştur (mealen). :: Üç
+Kur'ân-ı Kerîm: "Yiyin, için, fakat" bunu "yapmayın" der (meali). :: İsraf
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ: "Ben bu şekilde yemek yemem" buyurmuştur (mealen). :: Yaslanarak
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ sarımsak veya soğan yiyenin buradan uzak durmasını buyurmuştur (mealen). :: Mescid
+Kur'ân-ı Kerîm bunun adından başkası adına kesilen hayvanı yasaklar. :: Allah'ın
+Bu hâldeki kişiye kara avı yasaktır. :: İhram
+Kurbanlık hayvanlar koyun, keçi, sığır ve bunlardır. :: Deve
+Kurban etini üçe bölmek müstehaptır: aileye, akraba ve dostlara ve bunlara. :: Fakirler
+## 200
+Kur'ân-ı Kerîm boğularak ölen hayvanı yasaklar; buna bu ad verilir. :: el-Münhanika
+Kur'ân-ı Kerîm vurularak öldürülen hayvanı yasaklar; buna bu ad verilir. :: el-Mevkûze
+Kur'ân-ı Kerîm yüksekten düşerek ölen hayvanı yasaklar; buna bu ad verilir. :: el-Müteraddiye
+Kur'ân-ı Kerîm boynuzlanarak ölen hayvanı yasaklar; buna bu ad verilir. :: en-Natîha
+Kur'ân-ı Kerîm putlar için bu taş sunaklarda kesilen eti yasaklar. :: en-Nusub
+Kur'ân-ı Kerîm'in, hayatını kurtarmak için haramdan yemesine izin verdiği, açlıktan zor durumda kalan kişinin hâli. :: Zaruret
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ bunlara sahip her yırtıcı hayvanı yemeyi yasaklamıştır. :: Azı dişleri (köpek dişleri)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ bunlara sahip her kuşu yemeyi yasaklamıştır. :: Pençeler
+Ehlî eşek eti bu savaşın gününde yasaklanmıştır. :: Hayber
+Hz. Ebû Katâde'nin ﵁ avladığı yaban eşeğini yemek böyledir. :: Helal
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ önünde kızarmış keler yiyen ve yasaklanmayan sahâbî. :: Hz. Hâlid b. Velîd ﵁
+Fıkıh kitaplarında kesimde kesilen nefes borusuna bu ad verilir. :: el-Hulkum
+Fıkıh kitaplarında kesimde kesilen yemek borusuna bu ad verilir. :: el-Merî'
+Fıkıh kitaplarında kesimde kesilen iki şah damarına bu ad verilir. :: el-Vedecân
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ kesim yapanın bunu bilemesini buyurmuştur (mealen). :: Bıçağını
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ kesim yapanın hayvanına bunu vermesini buyurmuştur (mealen). :: Rahatlık
+Deveyi ayakta, boynun dibinden keserek kesmeye bu ad verilir. :: Nahr
+Kur'ân-ı Kerîm'de ve fıkıh kitaplarında avlanmaya bu ad verilir. :: Sayd
+Allah'ın adı anılarak eğitilmiş av hayvanlarının yakaladığı avı helal kılan âyet bu sûrededir. :: Mâide sûresi (5:4)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ eğitilmiş köpeğin yakaladığı av, köpek bunu yaptıysa yenmez; çünkü onu kendisi için yakalamıştır, buyurmuştur (mealen). :: Ondan yediyse
+Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ köpekle ve küt okla (mi'râd) avlanmayı soran sahâbî. :: Hz. Adî b. Hâtim ﵁
+Kur'ân-ı Kerîm ihramlıya bu tür avı avlamaya izin verir. :: Deniz avı
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ şarapla ilgili on kişiye lanet etti; aralarında onu sıkan, taşıyan ve bunu yapan vardır. :: Satan (veya içen, ya da sunan)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ çoğu sarhoş edenin bu miktarının da haram olduğunu buyurmuştur (mealen). :: Azı
+İçinde hurma veya kuru üzüm bekletilmiş su. :: Nebîz
+Nebîz, bu olana kadar içilebilir. :: Mayalanıp sarhoş edebilir hâle gelene kadar
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ yasakladığı, hurma ve kuru üzüm gibi iki türü birlikte bekletmenin adı. :: el-Halîtân (ikisini karıştırmak)
+Şâfiî ve Hanbelî mezheplerinde erkek çocuk için akîka bu kadar koyundur. :: İki
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ Hz. Fâtıma'ya ﵂ bu torununun başını tıraş edip saçın ağırlığınca gümüş sadaka vermesini söyledi. :: Hz. Hasan ﵁
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ yaptığı gibi bir hurmayı çiğneyip yeni doğanın damağına sürmek. :: Tahnîk
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ bundan önce kurban kesenin ailesine sadece et vermiş olduğunu buyurmuştur (mealen). :: Bayram namazı
+Dört mezhebe göre bir Yahudi veya Hristiyanın kestiği et, başkası adına kesilmediyse böyledir. :: Helal
+Kur'ân-ı Kerîm'de şarapla birlikte anılan kumar. :: el-Meysir
+Hadîse göre kurban kesmek isteyen, Zilhiccenin başından kurbanını kesene kadar bunları kesmemelidir (mezhepler hükmünde ayrılır). :: Saçını ve tırnaklarını
+## 300
+Hanefî mezhebinde nisaba mâlik mukim için kurbanın hükmü. :: Vâcib
+Şâfiî, Mâlikî ve Hanbelî mezheplerinde kurbanın hükmü. :: Sünnet (müekked)
+Hanefî, Şâfiî ve Hanbelî mezheplerinde bir deve veya sığırda kurban için bu kadar kişi ortak olabilir. :: Yedi
+Hanefî mezhebinde altı aylık koyun, böyleyse kurban edilebilir. :: Bir yaşındaki gibi görünecek kadar iri
+Hanefî mezhebinde kurbanlık keçi en az bu yaşta olmalıdır. :: Bir yaş
+Hanefî, Şâfiî ve Hanbelî mezheplerinde kurbanlık sığır en az bu yaşta olmalıdır. :: İki yaş
+Dört mezhebe göre kurbanlık deve en az bu yaşta olmalıdır. :: Beş yaş
+Hanefî mezhebinde kurban günleri bu kadardır. :: Üç (10-12 Zilhicce)
+Şâfiî mezhebinde kurban günleri bu kadardır. :: Dört (10-13 Zilhicce)
+Hz. Ali ﵁, Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ kendisine bu kişiye ücret olarak kurbandan bir şey vermemesini söylediğini anlatmıştır (mealen). :: Kasap
+Kurbanın etini veya derisini para karşılığında satmak böyledir. :: Caiz değil
+Hanefî mezhebinde kesimde Allah'ın adını anmayı unutmak eti böyle yapar. :: Helal
+Hanefî mezhebinde kesimde Allah'ın adını kasten terk etmek eti böyle yapar. :: Helal değil
+Şâfiî mezhebinde kesimde Allah'ın adını anmanın hükmü. :: Sünnet (et onsuz da helaldir)
+Hanefî mezhebinde deniz canlılarından yalnızca bu helaldir. :: Balık
+Mâlikî mezhebinde deniz canlıları böyledir. :: Hepsi helal
+Şâfiî mezhebinde en sahih görüşe göre deniz canlıları böyledir. :: Helal (kurbağa ve timsah hariç)
+Hanefî mezhebinde kendiliğinden ölüp su yüzüne çıkan balık (tâfî) böyledir. :: Mekruh, yenmez
+Ebû Hanîfe'nin رحمة الله عليه görüşüne göre at eti böyledir. :: Mekruh
+Şâfiî ve Hanbelî mezheplerinde at eti böyledir. :: Helal
+Hanefî mezhebinde keler böyledir. :: Mekruh
+Şâfiî mezhebinde keler böyledir. :: Helal
+Şâfiî mezhebinde sırtlan böyledir. :: Helal
+Hanefî mezhebinde sırtlan, azı dişleri olduğu için böyledir. :: Helal değil
+Mâlikî mezhebinde azı dişli yırtıcılar hakkındaki meşhur görüş, onların böyle olduğudur. :: Mekruh, haram değil
+Hanbelî mezhebinde akîkanın hükmü. :: Sünnet-i müekkede
+Dört mezhebe göre putperest veya Mecûsînin kestiği et böyledir. :: Helal değil
+Ebû Hanîfe'nin رحمة الله عليه görüşüne göre dört damardan herhangi bu kadarını kesmek kesimi geçerli kılar. :: Üç
+Şâfiî mezhebinde geçerli bir kesim için bu ikisini kesmek gerekir. :: Nefes borusu ve yemek borusu
+Dört mezhebe göre katırı yemek böyledir. :: Helal değil
+Fıkıh kitaplarında yiyecekler bölümüne bu ad verilir. :: Kitâbü'l-Et'ime
+Fıkıh kitaplarında içecekler bölümüne bu ad verilir. :: Kitâbü'l-Eşribe
+Fıkıh kitaplarında kesim bölümüne bu ad verilir. :: Kitâbü'z-Zebâih
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ Allah'ın her şeyde bunu yazdığını buyurmuş, sonra kesimden söz etmiştir (mealen). :: İhsan (güzel yapmak)
+"Onların ne etleri ne de kanları Allah'a ulaşır; fakat O'na sizin takvanız ulaşır" (meali) âyeti bu sûrededir. :: Hac sûresi (22:37)
+## 400
+"De ki: Bana vahyolunanda yenmesi haram kılınmış bir şey bulamıyorum, ancak..." (meali) âyeti bu sûrededir. :: En'âm sûresi (6:145)
+Boğulmuş, vurulmuş, düşmüş ve boynuzlanmış hayvanları haram olarak sayan âyet. :: Mâide sûresi (5:3)
+"Şarap, kumar, dikili taşlar ve fal okları şeytan işi birer pisliktir" (meali) âyeti. :: Mâide sûresi (5:90)
+Mâide sûresi 5:3'te yasaklanan fal okları. :: el-Ezlâm
+Şarap yasaklandığında ashâb (رِضْوَانُ اللَّهِ عَلَيْهِمْ) onu dökmüş, öyle ki bunlarda akmıştır. :: Medine sokakları
+Şarap yasaklandığında Hz. Ebû Talha'nın ﵁ evinde içki dağıtan ve onu döken sahâbî. :: Hz. Enes b. Mâlik ﵁
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ şarabın ilaç değil, bu olduğunu buyurmuştur (mealen). :: Hastalık
+Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ ilaç olarak şarap yapmayı soran sahâbî. :: Hz. Târık b. Süveyd ﵁
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ katıkların en iyisinin bu olduğunu buyurmuştur (mealen). :: Sirke
+Hanefî mezhebinde kendiliğinden veya işlemle sirkeye dönüşen şarap böyle olur. :: Temiz ve helal
+Şâfiî mezhebinde içine bir şey katılarak sirkeye çevrilen şarap böyle kalır. :: Necis (yalnız kendiliğinden dönüşüm temizler)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Allah'a ve âhiret gününe iman edenin bu tür sofraya oturmamasını buyurmuştur (mealen). :: Şarap dolaştırılan sofra
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ çoğunlukla pislikle beslenen hayvanın etini ve sütünü yasaklamıştır; buna bu ad verilir. :: el-Cellâle
+Şâfiî mezhebinde öldürülmesi emredilen hayvanları yemek haramdır. Beş zararlı hadîsi karga, çaylak, akrep, fare ve bunu sayar. :: Saldırgan köpek
+Şâfiî mezhebinde öldürülmesi yasak hayvanları yemek haramdır; Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ karınca, arı, hüdhüd ve bu kuşu öldürmeyi yasaklamıştır. :: Örümcek kuşu (surad)
+Kur'ân-ı Kerîm, Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ temiz şeyleri helal, bunları haram kıldığını bildirir. :: el-Habâis (pis şeyler)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ küt okun ucu değil yanı ile vurulan avın böyle olduğunu buyurmuştur. :: Yenmez (vakîz, darbeyle ölmüştür)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ vurulup sonra bunun içinde ölü bulunan avın yenmemesini, çünkü ondan ölmüş olabileceğini buyurmuştur (mealen). :: Su
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ vurulduktan günler sonra, üzerinde yalnız avcının oku bulunan avı, şu olmadıkça helal kılmıştır. :: Kokuşmuş olması
+Ehl-i kitap diyarında avlanmayı ve onların kaplarını kullanmayı soran sahâbî. :: Hz. Ebû Sa'lebe el-Huşenî ﵁
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ Hz. Ebû Sa'lebe'ye ﵁ ehl-i kitabın kaplarını ancak başka bulamazsa ve bunu yaptıktan sonra kullanmasını söyledi. :: Onları yıkamak
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ ana karnındaki yavrunun kesiminin, bunun kesimi olduğunu buyurmuştur (mealen). :: Annesinin
+Ebû Hanîfe'nin رحمة الله عليه görüşüne göre kesilen hayvanın karnında ölü bulunan yavru böyledir. :: Helal değil
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ dört hayvanın kurban olmayacağını buyurdu: tek gözlü, hasta, topal ve bu. :: Çok zayıf olan
+Kurbanlıklardaki dört kusur hadîsini rivayet eden sahâbî. :: Berâ b. Âzib (رِضْوَانُ اللَّهِ عَلَيْهِمَا)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ bu renkte iki boynuzlu koç kurban etmiştir. :: Siyahla karışık beyaz (emlah, alaca)
+Veda Haccı'nda Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ bu kadar deveyi kendi eliyle kurban etmiştir. :: 63
+Veda Haccı'nda yüz devenin geri kalanını bu sahâbî kurban etmiştir. :: Hz. Ali ﵁
+Şâfiî ve Hanbelî mezheplerinde kız çocuk için akîka bu kadar koyundur. :: Bir
+## 500
+Hanefî mezhebinde her sarhoş edici içeceğin azının da çoğunun da haram olduğuna dair muteber fetva, Ebû Hanîfe'nin bu talebesinin رحمة الله عليهما görüşüne dayanır. :: İmam Muhammed eş-Şeybânî رحمة الله عليه
+Hanefî mezhebinde üzüm şarabı (hamr) her miktarda haramdır ve aynı zamanda böyledir. :: Ağır necis (necâset-i galîza)
+Hz. Ebû Bekir ﵁ içki içmeyi bu kadar sopa ile cezalandırmıştır. :: 40
+Hz. Ömer ﵁ ashâba (رِضْوَانُ اللَّهِ عَلَيْهِمْ) danıştıktan sonra içki cezasını bu kadar sopa olarak belirledi. :: 80
+Hz. Ömer'e ﵁ içki cezasını en hafif had gibi yapmasını tavsiye eden sahâbî. :: Hz. Abdurrahman b. Avf ﵁
+Hanefî ve Mâlikî mezheplerinde içki cezası bu kadar sopadır. :: 80
+Şâfiî mezhebinde içki cezası bu kadar sopadır; devlet başkanı bunu 80'e çıkarabilir. :: 40
+Dört mezhebe göre Müslüman bir kadının veya kesimi anlayan bir çocuğun kesimi böyledir. :: Helal
+Şâfiî mezhebinde kesimden önce ağır yaralanmış hayvan, kesildiğinde bu hâlâ varsa helaldir. :: İstikrarlı hayat (hayât-ı müstakırra)
+Hanefî mezhebinde akan kan, bezeler ve öd kesesi gibi, usulüne uygun kesilmiş hayvanın yenmeyen kısımlarının sayısı. :: Yedi
+Yakalanamayan ürkek bir hayvanı bedeninin herhangi bir yerinden yaralayarak öldürmenin adı. :: Zekât-ı ıztırâr (zaruri kesim)
+Kaçan ve bir okla durdurulan deve hadîsini rivayet eden sahâbî. :: Hz. Râfi' b. Hadîc ﵁
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ kanı akıtan her şeyle kesime izin verdi; diş ve bu hariç. :: Tırnak (pençe)
+Hanefî mezhebinde hâlâ bedene bağlı olan diş veya tırnakla kesim böyledir. :: Helal değil
+Hanefîlerin kesimde besmele için delil getirdiği âyet: "Üzerine Allah'ın adı anılmayandan yemeyin" (meali). :: En'âm sûresi (6:121)
+Şâfiî mezhebinde akîkanın kemiklerinin böyle yapılmaması müstehaptır. :: Kırılmaması
+Mâlikî mezhebinde erkek çocuk için akîka bu kadar koyundur. :: Bir
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ cahiliye döneminin iki kurbanı olan fera' ve bunun olmadığını buyurmuştur (mealen). :: Atîre
+Cahiliye döneminin atîresi bu ayda kesilen bir kurbandı. :: Recep
+İmam Gazâlî'nin رحمة الله عليه İhyâ'sındaki yemek âdâbına dair kitap. :: Kitâbu Âdâbi'l-Ekl
+## tf
+Domuz eti yemek. :: Helal değil: Kur'ân-ı Kerîm onu adıyla yasaklar
+Bir ehl-i kitabın (Yahudi veya Hristiyan) usulüne uygun kestiği eti yemek. :: Helal: Mâide sûresi ehl-i kitabın yiyeceğini helal kılar
+Çekirge yemek. :: Helal (iki ölü helaldir: balık ve çekirge)
+Kesilen hayvandan akan kanı yemek. :: Helal değil: akıtılmış kan haramdır
+Boğularak ölmüş bir hayvanı yemek. :: Helal değil: münhanika Kur'ân'da haramdır
+Allah'ın adı anılarak salınan eğitilmiş av köpeğinin yakaladığı avı yemek. :: Helal: Mâide sûresi bunu helal kılar
+Deve eti yemek. :: Helal: deve helal hayvanlardandır

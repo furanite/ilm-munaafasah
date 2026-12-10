@@ -1,0 +1,264 @@
+# Turkish for isl-tajwid.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Tecvid
+## 100
+Her harfin hakkını vererek Kur'ân-ı Kerîm'i doğru okuma ilmi. :: Tecvid
+"Tecvid" kelimesi bu anlama gelen bir kökten gelir. :: Güzel ve mükemmel yapmak
+Okumaya başlamadan önce şeytandan Allah'a sığınmaya bu ad verilir. :: İstiâze (teavvüz)
+"Bismillâhirrahmânirrahîm" demeye bu ad verilir. :: Besmele
+Okurken durmaya bu ad verilir. :: Vakf
+Bir sesi uzatmaya bu ad verilir. :: Med
+Burundan çıkan genizden sese bu ad verilir. :: Gunne
+Bazı harflerin sakin olduğunda çıkardığı sarsıntılı yankı. :: Kalkale
+Kalkale harflerinin sayısı. :: 5
+Kalkale harflerini bir araya getiren ifade. :: Kutbu ced
+Harfin harekesiz olduğunu gösteren işaret. :: Cezm (sükûn)
+Harfi iki kez okutan işaret. :: Şedde
+Şeddeli olduklarında her zaman gunne ile okunan iki harf. :: Nun ve mim
+Bir harfin sesinin çıktığı, ağızda veya boğazdaki yer. :: Mahreç
+Kıraati muttasıl bir senetle aktaran hoca bu belgeyi verir. :: İcâzet
+Bir harfi kalın (ağız dolusu) okuma. :: Tefhîm
+Bir harfi ince okuma. :: Terkîk
+İki hareke miktarındaki tabii uzatma. :: Med-i tabîî
+Üç med harfi. :: Elif, vav ve ye
+Harfin üstüne konan, "e/a" sesi veren hareke. :: Üstün (fetha)
+Harfin altına konan, "i" sesi veren hareke. :: Esre (kesra)
+"U" sesi veren hareke. :: Ötre (damme)
+İsmin sonunda "-en, -in, -ün" gibi okunan çift hareke (mealen). :: Tenvin
+Harekesiz nuna bu ad verilir. :: Nûn-ı sâkin
+Harekesiz mime bu ad verilir. :: Mîm-i sâkin
+Gunnenin hareke olarak miktarı. :: 2
+Yaklaşık bir parmağı kapatıp açma süresi kadar olan med ölçü birimi. :: Hareke (sayı)
+Arap alfabesindeki harf sayısı. :: 28 (hemze ayrı sayılırsa 29)
+Boğazdan çıkan harflere bu ad verilir. :: Hurûf-ı halkıyye
+Dudaklardan çıkan harflere bu ad verilir. :: Hurûf-ı şefeviyye
+Dudak harfleri. :: Fe, vav, be ve mim
+Mushafta "burada durmak daha iyidir" anlamındaki işaret. :: Kaf-lam (kılâ)
+Mushafta "geçmek daha iyidir" anlamındaki işaret. :: Sad-lam-ye (sılâ)
+Mushafta "burada durma" anlamındaki işaret. :: Lam-elif (lâ)
+Mushaftaki "mim" işareti, burada durmanın bu olduğunu gösterir. :: Lâzım (gerekli)
+Mushaftaki "cim" işareti, burada durmanın bu olduğunu gösterir. :: Câiz (serbest)
+Harfin üstündeki küçük daire bunu gösterir. :: Okunmayan bir harf
+En yavaş hız olan, ağır ve sakin okumaya bu ad verilir. :: Tahkîk
+Orta hızda okumaya bu ad verilir. :: Tedvîr
+Kurallara uyarak hızlı okumaya bu ad verilir. :: Hadr
+Hocaya ezberden okumaya bu ad verilir. :: Arz
+Önce hocayı dinleyip sonra tekrar etmeye bu ad verilir. :: Semâ (telkîn)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Kur'ân'da mahir olanın şerefli ve itaatkâr kâtiplerle beraber olduğunu bildirdi (mealen). :: Melekler ﵈
+Kur'ân-ı Kerîm'i güzel sesle okumaya bu ad verilir. :: Tahsînü's-savt (tezyîn)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ şöyle buyurdu: "Kur'ân'ı ___ süsleyin" (mealen). :: Seslerinizle
+Okuyuştaki hatalara bu ad verilir. :: Lahn
+Harekeyi veya anlamı değiştiren açık hata. :: Lahn-ı celî
+Tecvidin ince kurallarına aykırı gizli hata. :: Lahn-ı hafî
+İbnü'l-Cezerî'ye رحمة الله عليه göre tecvidi uygulamalı öğrenmek okuyana farz-ı ayndır; teorisini öğrenmek ise budur. :: Farz-ı kifâye
+Hemze harfi boğazın bu kısmından çıkar. :: En dip kısmı (aksa'l-halk)
+## 200
+Nûn-ı sâkin ve tenvinin dört hükmü. :: İzhar, idğam, iklâb ve ihfâ
+Nûn-ı sâkini boğaz harflerinden önce açık okuma kuralı. :: İzhar-ı halkî
+İzhar için boğaz harflerinin sayısı. :: 6
+Nûn-ı sâkini be harfinden önce mim sesine çeviren kural. :: İklâb
+İklâba sebep olan tek harf. :: Be
+Nûn-ı sâkini sonraki harfe katan kural. :: İdğam
+İdğamın altı harfini bir araya getiren kelime. :: Yermelûn
+Gunneyi koruyan idğam harfleri. :: Ye, nun, mim, vav (yenmû)
+Gunnesiz idğam edilen iki harf. :: Lam ve ra
+Nûn-ı sâkini 15 harften önce gunne ile gizleme kuralı. :: İhfâ-i hakîkî
+İhfâ-i hakîkî harflerinin sayısı. :: 15
+Be harfinden önce gelen mîm-i sâkinin hükmü. :: İhfâ-i şefevî
+Başka bir mimden önce gelen mîm-i sâkinin hükmü. :: İdğam-ı şefevî (misleyn)
+Diğer bütün harflerden önce gelen mîm-i sâkinin hükmü. :: İzhar-ı şefevî
+Cemzûrî'nin رحمة الله عليه yeni başlayanlar için yazdığı meşhur tecvid manzumesi. :: Tuhfetü'l-Etfâl
+İbnü'l-Cezerî'nin رحمة الله عليه meşhur tecvid manzumesi. :: el-Mukaddimetü'l-Cezeriyye
+Lafzatullah'ın lamı bu iki harekeden sonra kalın okunur. :: Üstün ve ötre
+Lafzatullah'ın lamı bu harekeden sonra ince okunur. :: Esre
+"El-" takısının "kamerî harfler"den önce okunan lamı. :: Lâm-ı kameriyye
+"El-" takısının "şemsî harfler"e katılan lamı. :: Lâm-ı şemsiyye
+Altı boğaz harfi. :: Hemze, he, ayın, ha, gayın, hı
+Boğazın ortasından çıkan iki boğaz harfi. :: Ayın ve ha
+Boğazın ağza en yakın kısmından çıkan iki boğaz harfi. :: Gayın ve hı
+Kalkale harfleri. :: Kaf, tı, be, cim, dal
+Harf şeddeli olup üzerinde durulduğunda en kuvvetli hâlindeki kalkalenin adı. :: Kalkale-i ekber
+Kelimenin ortasındaki kalkaleye bu ad verilir. :: Kalkale-i suğrâ
+Sonda vakfederken yapılan kalkaleye bu ad verilir. :: Kalkale-i kübrâ
+Şemsî harflerin sayısı. :: 14
+Kamerî harflerin sayısı. :: 14
+Kamerî harfleri bir araya getiren ifade. :: İbği hacceke ve hâf akîmeh
+"Eş-şems" kelimesi bu tür lamın örneğidir. :: Lâm-ı şemsiyye
+"El-kamer" kelimesi bu tür lamın örneğidir. :: Lâm-ı kameriyye
+"Min ba'di" ifadesindeki iklâb örneği. :: Nun gizli bir mime dönüşür
+"Men ya'mel" bu kuralın örneğidir. :: Gunneli idğam (maa'l-gunne)
+"Min rabbihim" bu kuralın örneğidir. :: Gunnesiz idğam (bilâ gunne)
+"Min ilm" bu kuralın örneğidir. :: İzhar-ı halkî
+"Min kabl" bu kuralın örneğidir. :: İhfâ-i hakîkî
+"Termîhim bi-hicâratin" bu kuralın klasik örneğidir. :: İhfâ-i şefevî
+"Lehüm mâ" bu kuralın örneğidir. :: İdğam-ı şefevî (misleyn-i sağîr)
+"Elem tera" bu kuralın örneğidir. :: İzhar-ı şefevî
+İzhar-ı şefevî, gizlenmesin diye en çok bu iki harften önce özenle yapılır. :: Vav ve fe
+Şeddeli mim ve şeddeli nun bunu taşır. :: Gunne (2 hareke)
+Ra harfi üstün veya bu harekeyle kalın okunur. :: Ötre
+"Fir'avn" kelimesindeki gibi esreden sonra gelen sakin ra bu şekilde okunur. :: İnce (terkîk)
+Esreden sonra gelip kalın bir harften önce bulunan sakin ra kalın okunur; bu kelimedeki gibi. :: Kırtâs (ayrıca mirsâd)
+"Bismi" kelimesinden sonraki "Allah" lafzı bu lamla okunur. :: İnce (terkîk), esreden sonra
+Med-i tabîîye "asıl" med anlamında bu ad da verilir. :: Med-i aslî
+Hemze veya sükûn sebebiyle iki hareke miktarından fazla uzatılan med. :: Med-i fer'î
+Med-i fer'înin iki sebebi. :: Hemze ve sükûn
+Med-i ivazda vakıf hâlinde iki üstünlü tenvin bununla değiştirilir. :: Elif (2 hareke)
+Yuvarlak te (tâ-i merbûta) ile biten kelimede durulunca bu harf gibi okunur. :: He (h sesi)
+Bir kelimede durulunca son harekesi buna dönüşür. :: Cezm (sükûn)
+Sadece söze başlarken okunan hemzenin adı. :: Hemze-i vasl
+Her zaman okunan hemzenin adı. :: Hemze-i kat'
+"El-" takısındaki hemze-i vasl, başlarken her zaman bu harekeyle okunur. :: Üstün (fetha)
+Ra harfi bu harekeyi taşıdığında ince okunur. :: Esre
+Hafs'ın رحمة الله عليه kıraatini aldığı hocası. :: Âsım b. Ebü'n-Nücûd رحمة الله عليه
+Bir kârinin okuyuşunun Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ ulaştığı zincirin adı. :: Sened
+h. 1409 (m. 1988) yılında vefat eden, "mücevved" tarzıyla tanınan meşhur Mısırlı kâri. :: Abdülbâsıt Abdüssamed رحمة الله عليه
+## 300
+Aynı kelimede med harfinden sonra hemze gelince yapılan uzatma. :: Med-i muttasıl (vâcib)
+Med harfi bir kelimenin sonunda, hemze sonraki kelimenin başında olunca yapılan uzatma. :: Med-i munfasıl (câiz)
+Med harfinden sonra her hâlde kalan bir sükûn gelince yapılan uzatma. :: Med-i lâzım
+Sükûn sadece kelime üzerinde durulduğu için geldiğinde yapılan uzatma. :: Med-i ârız li's-sükûn
+Med-i lâzımın hareke olarak miktarı. :: 6
+Med-i ârız li's-sükûnda caiz olan uzunluklar (hareke). :: 2, 4 veya 6
+"Âmenû" kelimesindeki gibi hemzeden sonra gelen med harfinin uzatılması. :: Med-i bedel
+Üstünden sonra gelen sakin vav ve ye harfleri. :: Hurûf-ı lîn
+İbnü'l-Cezerî'nin رحمة الله عليه tasnifinde ana mahreç bölgelerinin sayısı. :: 5
+İbnü'l-Cezerî'nin رحمة الله عليه tasnifinde ayrıntılı mahreçlerin sayısı. :: 17
+Med harflerinin çıktığı ağız ve boğazdaki boşluk. :: el-Cevf
+Gunnenin mahreci olan burun boşluğu. :: el-Hayşûm
+Her zaman kalın okunan yedi harf. :: İsti'lâ harfleri (hussa dağtın kız)
+Dilin damağa doğru yükselmesi sıfatı. :: İsti'lâ
+Dilin aşağıda kalması sıfatı. :: İstifâl
+Sesi nefesle birlikte akan harfin sıfatı. :: Hems
+Hems harflerini bir araya getiren ifade. :: Fehassehû şahsun sekete
+Sesin kuvvetlice hapsedildiği sıfat. :: Şiddet
+Şiddet harflerini bir araya getiren ifade. :: Ecidü katin bekete
+İstitâle (dilin kenarı boyunca uzama) sıfatına sahip harf. :: Dad
+Hafs'ın رحمة الله عليه Şâtıbiyye tarikinden okuyuşunda med-i muttasıl bu kadar hareke uzatılır. :: 4 veya 5
+Hafs'ın رحمة الله عليه Şâtıbiyye tarikinden okuyuşunda med-i munfasıl. :: 4 veya 5 (Tayyibe tarikiyle kısaltılabilir)
+Hafs'ın رحمة الله عليه okuyuşunda med-i bedel bu kadar hareke okunur. :: 2
+"Havf" kelimesindeki gibi vakıf hâlinde (ârız) med-i lîn. :: 2, 4 veya 6 hareke
+Med-i lâzımın dört çeşidi. :: Kelimî müsakkal, kelimî muhaffef, harfî müsakkal, harfî muhaffef
+Yûnus Sûresi'ndeki (iki yerde) "âl'âne" bu med-i lâzımın örneğidir. :: Kelimî muhaffef
+Nâziât Sûresi'ndeki "et-tâmme" bu med-i lâzımın örneğidir. :: Kelimî müsakkal
+"Elif Lâm Mîm"de, son harfi olan mim sonraki "Mîm"e idğam edilen "Lâm" bu türdendir. :: Harfî müsakkal
+Sûre başındaki elif harfi bu kadar hareke uzatılır. :: Hiç (uzatılmaz)
+İki hareke uzatılan sûre başı harfleri bu ifadede toplanır. :: Hayy tahur (ha, ye, tı, he, ra)
+Kaf harfinin mahreci. :: Dilin en dibi ile yumuşak damak
+Kef harfinin mahreci. :: Kafın biraz altı, biraz önü
+Cim, şın ve ye harflerinin mahreci. :: Dilin ortası ile damak
+Dad harfinin mahreci. :: Dilin kenar(lar)ı ile üst azı dişleri
+Lam harfinin mahreci. :: Dilin ön kenarı ile diş etleri
+Te, dal ve tı harfleri buradan çıkar. :: Dilin ucu ile üst ön dişlerin dipleri
+Zı, zel ve se harfleri buradan çıkar. :: Dilin ucu ile üst ön dişlerin uçları
+Sad, ze ve sin harfleri buradan çıkar. :: Dilin ucu, alt ön dişlerin yakını
+Fe harfinin mahreci. :: Alt dudağın içi ile üst ön dişlerin uçları
+Gunne en güçlü (en tam) hâlinde bu durumda bulunur. :: Müşedded (şeddeli nun veya mim)
+Rihâvet (gevşeklik) sıfatı sesin bunu yapması demektir. :: Akmak (devam etmek)
+Hemsin (fısıltının) zıddı. :: Cehr (sesin duyulması)
+İtbâkın zıddı. :: İnfitâh
+İzlâkın zıddı. :: İsmât
+İnhirâf (sapma) sıfatı bu iki harftedir. :: Lam ve ra
+Lîn (yumuşaklık) sıfatı vav ve ye harflerinde, bu durumda olduklarında bulunur. :: Üstünden sonra sakin olduklarında
+İbnü'l-Cezerî'nin رحمة الله عليه manzumesinde "Kur'ân'ı tecvidle okumayan ___" denir (mealen). :: Günahkârdır (âsim)
+Kalın harflerin kuvvet sırası bu grupla başlar. :: İtbâk harfleri (sad, dad, tı, zı)
+Elifin kalınlık ve incelikte kendinden önceki harfe uymasının adı. :: Tâbi' (uyan)
+"Ene" kelimesindeki elif gibi sondaki "okunmayan" harfler vakıfta okunur, ama bu durumda düşer. :: Vasl (geçerken)
+Okuyucunun ihtiyaç olmadan, uygun bir yerde kendi seçtiği durak. :: Vakf-ı ihtiyârî
+Kur'ân'ın ağır ağır, tane tane okunmasını emreden Müzzemmil Sûresi âyeti. :: Kur'ân-ı Kerîm 73:4
+İki yerde gelen üç noktalı işaretin adı; bunlardan birinde durulabilir ama ikisinde birden durulmaz. :: Muânaka vakfı (teânuku'l-vakf)
+Kur'ân'ın tamamının birkaç kıraatle "mürettel" kaydıyla tanınan, h. 1401 (m. 1980) yılında vefat eden Mısırlı kâri. :: Mahmûd Halîl el-Husarî رحمة الله عليه
+## 400
+Sad, ze ve sin harflerindeki ıslık sıfatı. :: Safîr
+Şın harfindeki yayılma sıfatı. :: Tefeşşî
+Ra harfindeki, okuyanın hafif tuttuğu tekrar (titreşim) sıfatı. :: Tekrîr
+Dört harfteki örtme sıfatı (dil damağa kapanır). :: İtbâk
+İtbâkın dört harfi. :: Sad, dad, tı, zı
+Aynı iki harf arasındaki idğam. :: İdğam-ı misleyn
+Mahreci aynı, sıfatları farklı iki harf arasındaki idğam; te harfinin dala idğamı gibi. :: İdğam-ı mütecâniseyn
+Mahreçleri yakın iki harf arasındaki idğam; lamın raya idğamı gibi. :: İdğam-ı mütekâribeyn
+Birinci harfin tamamen kaybolduğu idğam türü. :: İdğam-ı kâmil
+Birinci harfin bazı sıfatının kaldığı idğam türü; nunun vava gunneyle idğamı gibi. :: İdğam-ı nâkıs
+"Dünyâ" gibi, nûn-ı sâkinin tek kelimede vav veya ye ile buluştuğu ve açık okunduğu dört kelime. :: İzhar-ı mutlak
+Anlamın tamamlandığı ve sonrasıyla bağlantının olmadığı yerde durma. :: Vakf-ı tâm
+Anlamı tam olan ama sonrasına anlamca bağlı olan durak. :: Vakf-ı kâfî
+Anlamı bozduğu veya kopardığı için caiz olmayan durak. :: Vakf-ı kabîh
+Kehf Sûresi'ndeki "ıvecâ" kelimesinde Hafs'ın رحمة الله عليه yaptığı gibi, nefes almadan yapılan kısa duraklama. :: Sekte
+Hafs'ın رحمة الله عليه Şâtıbiyye tarikinden okuyuşundaki vâcib sektelerin sayısı. :: 4
+Bir öğrenciyi sınamak veya öğretmek için bir kelimede durma. :: Vakf-ı ihtibârî
+Nefes yetmediği için durma. :: Vakf-ı ıztırârî
+Durduktan sonra uygun bir yerden yeniden başlamaya bu ad verilir. :: İbtidâ
+Hafs'ın رحمة الله عليه imâle (elifi yeye doğru meylettirme) ile okuduğu tek kelime. :: Mecrâhâ (11:41)
+Hafs'ın رحمة الله عليه dört sektesi: "ıvecâ" (Kehf), "merkadinâ" (Yâsîn), "men râk" (Kıyâme) ve bu. :: "Bel râne" (Mutaffifîn)
+"Men râk" bu sûrededir. :: Kıyâme Sûresi
+"Bel râne" bu sûrededir. :: Mutaffifîn Sûresi
+"Merkadinâ" bu sûrededir. :: Yâsîn Sûresi
+Hafs رحمة الله عليه, Şâtıbiyye tarikiyle "nûn ve'l-kalem"deki nunu bu kuralla okur. :: İzhar
+Hafs رحمة الله عليه, "Yâsîn ve'l-Kur'ân"da "sîn"in nununu bu kuralla okur. :: İzhar
+Hafs رحمة الله عليه, Hûd Sûresi'ndeki "irkeb meanâ"da be harfini bu kuralla okur. :: Mime idğam
+Hafs رحمة الله عليه, A'râf Sûresi'ndeki "yelhes zâlike"de bu kuralı uygular. :: İdğam (se harfinin zele idğamı)
+Neml Sûresi'ndeki "ehattu"da kalın tı ince te harfine idğam edilir ama bu sıfatını korur. :: İtbâk (örtme) sıfatı
+Mürselât Sûresi'ndeki "elem nahlukkum"da kaf, kef harfine tercih edilen bu şekilde idğam edilir. :: Tam (kâmil)
+Rûm Sûresi'ndeki "da'f" kelimesi Hafs رحمة الله عليه tarafından üstün veya bu harekeyle okunabilir. :: Ötre
+Tûr Sûresi'ndeki "el-musaytırûn" kelimesi Hafs رحمة الله عليه tarafından sin veya bu harfle okunur. :: Sad
+Bakara Sûresi'ndeki "yebsutu" kelimesi sad ile yazılır ama Hafs رحمة الله عليه bunu şu harfle okur. :: Sin
+Gâşiye Sûresi'ndeki "bi-musaytır" kelimesi Hafs رحمة الله عليه tarafından bu harfle okunur. :: Sad
+İnsân Sûresi'ndeki "selâsile" kelimesinde Hafs رحمة الله عليه elifle veya bu şekilde durabilir. :: Elifsiz (lam cezimli)
+"Ene" (ben) kelimesi geçerken kısa okunur; elifi sadece bu durumda okunur. :: Vakıfta (dururken)
+Kehf Sûresi'ndeki "lâkinne huve"de "lâkinne"nin elifi sadece bu durumda okunur. :: Vakıfta (dururken)
+Fiillerdeki hemze-i vasl, üçüncü harf bunu taşıyınca ötre ile okunur. :: Asli bir ötre
+"İbn" ve "ism" gibi isimlerdeki hemze-i vasl, başlarken bu harekeyle okunur. :: Esre
+"Âzzekereyni"deki gibi ikinci hemzesi "el-" takısının hemze-i vasl olduğu iki hemze, ibdâl veya bununla okunabilir. :: Teshîl
+Yûsuf Sûresi'ndeki "te'mennâ"nın nununun hükmü işmâm ya da budur (ihtilâs). :: Revm
+Revm, vakıfta bir harekenin bir kısmını, yaklaşık bu kadarını okumaktır. :: Üçte biri
+Vakıfta işmâm, sükûndan sonra dudakları bu olmadan yuvarlamaktır. :: Ses
+Revm sadece bu iki harekede caizdir. :: Ötre ve esre
+Vakıfta işmâm sadece bu harekede caizdir. :: Ötre
+"Cezeriyye" manzumesini yazan âlim, on kıraat hakkında bu daha büyük manzumeyi de yazdı. :: Tayyibetü'n-Neşr
+Zekeriyyâ el-Ensârî'nin رحمة الله عليه Cezeriyye'yi açıklayan kitabı. :: ed-Dekâiku'l-Muhkeme
+İbnü'l-Cezerî'nin رحمة الله عليه, manzumesinin özetlediği on kıraat hakkındaki kitabı. :: en-Neşr fi'l-Kırââti'l-Aşr
+## 500
+Hafs'ın رحمة الله عليه okuyuşunda Yûsuf Sûresi'nde işmâm (dudakları yuvarlama) ile okunan kelime. :: Te'mennâ (12:11)
+Hafs'ın رحمة الله عليه okuyuşunda Fussılet Sûresi'nde ikinci hemzesi teshîl (yumuşatma) ile okunan kelime. :: E'cemiyyun (41:44)
+"Elif Lâm Mîm"deki "Lâm" gibi sûre başı harflerindeki med. :: Med-i lâzım harfî
+Sûre başlarında altı hareke uzatılan harfleri toplayan ifade. :: Nakas asaluküm
+Sûre başlarında iki hareke okunan harfleri toplayan ifade. :: Hayy tahur
+Sûre başlarında dört veya altı hareke okunabilen harf. :: Ayın
+"Ed-dâllîn"deki gibi, kelime içinde med harfinden sonra şeddeli bir sükûn gelince yapılan med. :: Med-i lâzım kelimî müsakkal
+"İnnehû huve"deki gibi iki hareke arasında kalan müzekker zamir hesinin meddi. :: Med-i sıla
+Ardından hemze gelince munfasıl gibi uzatılan sıla meddi. :: Sıla-i tavîle
+Hafs'ın رحمة الله عليه sükûndan sonra gelmesine rağmen hesini uzattığı Furkân Sûresi'ndeki kelime. :: Fîhî mühânâ (25:69)
+Hafs'ın رحمة الله عليه Şâtıbiyye tarikindeki olağan uzunluk olan, munfasılın dört veya beş hareke uzatılması. :: Tavassut
+Tuhfetü'l-Etfâl'in müellifi Süleyman el-Cemzûrî رحمة الله عليه bu hicrî yüzyılda yaşadı. :: h. 12. yüzyıl (m. 18. yüzyıl)
+Fe, ra, mim, nun, lam ve be harflerinin akıcılık sıfatı. :: İzlâk
+İzlâk harflerini toplayan ifade. :: Ferre min lübb
+Lam, nun, ayın, mim ve ra harflerinde bulunan, şiddet ile rihâvet arasındaki sıfat. :: Tavassut (beyniyye)
+Tavassut harflerini toplayan ifade. :: Lin umer
+Hafs b. Süleyman رحمة الله عليه bu yıl vefat etti. :: h. 180 (m. 796)
+Rââiyye manzumesi ilk tecvid eserleri arasında yer alan, h. 325 (m. 937) yılında vefat eden erken dönem âlim. :: Ebû Müzâhim el-Hâkânî رحمة الله عليه
+Tecvide dair er-Riâye'yi yazan, h. 437 (m. 1045) yılında vefat eden âlim. :: Mekkî b. Ebû Tâlib el-Kaysî رحمة الله عليه
+Ebû Amr ed-Dânî رحمة الله عليه tecvide dair bu kitabı yazdı. :: et-Tahdîd fi'l-İtkân ve't-Tecvîd
+Şâtıbî رحمة الله عليه, Osmanî hat (resm-i Mushaf) hakkında bu adla bir manzume de yazdı. :: Akîletü Etrâbi'l-Kasâid
+Hafs'ın tam senedi: Hafs, Âsım'dan, o Ebû Abdurrahman es-Sülemî'den رحمة الله عليهم, o da bu sahâbîlerden (رِضْوَانُ اللَّهِ عَلَيْهِمْ). :: Hz. Ali, Hz. Osman, Zeyd, Übey ve İbn Mes'ûd (رِضْوَانُ اللَّهِ عَلَيْهِمْ)
+Âsım'ın رحمة الله عليه İbn Mes'ûd'dan ﵁ aldığı ikinci hocası; Şu'be'nin رحمة الله عليه rivayeti onun yoluyla gelir. :: Zir b. Hubeyş رحمة الله عليه
+Hafs'ın رحمة الله عليه Şâtıbiyye yoluyla gelen okuyuşuna bu "tarik" adı verilir. :: Şâtıbiyye tariki
+Hafs'ın رحمة الله عليه daha çok seçenek sunan geniş tariki bu manzume yoluyla gelir. :: Tayyibetü'n-Neşr
+Munfasılın iki hareke (kasr) okunması Hafs'a رحمة الله عليه bu tarikle caizdir. :: Tayyibetü'n-Neşr
+Hafs'ın رحمة الله عليه bazı tariklerinde med-i muttasıl için caiz olan en uzun med. :: 6 hareke
+Verş'in رحمة الله عليه okuyuşunda med-i bedel 2, 4 veya bu kadar hareke okunur. :: 6
+Verş'in رحمة الله عليه okuyuşunda esreden veya sakin yeden sonra gelen ra çoğunlukla bu şekilde okunur. :: İnce (terkîk)
+Verş'in رحمة الله عليه okuyuşunda lam, bu üç harften sonra kalın okunur. :: Sad, tı ve zı (kalın harfler)
+Verş'in رحمة الله عليه birçok kelimede hemzeyi yumuşatması veya değiştirmesinin adı. :: Tahfîfü'l-hemz (ibdâl, teshîl, nakl)
+Verş'te رحمة الله عليه hemzenin harekesini kendinden önceki sakin harfe aktarmaya bu ad verilir. :: Nakl
+"Aleyhimû"daki gibi çoğul mimini bir vavla bağlamak, Kālûn رحمة الله عليه için ihtiyaridir ve buna bu ad verilir. :: Sılatü mîmi'l-cem'
+Yedi kâriden Fâtiha'daki "mâliki" kelimesini elifsiz (meliki) okuyanların sayısı. :: 5
+Âsım ve Kisâî رحمة الله عليهما Fâtiha'daki bu kelimeyi elifle okur. :: Mâliki (Sahibi)
+"Es-sırât" kelimesini sad ile ze arasında bir sesle (işmâm) okuyan Kûfeli kâri. :: Hamza رحمة الله عليه
+Kunbül رحمة الله عليه "es-sırât" kelimesini bu harfle okur. :: Sin
+Yediye eklenip onu tamamlayan üç kâri. :: Ebû Ca'fer, Ya'kūb ve Halef رحمة الله عليهم
+İbnü'l-Cezerî'nin رحمة الله عليه ek üç kıraat hakkındaki manzumesi. :: ed-Dürretü'l-Mudıyye
+Ek üç kâriden Medineli olanı. :: Ebû Ca'fer رحمة الله عليه
+Ek üç kâriden Basralı olanı. :: Ya'kūb el-Hadramî رحمة الله عليه
+Halef el-Âşir, yedi kâriden bu kârinin de râvisiydi. :: Hamza رحمة الله عليه
+Gunne, nun ve mimin bu türden bir karşılığı olmayan sıfatıdır. :: Zıddı
+Cezeriyye'de zıddı olan sıfatların sayısı. :: 5 çift (10)
+Cezeriyye'de zıddı olmayan sıfatların sayısı. :: 7
+İbnü'l-Cezerî رحمة الله عليه bu şehirde vefat etti. :: Şîraz

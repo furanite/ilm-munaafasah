@@ -29,7 +29,7 @@ const speakable = (text: string) => text.replace(/\{img:[^}]*\}/g, '').replace(/
  * Reads `text` aloud. `versions` are the clue's other languages: if any of them names a Prophet or Companion or
  * holds Qur'anic text, the host reads it, even if this language's wording happens to leave the sign out.
  */
-export function speakClue(text: string, lang: 'en' | 'ar' | 'ur', versions: (string | undefined)[] = []) {
+export function speakClue(text: string, lang: 'en' | 'ar' | 'ur' | 'tr', versions: (string | undefined)[] = []) {
   if (!enabled || !voiceAvailable() || !text || [text, ...versions].some((v) => v && hostReads(v))) return
   const say = speakable(text)
   if (!say) return
@@ -38,10 +38,10 @@ export function speakClue(text: string, lang: 'en' | 'ar' | 'ur', versions: (str
     synth.cancel()
     const u = new SpeechSynthesisUtterance(say)
     const script = /[؀-ۿ]/.test(say)
-    const want = lang === 'ur' && script ? 'ur' : lang === 'ar' || script ? 'ar' : 'en'
+    const want = lang === 'ur' && script ? 'ur' : lang === 'ar' || script ? 'ar' : lang === 'tr' ? 'tr' : 'en'
     const v = synth.getVoices().find((x) => x.lang.toLowerCase().startsWith(want) && x.default) ?? synth.getVoices().find((x) => x.lang.toLowerCase().startsWith(want))
     if (v) u.voice = v
-    u.lang = v?.lang ?? (want === 'ar' ? 'ar-SA' : want === 'ur' ? 'ur-PK' : 'en-GB')
+    u.lang = v?.lang ?? (want === 'ar' ? 'ar-SA' : want === 'ur' ? 'ur-PK' : want === 'tr' ? 'tr-TR' : 'en-GB')
     u.rate = 0.9
     synth.speak(u)
   } catch {

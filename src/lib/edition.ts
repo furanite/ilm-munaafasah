@@ -6,15 +6,17 @@ export const HOST_EDITION = import.meta.env.VITE_EDITION === 'host'
 /** The Islamic look (Munaafasatul Ilm): Islamic logo marks, ornaments, theme names and the Garden theme. */
 export const ISLAMIC_SET = import.meta.env.VITE_THEMESET === 'islamic'
 
-/** Urdu is offered on Munaafasatul Ilm only. */
+/** Urdu and Turkish are offered on Munaafasatul Ilm only. */
 export const URDU = ISLAMIC_SET
+export const TURKISH = ISLAMIC_SET
 
 /** The app's name. The Islamic site (Munaafasatul Ilm) sets VITE_APP_NAME and VITE_APP_NAME_AR in `npm run build:islamic`. */
 export const APP_NAME: string = import.meta.env.VITE_APP_NAME || 'Get Grilled'
 export const APP_NAME_AR: string = import.meta.env.VITE_APP_NAME_AR || APP_NAME
 /** True when the app has its own Arabic name (then the logo shows it, not the Get Grilled tagline). */
 export const HAS_AR_NAME = APP_NAME_AR !== APP_NAME
-export const appName = (lang: 'en' | 'ar' | 'ur') => (lang === 'en' ? APP_NAME : APP_NAME_AR)
+/** The Latin-letter name for English and Turkish, the Arabic-letter name for Arabic and Urdu. */
+export const appName = (lang: 'en' | 'ar' | 'ur' | 'tr') => (lang === 'en' || lang === 'tr' ? APP_NAME : APP_NAME_AR)
 
 /** What the audience screen needs to know about the clue the host has open. */
 export interface Live {

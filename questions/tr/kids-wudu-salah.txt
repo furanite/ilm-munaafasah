@@ -1,0 +1,256 @@
+# Turkish for kids-wudu-salah.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Abdest ve Namaz
+## 100
+Namazdan önce yaptığımız yıkanmanın adı. :: Abdest
+Günde kılınan namazların sayısı. :: 5
+Şafak vaktinde, güneş doğmadan önce kılınan namaz. :: Sabah namazı
+Öğle vaktinden hemen sonra kılınan namaz. :: Öğle namazı
+İkindi vaktinde kılınan namaz. :: İkindi namazı
+Güneş batar batmaz kılınan namaz. :: Akşam namazı
+Gece kılınan namaz. :: Yatsı namazı
+Namaz kılarken döndüğümüz yön. :: Kıble (Kâbe'ye doğru)
+Birçok kişinin üzerinde namaz kıldığı örtü. :: Seccade
+Namazı kıldıran kişi. :: İmam
+Cuma günü camide kılınan özel namaz. :: Cuma namazı
+Namaza bunu söyleyerek başlarız. :: Allâhu Ekber
+Namazda alnımızı yere koymak. :: Secde
+Ellerimiz dizlerimizde öne eğilmek. :: Rükû
+Namazı sağa ve sola dönüp bunu söyleyerek bitiririz. :: Es-selâmü aleyküm ve rahmetullah
+Kıyam, rükû ve iki secdeden oluşan bir namaz birimi. :: Bir rekât
+Abdestten önce kalbimizde bunu yaparız: onu Allah için yapmaya karar veririz. :: Niyet
+Abdestin başında ellerimizi bu kadar kez yıkarız. :: 3
+Abdestte ıslak ellerimizle bunu meshederiz. :: Başımızı
+Abdestte parmaklarımızla bunları da meshederiz. :: Kulaklarımızı
+Abdest suyu böyle olmalıdır. :: Temiz
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ abdest alırken bundan çok az kullanırdı. :: Su
+Bunu alırken bile suyu israf etmemeliyiz. :: Abdest
+Namaz kıldığımız elbiselerimiz böyle olmalıdır. :: Temiz
+Namaz kıldığımız yer böyle olmalıdır. :: Temiz
+Namaz vakti gelince bunu duyarız. :: Ezan
+Ezandaki "Hayye ale'l-felâh" sözü bize buna gel der. :: Kurtuluşa
+Sabah ezanında şunu da duyarız: "Namaz ___ daha hayırlıdır" (anlamı). :: Uykudan
+Ezan bu kadar "Allâhu Ekber" ile başlar. :: 4 (Mâlikî mezhebinde 2)
+Ezan bununla biter. :: Lâ ilâhe illallah
+Namazda dosdoğru bu yöne dönerek dururuz. :: Kıble
+Namazda bu yere bakarız. :: Secde yerine
+Rükûda ellerimizi bunların üzerine koyarız. :: Dizlerimizin
+Secdede burunla birlikte bu da yere değer. :: Alın
+Secdede vücudumuzun bu kadar uzvu yere değer. :: 7
+Cemaatle saflarda birbirimizle böyle dururuz. :: Omuz omuza, sıkı sıkı
+Namazı kıldıran kişi burada durur. :: Önde
+İmam "Allâhu Ekber" deyince biz bunu yaparız. :: Ona uyarız (ondan sonra)
+İmam "gayri'l-mağdûbi aleyhim ve le'd-dâllîn" deyince biz bunu söyleriz. :: Âmîn
+Camiye böyle yürümeliyiz. :: Sakin sakin (koşmadan)
+Âlimlerin çoğuna göre cuma namazı bu vakittedir. :: Öğle vakti
+Kadınlar ve kızlar evde veya bu yerde namaz kılabilir. :: Cami
+Bu kişinin önünden geçmemeliyiz. :: Namaz kılan birinin
+Sabah namazı bundan öncedir. :: Güneşin doğması
+Akşam namazı bundan hemen sonradır. :: Güneşin batması
+Kaç namaz 4 rekâttır? :: 3 (öğle, ikindi, yatsı)
+Kaç namaz 2 rekâttır? :: 1 (sabah)
+Kalbi sakin ve huzurlu olarak namaz kılmaya verilen ad. :: Huşû
+Ezandaki "Hayye ale's-salâh" sözünün anlamı. :: Namaza gelin
+İki bayram sabahı kılınan namaz. :: Bayram namazı
+## 200
+Abdestte yüzümüzü, dirseklere kadar kollarımızı yıkar, başımızı mesheder ve bunu yıkarız. :: Ayaklarımızı (topuklarla birlikte)
+Sabah namazının farzının rekât sayısı. :: 2
+Akşam namazının farzının rekât sayısı. :: 3
+Öğle namazının farzının rekât sayısı. :: 4
+Yatsı namazının farzının rekât sayısı. :: 4
+İkindi namazının farzının rekât sayısı. :: 4
+Su olmadığında temiz toprakla yapılan mesh. :: Teyemmüm
+Ezan okuyan kişi. :: Müezzin
+Ezan okumasıyla meşhur sahâbî. :: Hz. Bilâl ﵁
+Namaz başlamadan hemen önce okunan ikinci çağrı. :: Kamet
+Bir imamın arkasında birlikte namaz kılmaya verilen ad. :: Cemaat
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, cemaatle kılınan namazın tek başına kılınandan bu kadar kat daha üstün olduğunu bildirdi. :: 27
+Namazın sonunda teşehhüd okumak için oturmak. :: Oturuş (ka'de)
+Her rekâtta okumamız gereken sûre. :: Fâtiha sûresi
+"Sübhâne Rabbiye'l-Azîm" sözünü bu durumda söyleriz. :: Rükû
+"Sübhâne Rabbiye'l-A'lâ" sözünü bu durumda söyleriz. :: Secde
+Abdestte ellerden sonra yıkanan ilk yer. :: Ağız (ağza su vermek)
+Yüzden sonra kollarımızı bunlara kadar yıkarız. :: Dirseklere
+Başı meshettikten sonra ayaklarımızı bunlara kadar yıkarız. :: Topuklara (aşık kemiklerine)
+Ellerimizde ve ayaklarımızda bunların arasını da yıkarız. :: Parmakların
+Abdestten sonraki dua bununla başlar. :: Eşhedü en lâ ilâhe illallah
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, güzelce abdest alıp kelime-i şehâdet getiren kişiye cennetin bu kadar kapısının açılacağını bildirdi. :: 8
+Bütün vücudu yıkamanın adı. :: Gusül
+Gusül, bu haftalık namazdan önce sünnettir. :: Cuma namazı
+Teyemmüm, temiz toprakla yüzü ve bunları meshetmektir. :: Elleri
+Su olmadığında veya su bunu yapacaksa teyemmüm caizdir. :: Sana zarar verecekse (hastayken)
+Teyemmümde temiz toprağa bunlarla vururuz. :: Ellerimizle (avuçlarımızla)
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ kullanmayı sevdiği diş çubuğu. :: Misvak
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ buyurdu: Ümmetime zor gelmeseydi, onlara her ___ önce misvak kullanmalarını emrederdim. :: Namazdan
+Tuvalete girmeden önce bundan korunmak için dua ederiz. :: Kötülükten (erkek ve dişi şeytanlardan)
+Tuvaletten çıkarken bu kelimeyi söyleriz. :: Gufrâneke (Senden bağışlanma dilerim)
+Tuvaletten sonra suyla temizlenmenin adı. :: İstincâ
+Açık arazide tuvalet ihtiyacımızı giderirken bu yöne dönmemeliyiz. :: Kıble
+İlk rekâtta iftitah tekbirinden sonra kısa bir dua okuruz (Mâlikî mezhebinde okunmaz), sonra bunu okuruz. :: Fâtiha sûresi
+İlk iki rekâtta Fâtiha'dan sonra bunu okuruz. :: Başka bir sûre (veya birkaç âyet)
+Rükûdan sonra dimdik ayakta durmanın adı. :: İ'tidâl (kavme)
+İki secde arasında bunu yaparız. :: Kısaca otururuz
+İki secde arasında "Rabbiğfir lî" diyerek bunu isteriz. :: Bağışlanma
+Teşehhüdde bu parmağımızla işaret ederiz. :: Şehadet parmağı (sağ elin)
+Namazdan sonra bu kadar kez "Estağfirullah" deriz. :: 3
+Namazdan sonra 33 kez Sübhânallah, 33 kez Elhamdülillah ve bu kadar kez Allâhu Ekber deriz. :: 33 (veya 34)
+Her namazdan sonra Âyetü'l-Kürsî okuyanı cennete girmekten ancak bu alıkoyar. :: Ölüm
+Farz namazlarla birlikte kılınan sünnet namazlar. :: Revâtib sünnetler
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, günde bu kadar rekât sünnet kılana Allah'ın cennette bir ev yapacağını bildirdi. :: 12
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ ezan okumak için Hz. Bilâl'i ﵁ seçti, çünkü onun sesi böyleydi. :: Gür ve güzel
+Cuma günü erken gelmeli, en güzel elbiselerimizi giymeli ve bunu kullanmalıyız. :: Güzel koku (ve misvak)
+İmam hutbe okurken böyle olmalıyız. :: Sessiz
+Hutbe sırasında birine "Sus" demek bile budur. :: Yanlıştır (sevabını azaltır)
+Bayram namazının başında fazladan bunlar vardır. :: Tekbirler
+Ramazan'da kılınan özel gece namazı. :: Teravih
+Mi'rac gecesinde farz kılınan namaz. :: Günlük 5 vakit namaz
+Gece yolculuğuna ve göklere yükselişe verilen ad. :: İsrâ ve Mi'rac
+Mi'rac gecesinde namazlar önce 50 idi, sonra bu kadar oldu. :: 5
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ buyurdu: "Kişi ile küfür arasında ___ terk etmek vardır" (anlamı). :: Namazı
+## 300
+Abdestte önce bu taraftan başlarız. :: Sağ taraf
+Her uzvu bu kadar kez yıkamak sünnettir. :: 3
+Abdestte ağza su vermenin adı. :: Mazmaza
+Abdestte burna su vermenin adı. :: İstinşak
+Tuvalete gitmek, derin uyumak ve yel çıkması abdeste bunu yapar. :: Bozar
+Ayakları yıkamak yerine deri mestlerin üzerine meshetmek. :: Mestler üzerine mesh
+Tek sayıda rekâtı olan gece namazı. :: Vitir
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, bu iki rekâtın dünyadan ve içindeki her şeyden daha hayırlı olduğunu bildirdi. :: Sabah namazının 2 rekât sünneti
+Namazın başındaki "Allâhu Ekber" sözüne verilen ad. :: İftitah tekbiri
+"Semiallâhu limen hamideh" bunu yaparken söylenir. :: Rükûdan kalkarken
+Yolcu 4 rekâtlı namazları bu kadar rekâta kısaltabilir. :: 2
+Allah'tan yağmur istemek için kılınan namaz. :: Yağmur duası namazı (istiskā)
+Abdesti bozan şeylere verilen ad. :: Abdesti bozan şeyler (nevâkız)
+Hanefî mezhebinde abdestin dört farzı: yüz, kollar, başın bir kısmını meshetmek ve bu. :: Ayaklar
+Yolcu için mestler üzerine mesh bu kadar gün caizdir. :: 3 gün ve geceleri (Mâlikî mezhebi belli bir süre koymaz)
+Evinde olan kişi için mestler üzerine mesh bu kadar süre caizdir. :: 1 gün ve gecesi (Mâlikî mezhebi belli bir süre koymaz)
+Meshin mestin altına değil üstüne yapılacağını öğreten sahâbî. :: Hz. Ali b. Ebû Tâlib ﵁
+Kılınması mutlaka gereken namazlara verilen ad. :: Farz
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ neredeyse hiç terk etmediği sünnete verilen ad. :: Sünnet-i müekkede
+Öğle ve ikindide namaz sözlerini içinden okumaya verilen ad. :: Gizli okuma (sır)
+Sabah, akşam ve yatsıda imam bu rekâtlarda sesli okur. :: İlk iki rekâtta
+Kaçırılan namazı sonra kılmaya verilen ad. :: Kaza
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ buyurdu: Uyuyup namazı kaçıran veya unutan, bu olunca onu kılsın. :: Hatırlayınca
+Güneş bunu yaparken namaz kılmamalıyız. :: Doğarken veya batarken (ya da tam tepedeyken)
+Temiz ayakkabılarla namaz kılan kişi. :: Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ
+Sünnete göre çocuk safta burada durur. :: Erkeklerin arkasında; yalnızsa imamın yanında
+İki kişi birlikte namaz kılarsa, imama uyan kişi imamın bu tarafında durur. :: Sağ tarafında
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ soluna duran ve Onun ﷺ sağına alınan sahâbî. :: Hz. Abdullah b. Abbas (رِضْوَانُ اللَّهِ عَلَيْهِمَا)
+Vitir namazında ayakta okunan duaya (Hanefî mezhebinde bütün yıl) verilen ad. :: Kunut
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ Hz. Hasan'a ﵁ "Allâhümme'hdinî" diye başlayan vitir duasını öğretti; anlamı budur. :: Allah'ım, bana hidayet ver
+Hz. Âişe'nin ﵂ bildirdiğine göre Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ Ramazan'da ve Ramazan dışında gece bu kadar rekât kılardı. :: 11
+İnsanları teravih için tek bir imamın arkasında toplayan sahâbî. :: Hz. Ömer b. Hattâb ﵁
+Savaşta korku namazında ordu namazı böyle kılar. :: Gruplar hâlinde, sırayla
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, O ﷺ böyleyken namazı oturarak kıldı. :: Hastayken (veya yaralıyken)
+Oturamayan kişi namazı böyle kılabilir. :: Yan yatarak
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ buyurdu: "Ayakta kıl; gücün yetmezse" böyle kıl (anlamı). :: Oturarak
+Binek üzerinde nafile namaz kılarken Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ bu yöne dönerdi. :: Hayvan nereye gidiyorsa oraya
+Namazda vücudun örtülmesine verilen ad. :: Avret yerini örtmek (setr-i avret)
+Kur'ân-ı Kerîm, ziynetimizi her birinin yanında almamızı emreder (meali); bu neresidir? :: Mescid (namaz yeri)
+Bir gündeki farz rekâtların toplamı. :: 17
+## 400
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ namazın anahtarının bu olduğunu bildirdi (mana olarak). :: Temizlik (abdest)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, abdest aldığımızda bunların suyla birlikte döküldüğünü bildirdi (mana olarak). :: Günahlarımız
+O Gün müminlerin bu yerleri abdestten dolayı parlayacak (mana olarak). :: Yüzleri, elleri ve ayakları
+Seçim yaparken Allah'tan yardım istemek için kılınan namaz. :: İstihâre namazı
+Güneş veya ay tutulduğunda kılınan namaz. :: Küsûf namazı
+Vefat eden bir Müslüman için kılınan namaz. :: Cenaze namazı
+Cenaze namazında rükû ve secde yoktur, yalnızca bunlar vardır. :: Tekbirler (ayakta)
+Camiye girince oturmadan önce kılınan iki rekât. :: Tahiyyetü'l-mescid
+Namazın bir kısmını unutursan yaptığın secde. :: Sehiv secdesi
+Kur'ân-ı Kerîm'in bazı âyetlerini okuyunca yapılan secde. :: Tilâvet secdesi
+Güneş doğduktan sonra, kuşluk vaktinde kılınan namaz. :: Kuşluk namazı (duhâ)
+İnsanlar uyurken kılınan gece namazı. :: Teheccüd (gece namazı)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ geceleri, Onun ﷺ bu uzuvları şişinceye kadar namaz kılardı. :: Onun ﷺ mübarek ayakları
+Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ ayakları şişinceye kadar neden namaz kıldığı sorulunca O ﷺ: "___ bir kul olmayayım mı?" buyurdu (anlamı). :: Şükreden
+Yolculukta öğleyi ikindiyle birlikte kılmanın adı. :: Cem' (birleştirme)
+Hutbe bu namazdan sonra değil, önce okunur. :: Cuma namazı
+Bir sahâbî, bu ümmetin kaybedeceği ilk ilmin namazdaki bu hâl olduğunu söyledi: kalbin Allah’a yönelip saygıyla sükûn bulması. :: Huşû
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ en kötü hırsızın bundan çalan kişi olduğunu bildirdi. :: Kendi namazından
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, en kötü hırsızın rükûsunu ve bunu tam yapmayarak namazından çaldığını bildirdi. :: Secdesini
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ bir adama üç kez: "Dön, namazını kıl; çünkü sen" bunu yapmadın, dedi (anlamı). :: Namaz kılmadın
+"Dön, namazını kıl; çünkü sen namaz kılmadın" denilen adamın hadisine, namazını böyle kılan adamın hadisi denir (anlamı). :: Kötü kılan (el-müsî' salâtehû)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ namazı kötü kılan adama her harekette durup sakinleşmesini öğretti; bu sakinliğin adı. :: Ta'dîl-i erkân (tuma'nîne)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ buyurdu: "Saflarınızı düzeltin; çünkü safları düzeltmek ___ parçasıdır" (anlamı). :: Namazı tam kılmanın
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ erkekler için en hayırlı safın bu olduğunu bildirdi. :: İlk saf
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ buyurdu: İnsanlar ezanın ve ilk safın sevabını bilselerdi, bunun için bunları çekerlerdi. :: Kura
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, o Gün müezzinlerin bunlarının en uzun olacağını bildirdi. :: Boyunları
+Ezanı duyunca tekrar ederiz; ama "Hayye alâ" sözlerinde bunu söyleriz. :: Lâ havle ve lâ kuvvete illâ billâh
+Ezandan sonraki duada Allah'tan Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ vesîleyi ve bunu vermesini isteriz. :: Fazîlet (ve övülmüş makam)
+Ezandan sonraki duayı okuyan, Sevgilimiz ve Efendimiz Hz. Muhammed'den ﷺ buna kavuşur. :: Onun ﷺ şefaatine
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, camiye yürürken her adımın bir derece yükselttiğini ve bunu sildiğini bildirdi. :: Bir günahı
+Melekler ﵈, kişi bu yerde kaldığı sürece ona dua eder. :: Namaz kıldığı yer
+Yatsıyı cemaatle kılan gecenin yarısını namazla geçirmiş gibidir; sabahı da kılarsa bunu. :: Bütün geceyi
+Kur'ân-ı Kerîm, namazı kısaltmayı ilk olarak yolcular bundan korktuğunda anar. :: Tehlike
+Hz. Ömer ﵁ güvende iken neden kısalttığımızı sordu; Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ bunun Allah'tan bir bu olduğunu söyledi. :: Sadaka
+Başka mezheplerle birlikte bu mezhep de camide yağmurda namazları birleştirmeye izin verir. :: Şâfiî mezhebi
+Küsûf namazında Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ her rekâtta bu kadar rükû yaptı. :: 2
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, güneşin ve ayın bunun için tutulmadığını bildirdi. :: Kimsenin ölümü veya hayatı
+Medine'de güneş tutulduğu gün insanlar bunun, Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ bu oğlunun vefatı yüzünden olduğunu düşündüler. :: Hz. İbrahim ﵇
+Yağmur duası namazında Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ bunu ters çevirdi. :: Onun ﷺ ridâsı (üst örtüsü)
+İstihâre duasında Allah'tan, Kendi bu sıfatıyla bizim için seçmesini isteriz. :: İlmiyle
+İstihâre duasını rivayet eden sahâbî. :: Hz. Câbir b. Abdullah (رِضْوَانُ اللَّهِ عَلَيْهِمَا)
+Sehiv secdesi bu kadar secdedir. :: 2
+Cenaze namazında bu kadar tekbir vardır. :: 4
+Cenaze namazında ilk tekbirden sonra bunu okuruz (Şâfiî ve Hanbelî mezhepleri). :: Fâtiha sûresi
+Cenaze namazında ikinci tekbirden sonra Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ bunları göndeririz. :: Salavât
+Cenaze namazında üçüncü tekbirden sonra bu kişi için dua ederiz. :: Vefat eden kişi
+Cenaze namazına ve defne katılan bu sevaplardan iki tane alır. :: Kırat (her biri bir dağ gibi)
+Çoğunluğa göre yatsı namazı, bu gökten kaybolunca başlar. :: Kızıllık (gün batımının ışığı)
+Ezanın sözlerini rüyasında gören sahâbî. :: Hz. Abdullah b. Zeyd ﵁
+Bu mezhebe göre deve eti yemek abdesti bozar. :: Hanbelî mezhebi
+## 500
+"Beni nasıl namaz kılarken gördüyseniz öyle kılın" (anlamı) hadisini bize bildiren sahâbî. :: Hz. Mâlik b. Huveyris ﵁
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ buyurdu: Kapınızın önünden bir nehir aksa ve günde beş kez onda yıkansanız, üzerinizde bu kalır mı? :: Hiç kir kalmaz (5 vakit namazın günahları silmesi gibi)
+Hadise göre Kur'ân-ı Kerîm'in "orta namaz" dediği namaz (anlamı). :: İkindi namazı
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ çocuklara bu yaşta namaza başlamalarını öğretti. :: 7
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, kulun Rabbine en yakın olduğu anın bu durumda olduğu an olduğunu bildirdi. :: Secde
+Oturuşta okunan, "et-Tahiyyâtü lillâh" ile başlayan sözler. :: Teşehhüd (Ettehiyyâtü)
+Son oturuşta Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ, Hz. İbrahim'e ﵇ getirilen salâvat gibi getirilen salâvat. :: Salli-Bârik duaları (salât-ı İbrâhîmiyye)
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ elini tutarak teşehhüdü öğrettiği sahâbî. :: Hz. Abdullah b. Mes'ûd ﵁
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, bu vakitte yapılan duanın geri çevrilmediğini bildirdi. :: Ezan ile kamet arasında
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, sabah namazını kılanın bunun altında olduğunu bildirdi. :: Allah'ın koruması
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, temizliğin imanın bu kadarı olduğunu bildirdi. :: Yarısı
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ münafıklara en ağır gelen namazlar dediği iki namaz. :: Sabah ve yatsı
+İki "serin" namazı kılan cennete girer; bunlar bu namazlardır. :: Sabah ve ikindi
+Allah bir kudsî hadiste buyurur: "Kulum Bana, ___ daha sevimli bir şeyle yaklaşmaz" (anlamı). :: Farzlardan
+Kudsî hadiste kul, farzlardan sonra Allah onu sevinceye kadar bunlarla yaklaşmaya devam eder. :: Nafileler
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ buyurdu: O Gün farz namaz eksik çıkarsa Allah bunlara bakılmasını söyler. :: Nafile namazlar
+Halk arasında bir söz (hadis değil): "Senin için ___ önce namazını kıl" (anlamı). :: Cenaze namazı kılınmadan
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ buyurdu: İkindiyi kaçıran, bunlarını kaybetmiş gibidir. :: Ailesini ve malını
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ buyurdu: "Gözümün nuru ___ kılındı" (anlamı). :: Namazda
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ Hz. Bilâl'e ﵁ derdi ki: "Bizi ___ rahatlat". :: Namazla
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ Mekke'nin fethedildiği gün bu kadar rekât kuşluk namazı kıldı. :: 8
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, insanın her ekleminin her gün bir sadaka borcu olduğunu ve bu namazın iki rekâtının onu karşıladığını bildirdi. :: Kuşluk namazı
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, farzlardan sonra en faziletli namazın bu olduğunu bildirdi. :: Gece namazı
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Rabbimizin, celâline yakışır şekilde, gecenin bu kısmında dünya semâsına "indiğini" bildirdi (anlamı). :: Son üçte biri
+Gecenin son üçte biri hadisinde Allah buyurur: Kim Bana dua ediyor ki bunu yapayım (anlamı)? :: Onun duasına icabet edeyim
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Allah'a en sevimli namazın bu mübarek peygamberin ﵇ namazı olduğunu bildirdi. :: Hz. Davud ﵇
+Hz. Davud ﵇ gecenin yarısını uyur, üçte birini namazla geçirir ve bu kadarını uyurdu. :: Altıda birini
+Kur'ân-ı Kerîm bize sabırla ve başka bir şeyle yardım dilememizi emreder (meali); o nedir? :: Namaz
+Kur'ân-ı Kerîm'e göre namaz bunlardan alıkoyar. :: Çirkin ve kötü işlerden
+Kur'ân-ı Kerîm'e göre kurtuluşa eren müminler namazlarında böyledir. :: Huşû içinde (hâşiûn)
+Kur'ân-ı Kerîm namazlara ve özellikle birine devam etmemizi emreder (meali); hangisine? :: Orta namaza
+Hz. Cebrail ﵇, Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ vakitleri öğretmek için Ona ﷺ bu yerde namaz kıldırdı. :: Kâbe'nin yanında
+Hz. Cebrail ﵇, vakitleri öğretmek için Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ beş namazın her birini bu kadar gün kıldırdı. :: 2
+Çoğunluğa göre öğle vakti, bir şeyin gölgesi bu uzunlukta olunca biter. :: Kendi boyu kadar
+Hanefî mezhebinde (Ebû Hanîfe'nin رحمة الله عليه görüşü) ikindi vakti gölge bu uzunlukta olunca başlar. :: Kendi boyunun iki katı
+Ezan bu yılda İslâm'ın bir parçası oldu. :: Yaygın görüşe göre h. 1 (m. 622); bazılarına göre h. 2
+Kıble bu yılda Kudüs'ten Kâbe'ye çevrildi. :: h. 2 (m. 624)
+Kıble Kâbe'ye çevrilmeden önce Müslümanlar buraya doğru namaz kılarlardı. :: Beytü'l-Makdis (Kudüs)
+Bilinen bir rivayete göre namaz sırasında kıblenin değiştiği mescid. :: Mescid-i Kıbleteyn
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, yeryüzünün Onun ﷺ için mescid ve bu kılındığını bildirdi. :: Temizlenme aracı
+Namaz kılınmayan yerler arasında kabristanlar ve bunlar vardır. :: Hamamlar
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ buyurdu: "Benim mescidimde kılınan namaz, başka yerlerde kılınan ___ namazdan daha hayırlıdır" (anlamı). :: 1.000
+Mescid-i Haram'da kılınan namaz bu kadar namaza denktir. :: 100.000
+İbadet için yolculuk yapılan üç mescid. :: Mescid-i Haram, Mescid-i Nebevî, Mescid-i Aksâ
+Kuba Mescidi'nde 2 rekât namaz kılmak buna denktir. :: Bir umre
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ buyurdu: "Kulun ilk hesaba çekileceği şey" budur (anlamı). :: Namaz
+Bu mezhebe göre çok kan akması abdesti bozar. :: Hanefî mezhebi
+Bu mezhebe göre namazda yüksek sesle gülmek abdesti bozar. :: Hanefî mezhebi
+Bu mezhebe göre mahrem olmayan bir kadına dokunmak abdesti bozar. :: Şâfiî mezhebi
+Bu mezhepte abdestin uzuvlarını sırayla yıkamak farzdır. :: Şâfiî mezhebi (Hanbelî de)
+Hz. Ömer'in ﵁ teravihi kıldırmak için seçtiği sahâbî. :: Hz. Übey b. Kâ'b ﵁
+"Ayakta kıl; gücün yetmezse oturarak" (anlamı) denilen sahâbî. :: Hz. İmrân b. Husayn ﵁
+Hanefî mezhebi gerçek birleştirmeye (cem') yalnızca bu iki yerde izin verir. :: Arafat ve Müzdelife
+Mâlikî mezhebinde yolcu, yaklaşık bu kadar mesafe yol alınca namazı kısaltır. :: Yaklaşık 80 km (4 berîd)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ bir gün öğleyi veya ikindiyi unutarak 2 rekât kıldı; "Namaz kısaldı mı?" diye soran sahâbî (anlamı). :: Hz. Zülyedeyn ﵁

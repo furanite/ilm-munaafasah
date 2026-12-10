@@ -1,0 +1,124 @@
+# Turkish for isl-iman.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: İmanın Şartları
+## 100
+İmanın şartlarının sayısı. :: 6
+İslâm'ın şartlarının sayısı. :: 5
+Allah'ın birliğine inanmaya bu ad verilir. :: Tevhid
+İmanın ilk şartı. :: Allah'a iman
+Nurdan yaratılmış bu varlıklara inanmak imanın şartlarındandır. :: Melekler ﵈
+İndirilmiş kutsal kitaplara inanma şartı. :: Kitaplara iman
+Bir mesajla gönderilenlere inanma şartı. :: Mübarek peygamberlere ﵈ iman
+Hesap gününe inanma şartı. :: Ahiret gününe iman
+Hayrın ve şerrin Allah'ın takdiriyle olduğuna inanma şartı. :: Kadere iman
+İman şehadetine bu ad verilir. :: Kelime-i şehâdet
+Allah'a ortak koşmak, en büyük günah. :: Şirk
+Tevhidi dört âyette özetleyen sûre. :: İhlâs Sûresi
+Hz. Musa'ya ﵇ verilen kitap. :: Tevrat
+Hz. İsa'ya ﵇ verilen kitap. :: İncil
+Hz. Davud'a ﵇ verilen kitap. :: Zebur
+İndirilen kitapların sonuncusu. :: Kur'ân-ı Kerîm
+Mübarek peygamberlerin ve resullerin ﵈ sonuncusu. :: Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ
+"Hâtemü'n-nebiyyîn" unvanı bu anlama gelir. :: Mübarek peygamberlerin ﵈ sonuncusu (mührü)
+Allah'ı görüyormuş gibi doğruyu yapmak; dinin üçüncü mertebesi. :: İhsan
+Vahiy meleği. :: Hz. Cebrail ﵇
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Allah'ın bu kadar ismi olduğunu, onları ezberleyip koruyanın cennete gireceğini bildirdi (mealen). :: 99
+Kur'ân-ı Kerîm'e göre Allah cinleri ve insanları ancak bunun için yarattı (meali). :: Kendisine kulluk etmeleri için
+Kelime-i şehâdetten sonra İslâm'ın ikinci şartı. :: Namaz
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ bugüne kadar devam eden en büyük mucizesi. :: Kur'ân-ı Kerîm
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ Hz. Übey b. Kâ'b'a ﵁ bildirdiği, Kur'ân'ın en büyük âyeti. :: Âyetü'l-Kürsî (2:255)
+Melekler ﵈ yemez, içmez; erkek de değildir, bu da değildir. :: Dişi
+## 200
+Sûra üfleyecek melek ﵇. :: Hz. İsrafil ﵇
+Yağmur ve rızıkla görevli melek ﵇. :: Hz. Mikail ﵇
+Ölüm meleği ﵇ Kur'ân-ı Kerîm'de bu vasıfla anılır. :: Melekü'l-mevt ﵇
+İnsanın amellerini yazan iki melek ﵉. :: Kirâmen Kâtibîn ﵈
+Kabirde ölüyü sorguya çeken iki melek ﵉. :: Münker ve Nekir ﵉
+Kur'ân-ı Kerîm'de adı geçen cehennem bekçisi. :: Hz. Mâlik ﵇
+Hz. İbrahim'e ﵇ verilen sahifeler. :: İbrahim'in sahifeleri (Suhuf-ı İbrahim)
+Azim sahibi mübarek resullere ﵈ bu ad verilir. :: Ülü'l-azm
+Azim sahibi beş mübarek resul ﵈. :: Nuh, İbrahim, Musa, İsa ﵈ ve Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ
+Kur'ân-ı Kerîm'de adı geçen mübarek peygamberlerin ﵈ sayısı. :: 25
+Allah'ın ortağı olmaksızın bir olma sıfatı. :: Vahdâniyyet
+Allah'ın başlangıcı olmama sıfatı. :: Kıdem
+Allah'ın sonu olmama sıfatı. :: Bekâ
+Allah'ın yarattığı hiçbir şeye benzememe sıfatının adı. :: Muhâlefetün li'l-havâdis
+"O'nun benzeri hiçbir şey yoktur" (meali) âyeti bu sûrededir. :: Şûrâ Sûresi (42:11)
+Allah'ın hiçbir şeye ve hiç kimseye muhtaç olmama sıfatının adı. :: Kıyâm bi-nefsihî (zatıyla kâim olma)
+Bir peygamberin olağan düzeni aşan olağanüstü hâline bu ad verilir. :: Mucize
+Salih bir veliye ihsan edilen olağanüstü hâle bu ad verilir. :: Keramet
+Mübarek peygamberleri ﵈ günahtan koruyan sıfatın adı. :: İsmet
+Tahâvî'nin رحمة الله عليه akidesine göre iman, dil ile ikrar ve budur. :: Kalp ile tasdik
+Kur'ân-ı Kerîm'de, o gün Rabbinin Arş'ını onların üstünde bu kadar meleğin taşıyacağı bildirilir (meali). :: Sekiz
+A'lâ Sûresi'nin sonunda (meali) sahifeleri Hz. İbrahim'in ﵇ sahifeleriyle birlikte anılan mübarek peygamber ﵇. :: Hz. Musa ﵇
+Allah'ın dostları, iman eden ve buna sahip olanlardır (meali). :: Takvâ (Allah'a karşı sorumluluk bilinci)
+Sa'deddin et-Teftâzânî'nin رحمة الله عليه el-Akâidü'n-Nesefiyye üzerine yazdığı meşhur şerh. :: Şerhu'l-Akâidi'n-Nesefiyye
+Kıyamet gününde Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ havuzu. :: Havz (Kevser)
+Hz. Zekeriyya ﵇, Hz. Meryem'in ﵍ mihrabına her girişinde yanında bunu bulurdu. :: Rızık (Allah'tan)
+## 300
+h. 324 (m. 936) yılında vefat eden Eş'arî itikad mezhebinin kurucusu. :: İmam Ebü'l-Hasan el-Eş'arî رحمة الله عليه
+h. 333 (m. 944) yılında vefat eden, Semerkantlı Mâtürîdî itikad mezhebinin kurucusu. :: İmam Ebû Mansûr el-Mâtürîdî رحمة الله عليه
+İmam Ebû Ca'fer et-Tahâvî'nin رحمة الله عليه kısa akaid metni. :: el-Akîdetü't-Tahâviyye
+Necmeddin Ömer en-Nesefî'nin رحمة الله عليه Hanefî akaid metni. :: el-Akâidü'n-Nesefiyye
+İbrahim el-Lekānî'nin رحمة الله عليه akaid manzumesi. :: Cevheretü't-Tevhîd
+Muhammed b. Yûsuf es-Senûsî'nin رحمة الله عليه, es-Senûsiyye diye de anılan kısa akaid metni. :: Ümmü'l-Berâhîn
+İmam-ı Âzam Ebû Hanîfe'ye رحمة الله عليه nispet edilen akaid kitabı. :: el-Fıkhu'l-Ekber
+Senûsî'nin رحمة الله عليه listesinde Allah için vâcib olan sıfatların sayısı. :: 20
+20 sıfattan sadece bu sıfata nefsiyye (zâtî) denir. :: Vücûd (varlık)
+Meânî sıfatları denilen yedi sıfat. :: Kudret, irade, ilim, hayat, semi', basar ve kelâm
+Sonraki akaid manzumelerine göre mübarek resullerin ﵈ vâcib sıfatları arasında sıdk, emanet, tebliğ ve bu vardır. :: Fetânet (akıllılık)
+"Ehl-i Sünnet ve'l-Cemâat" terimi, sünnet ehli ve bunun ehli demektir. :: Ana topluluk (cemaat)
+Âlimlere göre Allah'ın kelâmı olarak Kur'ân-ı Kerîm budur. :: Mahlûk değildir (yaratılmamıştır)
+Ehl-i Sünnet'in kabul ettiği, cennette Allah'ı görme anlamındaki terim. :: Rü'yetullah
+Büyük günah işleyip tevbe etmeden ölen mü'min hakkında Ehl-i Sünnet'in görüşü. :: Yine mü'mindir, durumu Allah'a kalmıştır
+Kıyamet gününde Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ verilecek büyük şefaat. :: Şefâat-i uzmâ
+Birçok Eş'arî âlim imanı özünde bu şekilde tanımlar. :: Kalp ile tasdik
+Ahmed el-Merzûkî'nin رحمة الله عليه yeni başlayanlar için "Halkın Akidesi" (anlamı) adlı akaid manzumesi. :: Akîdetü'l-Avâm
+Büyük günah sebebiyle Müslümanları tekfir eden ve Hz. Ali'ye ﵁ isyan eden fırka. :: Hâricîler
+## 400
+İmam Gazâlî'nin رحمة الله عليه hocası Cüveynî'nin رحمة الله عليه unvanı. :: İmâmü'l-Haremeyn
+Senûsî رحمة الله عليه sıfatları dört gruba ayırır: nefsiyye, selbiyye, meânî ve bu. :: Ma'neviyye
+Senûsî'nin رحمة الله عليه listesindeki selbî sıfatların sayısı. :: 5
+Selbî sıfatlar kıdem, bekâ, muhâlefet, kıyâm bi-nefsihî ve budur. :: Vahdâniyyet
+Bütün yaratılmışlar gibi bir başlangıcı olan şey için kullanılan terim. :: Hâdis (sonradan olan)
+Sonradan olan âlemden Allah'ın varlığına getirilen delile bu ad verilir. :: Hudûs delili
+"Allah'ın eli" gibi âyetler için selef ve halefin iki yolu: anlamı Allah'a havale etmek ve bu. :: Te'vil (yorumlama)
+Benzetmeyi reddederek bu tür âyetlerin anlamını Allah'a havale etmeye bu ad verilir. :: Tefvîz
+İnsan fiilleri hakkında Eş'arî görüşü: Allah onları yaratır, insan da bunu yapar. :: Kesbeder (kesb)
+İnsanların kendi fiillerini yarattığını söyleyen, Ehl-i Sünnet'in karşı çıktığı fırka. :: Mu'tezile
+İnsanın hiçbir seçimi olmadığını söyleyen fırka. :: Cebriyye
+İmanla birlikte amellerin önemi olmadığını söyleyen fırka. :: Mürcie
+Abdülkāhir el-Bağdâdî'nin رحمة الله عليه fırkalar hakkındaki kitabı. :: el-Fark beyne'l-Fırak
+Şehristânî'nin رحمة الله عليه dinler ve mezhepler hakkındaki kitabı. :: el-Milel ve'n-Nihal
+İmam Gazâlî'nin رحمة الله عليه akaidde orta yol hakkındaki kitabı. :: el-İktisâd fi'l-İ'tikâd
+İmâmü'l-Haremeyn el-Cüveynî'nin رحمة الله عليه akaid kitabı. :: el-İrşâd
+et-Temhîd'i yazan, h. 403 (m. 1013) yılında vefat eden Basralı ve Bağdatlı Eş'arî âlim. :: Kādî Ebû Bekir el-Bâkıllânî رحمة الله عليه
+Ebü'l-Muîn en-Nesefî'nin رحمة الله عليه Mâtürîdî akaid kitabı. :: Tebsıratü'l-Edille
+İbn Asâkir'in رحمة الله عليه İmam Eş'arî'yi رحمة الله عليه savunan kitabı. :: Tebyînü Kezibi'l-Müfterî
+Senûsî'nin رحمة الله عليه akidesinde mübarek resuller ﵈ için caiz olan, rütbelerini düşürmeyen beşerî hâllerdir; mesela bunlar. :: Yemek, evlenmek ve hastalanmak
+İmam Gazâlî'nin رحمة الله عليه İhyâ'nın ikinci kitabındaki akaid bölümü. :: Kavâidü'l-Akāid
+Aklî hükmün üç çeşidi: vâcib, müstahîl ve bu. :: Câiz (mümkün)
+Tahâvî رحمة الله عليه akidesinin bu üç imamın yolunu izlediğini söyler. :: Ebû Hanîfe, Ebû Yûsuf ve Muhammed eş-Şeybânî رحمة الله عليهم
+Mâtürîdîlerin eklediği, var etme anlamındaki ek sıfat. :: Tekvîn
+On sekiz mübarek peygamberin ﵈ adını art arda anan sûre. :: En'âm Sûresi (6:83-86)
+## 500
+İmam Mâtürîdî'nin رحمة الله عليه bizzat yazdığı Mâtürîdî akaid kitabı. :: Kitâbü't-Tevhîd
+İbnü'l-Hümâm'ın رحمة الله عليه akaide dair Hanefî eseri. :: el-Müsâyere
+Aliyyü'l-Kārî'nin رحمة الله عليه el-Fıkhu'l-Ekber üzerine yazdığı şerh. :: Minehu'r-Ravzi'l-Ezher
+Bâcûrî'nin رحمة الله عليه Cevheretü't-Tevhîd üzerine yazdığı şerh. :: Tuhfetü'l-Mürîd
+Tuhfetü'l-Mürîd'i yazan, h. 1276 (m. 1860) yılında vefat eden Ezher şeyhi. :: İbrahim el-Bâcûrî رحمة الله عليه
+Kemâleddin el-Beyâzî'nin رحمة الله عليه Eş'arîler ile Mâtürîdîler arasındaki meseleleri sıralayan kitabı. :: İşârâtü'l-Merâm
+Mâtürîdî görüşüne göre mü'min, bu ifadeyi eklemeden "Ben mü'minim" der (mealen). :: "İnşallah"
+Eş'arî رحمة الله عليه yaklaşık bu yaşa kadar Mu'tezilî idi. :: 40
+Eş'arî'nin رحمة الله عليه Mu'tezile'deki hocası, aynı zamanda üvey babası. :: Ebû Ali el-Cübbâî
+Eş'arî'nin رحمة الله عليه Müslümanların görüşleri hakkındaki kitabı. :: Makālâtü'l-İslâmiyyîn
+Eş'arî'nin رحمة الله عليه akaide dair kitabı el-İbâne, bunun esasları hakkındadır. :: Din (Usûlü'd-Diyâne)
+Mâtürîdî'nin Ebû Hanîfe'ye رحمة الله عليه uzanan silsiledeki hocası. :: Ebû Nasr el-İyâzî رحمة الله عليه
+el-Esmâ ve's-Sıfât'ı yazan Nişaburlu Eş'arî âlim. :: İmam Beyhakī رحمة الله عليه
+"Bed'ü'l-Emâlî" akaid manzumesini yazan Hanefî âlim. :: Sirâceddin el-Ûşî رحمة الله عليه
+Birçok Eş'arîye göre ergenliğe ulaşan kişinin ilk vazifesinin adı. :: Allah'ı bilmek (marifet)
+"el-Harîdetü'l-Behiyye" akaid manzumesini yazan Mâlikî sûfî âlim. :: Ahmed ed-Derdîr رحمة الله عليه
+İmam Senûsî رحمة الله عليه bugünkü Cezayir'in bu şehrinde yaşadı. :: Tilimsan
+Fahreddin er-Râzî'nin رحمة الله عليه Allah'ın tenzihini savunan kitabı. :: Esâsü't-Takdîs
+Seyfeddin el-Âmidî'nin رحمة الله عليه Eş'arî kelâmının büyük eseri. :: Ebkâru'l-Efkâr
+Nûreddin es-Sâbûnî'nin رحمة الله عليه kısa Mâtürîdî akaid kitabı. :: el-Bidâye mine'l-Kifâye
+Ebü'l-Yüsr el-Pezdevî'nin رحمة الله عليه din esasları hakkındaki Mâtürîdî kitabı. :: Usûlü'd-Dîn

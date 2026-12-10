@@ -365,7 +365,7 @@ function ClueCard({ t, lang, game, open, onJudge, onSteal, onClose, onState, tim
   // Read-aloud (when switched on): the clue is read once it is on show.
   useEffect(() => {
     if (intro || phase !== 'open') return
-    speakClue(q, lang, [clue.q, clue.qAr, clue.qUr])
+    speakClue(q, lang, [clue.q, clue.qAr, clue.qUr, clue.qTr])
     return () => stopSpeaking()
   }, [intro, phase, q, lang, clue])
 

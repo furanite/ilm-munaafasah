@@ -12,7 +12,7 @@ import { CatIcon } from './Brand'
 import { sfx } from '../lib/sound'
 import { burstAt } from '../lib/fx'
 import { qLen } from '../lib/qlen'
-import { qOf, aOf, nameOf } from '../lib/lang'
+import { qOf, aOf, nameOf, itemIn } from '../lib/lang'
 
 /** False for a second tap within half a second of the last one (a double tap), so it can't act on the next, unseen question. */
 function tapOnce(last: { current: number }): boolean {
@@ -348,7 +348,7 @@ export function ModeRound({ t, lang, game, setGame, onDone, hasFinal }: Props) {
   const items = round?.items ?? []
   const mode = round?.mode ?? 'tf'
   const st = game.modeState
-  const item = st ? items[st.i] : undefined
+  const item = st && items[st.i] ? itemIn(items[st.i], lang) : undefined
   const done = !!st && (st.done || st.i >= items.length)
   const shown = st?.shown ?? 1
   const worth = item ? (mode === 'clues' ? cluePoints(item, st?.revealed ? cluesOf(item).length : shown) : MODE_VALUE) : 0

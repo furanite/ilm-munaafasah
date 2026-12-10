@@ -1,0 +1,255 @@
+# Turkish for isl-sawm.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Fıkıh: Oruç
+## 100
+Orucun Arapçası. :: Savm (Sıyâm)
+Farz orucun tutulduğu ay. :: Ramazan
+Şafaktan önce yenen yemek. :: Sahur
+Güneş batınca orucu açan yemek. :: İftar
+Oruç bu vakitte başlar. :: Fecr-i sâdık (tan yerinin ağarması)
+Oruç bu vakitte biter. :: Güneşin batması
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ orucunu bunlarla ya da suyla açardı. :: Hurma
+Ramazan'ın sonundaki bayram. :: Ramazan Bayramı
+Ramazan Bayramı'ndan önce verilen sadaka. :: Fitre (sadaka-i fıtr)
+Ramazan ayı bunun görülmesiyle başlar. :: Hilal (yeni ay)
+"Oruç, sizden öncekilere farz kılındığı gibi size de farz kılındı" (meali) âyeti bu sûrededir. :: Bakara sûresi (2:183)
+Bakara 2:183'te bildirilen orucun amacı. :: Takvâya ermeniz
+Cumhura göre oruçluyken unutarak yemek oruca bunu yapar. :: Hiçbir şey; oruç geçerlidir
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ oruç tutanlar için cennette bu adda bir kapı olduğunu buyurdu. :: Reyyân
+Son on gecede ibadet için mescidde kalmak. :: İtikâf
+Yolcu Ramazan'da bunu yapıp sonra kazâ edebilir. :: Orucu açmak (tutmamak)
+Hasta Ramazan'da bunu yapıp sonra kazâ edebilir. :: Orucu açmak (tutmamak)
+Âlimlerin çoğuna göre oruç tutamayacak kadar yaşlı olanın orucunun yerine bu geçer. :: Fidye (her gün için bir fakiri doyurmak)
+Bayram günü oruç tutmanın hükmü. :: Haram
+Kur'ân-ı Kerîm'in indirildiği Ramazan gecesi. :: Kadir Gecesi
+Kadir Gecesi'nin adını taşıyan sûre. :: Kadr sûresi
+Bakara sûresinin bildirdiğine göre Kur'ân-ı Kerîm'in indirildiği ay. :: Ramazan
+Bir kamerî aydaki gün sayısı: 29 veya bu. :: 30
+Ramazan hilali bulut yüzünden görünmezse Şaban bu kadar güne tamamlanır. :: 30
+Ramazan'da yatsıdan sonra kılınan nafile gece namazı. :: Teravih
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ inanarak ve sevabını umarak Ramazan gecelerini ihya edenin bunun bağışlanacağını buyurdu (mealen). :: Geçmiş günahları
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ Ramazan'da cennet kapılarının açıldığını ve bunların zincirlendiğini buyurdu (mealen). :: Şeytanlar
+Oruç, tan yerinin ağarmasından güneşin batışına kadar yemeyi, içmeyi ve bunu terk etmektir. :: Eşler arası ilişki
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ oruçlunun iki sevinci olduğunu buyurdu: orucunu açtığında ve bunu yaptığında. :: Rabbine kavuştuğunda
+Ramazan orucu ergen, akıllı ve böyle olan her Müslümana farzdır. :: Güç yetiren (hasta ve yolcu olmayan)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ orucun insanı günahtan koruyan bu olduğunu buyurdu (mealen). :: Bir kalkan (cünne)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ biri oruçluya sataşırsa onun bunu söylemesini buyurdu (mealen). :: "Ben oruçluyum"
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ bir oruçluya iftar ettirenin bunu kazanacağını buyurdu (mealen). :: Onun sevabı kadar, onunkinden eksiltilmeden
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ, taze bulunursa orucunu açtığı meyve. :: Taze hurma (rutab)
+Ramazan'dan önceki ay. :: Şaban
+Ramazan'dan sonraki ay. :: Şevval
+Ramazan'ın sonundaki bayram namazı bu tarihte kılınır. :: 1 Şevval
+Âşûrâ gününün de içinde bulunduğu, İslâmî yılın ilk ayı. :: Muharrem
+Farz olarak değil, gönüllü olarak tutulan oruç. :: Nafile oruç (savmü't-tatavvu')
+Çocuklara alışsınlar diye ergenlikten önce oruç öğretilir; Sahâbe (رِضْوَانُ اللَّهِ عَلَيْهِمْ) bunu bu günde yapardı. :: Âşûrâ
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ insanların en cömerdiydi; en çok da bu ayda. :: Ramazan
+Ramazan'da Hz. Cebrail ﵇ her gece Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ ile bunu yapmak için buluşurdu. :: Onunla ﷺ Kur'ân'ı karşılıklı okumak (mukabele)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ Ramazan'da umre yapmanın sevapta buna denk olduğunu buyurdu (mealen). :: Onunla ﷺ birlikte hac
+Ramazan'ın son on gecesinde Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ kuşağını sıkı bağlar ve bunu yapardı. :: Geceyi ibadetle ihya eder, ailesini uyandırırdı
+Ramazan ayı bu takvimin dokuzuncu ayıdır. :: Hicrî (kamerî) takvim
+Gayrimüslimin orucu, o bunu yapmadıkça geçerli olmaz. :: Müslüman olmak
+Oruç bir çocuğa bu noktada farz olur. :: Ergenlik (bulûğ)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ inanarak ve sevabını umarak Ramazan orucunu tutanın bunun bağışlanacağını buyurdu (mealen). :: Geçmiş günahları
+Zilhiccenin 9'unda tutulan nafile oruç. :: Arefe günü orucu
+Muharremin 10'unda tutulan nafile oruç. :: Âşûrâ
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ Ramazan'dan sonra bu ayda altı gün oruç tutmanın bütün yılı oruçla geçirmek gibi olduğunu buyurdu (mealen). :: Şevval
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ haftanın bu iki gününde oruç tutardı. :: Pazartesi ve perşembe
+Oruç tutmanın haram olduğu iki bayram günü. :: Ramazan Bayramı ve Kurban Bayramı
+Ramazan'ın son on gününde sünnet olan itikâf bunda yapılmalıdır. :: Mescid
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ Kadir Gecesi'nin bu gecelerde aranmasını buyurdu (mealen). :: Son on gecenin tek geceleri
+"Onu görmedikçe oruca başlamayın, onu görmedikçe bayram etmeyin" (meali) hadîsi bunu kastetmektedir. :: Hilal
+## 200
+Ramazan orucu bu yılda farz oldu. :: h. 2 (m. 624)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Allah Teâlâ'nın orucun Kendisi için olduğunu ve mükâfatını Kendisinin vereceğini buyurduğunu haber verdi (mealen). Bu tür hadîs. :: Hadîs-i kudsî
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ oruçlunun ağız kokusunun Allah katında bundan daha hoş olduğunu buyurdu (mealen). :: Misk kokusu
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ Arefe orucunun bu kadar yılın günahlarına kefaret olmasını umduğunu buyurdu (mealen). :: İki (geçmiş ve gelecek yıl)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ Âşûrâ orucunun bunun günahlarına kefaret olmasını umduğunu buyurdu (mealen). :: Geçmiş yıl
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ gelecek yıla ulaşırsa Âşûrâ ile birlikte bu günü de oruçlu geçireceğini buyurdu (mealen). :: Muharremin 9'u
+Her ayın "eyyâm-ı bîz" (beyaz günler) denen günleri bu tarihlerdir. :: 13, 14 ve 15'i
+Ramazan'da tutulamayan günleri sonradan tutmaya bu denir. :: Kazâ
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ yalan sözü terk etmeyenin bunu terk etmesine Allah'ın ihtiyacı olmadığını buyurdu (mealen). :: Yemesi ve içmesi
+Âdet gören kadın oruç tutmaz ve sonra bunu yapar. :: O günleri kazâ eder
+İftarı acele etmek sünnettir; bunu geciktirmek de sünnettir. :: Sahur
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ insanların bunu yaptıkça hayır üzere kalacaklarını buyurdu (mealen). :: İftarda acele ettikçe
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ sahur yapmamızı emretti, çünkü sahurda bunun bulunduğunu buyurdu. :: Bereket
+Âlimlerin çoğuna göre fitre, bu günde ihtiyacından fazlası bulunan her Müslümana gerekir. :: Ramazan Bayramı günü
+Ramazan'da oruç tutan yolcunun orucu dört mezhebe göre budur. :: Geçerli
+Hanefî mezhebinde Ramazan gününün ortasında ergenliğe eren kişi o günün geri kalanında bunu yapar. :: Günün hürmetine yemekten uzak durur (imsak)
+Kendine hâkim olan kişinin oruçluyken eşini öpmesinin hükmü. :: Caiz (kendine hâkim olamayacak kişi için mekruh)
+Hanefî ve Mâlikîlere göre oruçluyken misvak kullanmanın hükmü. :: Günün her saatinde caiz
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ Lakît b. Sabira'ya ﵁ abdestte buruna suyu iyice çekmesini, bu durum hariç, söyledi. :: Oruçluyken
+Oruçluyken sıcaktan dolayı yıkanmak veya üzerine su dökmek. :: Caiz
+Tan yeri ağardıktan sonra cünüp olarak uyanmak oruca bunu yapar. :: Hiçbir şey (oruç geçerlidir)
+Hz. Âişe ve Ümmü Seleme (رِضْوَانُ اللَّهِ عَلَيْهِمَا), Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ Ramazan'da bu hâlde sabahlayıp oruç tuttuğunu rivayet etti. :: Cünüplük
+Tan yerinin ağarıp ağarmadığından şüphe ederken yiyip sonra ağarmış olduğunu öğrenmek bunu gerektirir. :: O günü kazâ etmek
+Güneşin battığını sanarak orucu açıp sonra batmadığını görmek bunu gerektirir. :: O günü kazâ etmek
+İyileşmesi beklenmeyen hasta oruç yerine bunu öder. :: Fidye
+Yolcunun orucu açma hakkı bunu yaptığında başlar. :: Şehrinin yerleşim yerinden çıktığında
+Hanefî mezhebinde tan yeri ağardıktan sonra yola çıkan yolcu o gün bunu yapar. :: Orucuna devam eder (o yolculuk için açamaz)
+Ramazan, keffâret ve adak oruçları zorunludur. Hanefî mezhebinde adak orucunun hükmünün adı. :: Vâcib
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ vefatına kadar itikâfa girdiği sünnet vakit. :: Ramazan'ın son on günü
+İtikâftaki kişi mescidden yalnızca bunun için çıkabilir. :: Zorunlu bir ihtiyaç (tuvalet gibi)
+İtikâf sırasında eşler arası ilişki itikâfa bunu yapar. :: Bozar
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ son yılında bu kadar gün itikâfa girdi. :: 20
+Bir hadîse göre Kadir Gecesi'nin alameti: ertesi sabah güneş böyle doğar. :: Işınsız (beyaz, yumuşak)
+Fitre kişinin kendisi, ailesi ve geçimini sağladığı bu kişiler için gerekir. :: Bakmakla yükümlü olduğu kişiler
+Fitre bu yılda farz kılındı. :: h. 2
+Sahâbenin (رِضْوَانُ اللَّهِ عَلَيْهِمْ) uygulamasına göre fitre bu kadar erken verilebilir. :: Bayramdan bir iki gün önce
+Ramazan Bayramı'nda Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ namaza çıkmadan önce bunlardan tek sayıda yerdi. :: Hurma
+Kurban Bayramı'nda Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ bundan sonraya kadar bir şey yemezdi. :: Namazdan sonra
+Bayramda Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ namaza bir yoldan gider, bundan dönerdi. :: Başka bir yoldan
+Kocası yanındayken kadının bu tür oruç için onun iznine ihtiyacı vardır. :: Nafile oruç
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ Kadir Gecesi için Hz. Âişe'ye ﵂ öğrettiği dua bunu ister. :: Af
+Oruçluyken istemeden kusmak oruca bunu yapar. :: Hiçbir şey
+Hz. Davud'un ﵇ orucu bu düzende tutulur. :: Bir gün tutup bir gün tutmamak
+Hanefî mezhebinde iftar herhangi bir şeyle açılabilir, ama sünnet olan bundan önce açmaktır. :: Akşam namazı
+Ramazan'da orucunu açan yolcuya dört mezhebe göre bu gerekir. :: Yalnızca kazâ (keffâret yok)
+"Beyaz iplik siyah iplikten ayırt edilinceye kadar" (meali) âyeti bunu kastetmektedir. :: Tan yerinin aydınlığını gecenin karanlığından
+## 300
+Ramazan orucunu bilerek eşler arası ilişkiyle bozmak bu kefareti gerektirir. :: Keffâret
+Keffâret önce bir köle azat etmek, sonra bu kadar ay peş peşe oruç tutmaktır. :: İki
+İki ay oruç tutamayan bu kadar fakiri doyurur. :: 60
+Hanefî ve Mâlikî mezheplerinde Ramazan'da bilerek yemek bunu da gerektirir. :: Keffâret (kazâyla birlikte)
+Şâfiî ve Hanbelî mezheplerinde Ramazan'da keffâret yalnızca bunun içindir. :: Eşler arası ilişki
+Hadîste hurma veya arpadan verilen fitre miktarı. :: Bir sâ'
+Hanefî mezhebinde fitre bununla ödenebilir. :: Parasal değeriyle
+Şâfiî, Mâlikî ve Hanbelî mezheplerinde fitre bununla ödenir. :: Temel gıda maddesi
+Hanefî mezhebinde fitre için bu tahıldan yarım sâ' yeterlidir. :: Buğday
+Şâfiî ve Hanbelî mezheplerinde Ramazan orucunun niyeti bu vakitte yapılmalıdır. :: Gece, tan yeri ağarmadan önce
+Hanefî mezhebinde Ramazan orucunun niyeti bu vakte kadar yapılabilir. :: Kuşluk vaktinden önce (dahve-i kübrâ)
+Mâlikî mezhebinde bunun başında yapılan tek niyet yeterlidir. :: Ramazan ayı
+Hanefî mezhebinde nafile itikâfın en az süresi. :: Herhangi bir süre, bir an bile
+Hanefî mezhebinde kadının itikâfı burada olur. :: Evindeki namaz yeri
+Kendisi veya çocuğu için korkan hamile ya da emzikli kadın bunu yapabilir. :: Orucu açıp sonra kazâ etmek
+Şâfiî mezhebinde yalnızca çocuğu için korkan emzikli kadın kazâ eder ve bunu da yapar. :: Fidye öder
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ gece gündüz yemeden oruçları birbirine eklemeyi yasakladı; buna denir. :: Visâl
+Hanefî mezhebinde bu oruçların niyetinin geceden yapılması gerekir. :: Kazâ, keffâret ve mutlak adak
+Şâfiî mezhebinde nafile orucun niyeti buna kadar yapılabilir. :: Orucu bozan bir şey yapılmamışsa öğleden önce
+Şâfiî mezhebinde Ramazan'ın her günü için niyet bu sıklıkta yapılır. :: Her gece
+Hanefî mezhebinde unutarak yiyip sonra orucunun bozulduğunu sanarak bilerek yemek bunu gerektirir. :: Yalnızca kazâ (keffâret yok)
+Hanefî mezhebinde Ramazan'da bilerek yemenin keffâreti ancak böyle olan bir oruçta gerekir. :: Niyeti geceden yapılmış bir Ramazan orucu
+Hanefî mezhebinde oruçluyken sürme çekmek bunu yapar. :: Orucu bozmaz
+Hanefî mezhebinde kişinin kendi tükürüğünü yutması bunu yapar. :: Orucu bozmaz
+Hanefî mezhebinde dişlerin arasında kalan nohuttan küçük yemek parçasını yutmak bunu yapar. :: Orucu bozmaz
+Hanefî mezhebinde nohut büyüklüğünde veya daha büyük bir yemek parçasını yutmak bunu yapar. :: Orucu bozar (yalnızca kazâ)
+Şâfiî mezhebinde vücudun iç boşluğuna (cevf) açık bir yoldan giren her şey bunu yapar. :: Orucu bozar
+Mâlikî mezhebinde Ramazan orucunu bilerek bozmanın keffâreti en faziletli olarak bu seçenekle yerine getirilir. :: 60 fakiri doyurmak
+Hanefî, Şâfiî ve Hanbelî mezheplerinde keffâret seçenekleri bu sırayla yerine getirilmelidir. :: Köle azat etmek, sonra iki ay oruç, sonra altmış fakiri doyurmak
+Hanbelî mezhebinde hacamatla orucu bozmak, hacamat olana ve yapana bunu yapar. :: İkisinin de orucunu bozar
+"Hacamat yapan da yaptıran da orucunu bozmuştur" (meali) hadîsine cumhur bu hadîsle cevap verir. :: Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ oruçluyken hacamat oldu
+Hanefî mezhebinde vâcib (adak) itikâfın en az süresi. :: Oruçla birlikte bir gün
+Hanefî mezhebinde oruç, bu tür itikâfın şartıdır. :: Adak (vâcib) itikâf
+Şâfiî mezhebinde itikâf için oruç budur. :: Şart değildir
+Mâlikî mezhebinde itikâf için oruç budur. :: Şarttır
+Hanefî mezhebinde erkeğin itikâfı ancak bunun bulunduğu mescidde sahihtir. :: Cemaatle kılınan namazlar
+Şâfiî mezhebinde itikâf bu tür mescidde sahihtir. :: Her mescidde (en faziletlisi cuma kılınan camidir)
+Hanefî mezhebinde son on gündeki sünnet itikâf bu tür sünnettir. :: Kifâye yoluyla sünnet-i müekkede (topluma)
+Hanefî mezhebinde çocuğu için korkarak orucunu açan hamile kadın bunu öder. :: Yalnızca kazâ (fidye yok)
+Hanefî mezhebinde oruçlarını kazâ edemeden ölen hastaya bu gerekir. :: Hiçbir şey
+Hanefî mezhebinde kazâ edebileceği oruç borcuyla ölen kişi bunun için vasiyet etmelidir. :: Her gün için fidye
+Şâfiî mezhebinin Sahîh-i Buhârî'deki bir hadîsle desteklenen eski görüşüne göre vâris, ölünün tutamadığı oruçlar için bunu yapabilir. :: Onun yerine oruç tutar
+Hanefî mezhebinde şek gününde nafile niyetiyle oruç tutmanın hükmü. :: Caiz (mekruh değil)
+Şâfiî mezhebinde sebep veya alışkanlık olmadan Şaban'ın ikinci yarısında nafile oruca başlamanın hükmü. :: Haram (mutemed görüşe göre)
+Hanefî mezhebinde yasak günler dışında bütün yıl oruç tutmanın hükmü. :: Mekruh
+Hanefî mezhebinde aynı Ramazan'da iki günün orucunu bilerek bozan kişinin keffâreti budur. :: İkisi için tek keffâret
+Ramazan Bayramı gecesi ve sabahı getirilen tekbirler, Allah'ı yüceltmeyi emreden bu âyete dayanır. :: Bakara 2:185
+Sahâbe (رِضْوَانُ اللَّهِ عَلَيْهِمْ) oruçlu çocukları oyalamak için onlara bundan yapılmış oyuncaklar verirdi. :: Yün
+Şâfiî mezhebinde oruçluyken öğleden sonra misvak kullanmanın hükmü. :: Mekruh
+Yemin keffâreti bu kadar gün oruç tutmayı da içerir. :: 3
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ Hz. Bilâl'in ﵁ gece ezan okuduğunu, bu kişi ezan okuyana kadar yiyip içmeyi buyurdu. :: Hz. İbn Ümmü Mektûm ﵁
+Büyük Şâfiî âlimi Nevevî'nin رحمة الله عليه oruç zikirlerini de içeren zikirler kitabı. :: el-Ezkâr
+İbn Hacer el-Askalânî'nin رحمة الله عليه fıkhî hükümlere dair hadîsleri topladığı eser. :: Bülûğu'l-Merâm
+"Ramazan" kelimesi bu anlamdaki bir kökten gelir. :: Şiddetli sıcak
+## 400
+Hanefî mezhebinde ağız veya burun yoluyla mideye ulaşan bir şeyi yutmak bunu yapar. :: Orucu bozar
+Hanefî mezhebinde göz damlası oruca bunu yapar. :: Bozmaz
+Hanefî mezhebinde bilerek ağız dolusu kusmak bunu yapar. :: Orucu bozar
+Hanefî mezhebinde Ramazan kazâsını bir sonraki Ramazan'a kadar geciktiren kişiye bu gerekir. :: Yalnızca kazâ
+Şâfiî mezhebinde kazâyı mazeretsiz olarak bir sonraki Ramazan'a kadar geciktirmek bunu ekler. :: Her gün için bir fidye
+Hanefî mezhebinde "şek günü"nde (30 Şaban) Ramazan niyetiyle oruç tutmanın hükmü. :: Mekruh
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ nafile oruç için haftanın bu gününü tek başına seçmeyi yasakladı. :: Cuma
+Oruç tutmanın haram olduğu teşrik günleri. :: Zilhiccenin 11, 12 ve 13'ü
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ teşrik günlerini yeme, içme ve bunun günleri olarak adlandırdı. :: Allah'ı zikretmek
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ buyurduğuna göre Ramazan'dan sonra en faziletli nafile oruç bu aydadır (mealen). :: Muharrem
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ her gün değil, Hz. Davud ﵇ gibi oruç tutmasını tavsiye ettiği sahâbî. :: Abdullah b. Amr (رِضْوَانُ اللَّهِ عَلَيْهِمَا)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ Ramazan dışında en çok bu ayda oruç tutardı. :: Şaban
+Hanefî mezhebinde günlük fidye miktarı. :: Yarım sâ' buğday (veya değeri)
+Şâfiî mezhebinde günlük fidye miktarı. :: Bir müd temel gıda
+Hanefî mezhebi nafile orucu bozmaya izin verir ama sonra bunu gerekli görür. :: Kazâ etmek
+Şâfiî mezhebinde nafile orucu mazeretsiz bozmanın hükmü. :: Caiz, kazâ gerekmez
+Orucunu bozduğu için "Helak oldum" diyen adama sadaka vermesi için hurma verildi, ama o bunu söyledi (meali). :: Kendi ailesinden daha fakir bir aile olmadığını
+Eşiyle orucunu bozan adamın hadîsini rivayet eden sahâbî. :: Hz. Ebû Hüreyre ﵁
+"Oruçluyken unutup yiyen veya içen orucunu tamamlasın" (meali) hadîsini rivayet eden sahâbî. :: Hz. Ebû Hüreyre ﵁
+"Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ ile yolculuk yapardık; oruç tutan, tutmayanı ayıplamazdı" (meali) diye rivayet eden sahâbî. :: Hz. Enes b. Mâlik ﵁
+Fetih yılında Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ Mekke yolunda bu yerde orucunu açtı. :: Kürâü'l-Gamîm (veya Kedîd)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Kendisi ﷺ orucunu açtıktan sonra yolculukta oruca devam edenler için "İşte onlar ___" buyurdu. :: Âsilerdir
+Oruç tutmakla fidye vermek arasında seçim hakkı tanıyan ve cumhura göre güç yetirenler için sonradan neshedilen âyet. :: Bakara 2:184
+"Sizden kim o aya ulaşırsa onu oruçla geçirsin" (meali) âyeti. :: Bakara 2:185
+Cumhura göre Arefe günü oruç tutmak bu kişi için mekruhtur. :: Arafat'ta vakfe yapan hacı
+Arafat'ta Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ oruçlu olup olmadığını öğrenmek için Ona ﷺ bir kap süt gönderen kadın. :: Hz. Ümmü'l-Fadl ﵂
+Hanefî mezhebi, 9 veya 11'i olmadan yalnızca Muharremin 10'unda oruç tutmayı bu sayar. :: Mekruh (tenzîhen mekruh)
+Hanefî mezhebinde geceleyin açmadan oruçları birbirine eklemenin (visâl) hükmü. :: Mekruh
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ visâl hakkında "Ben sizin gibi değilim; Rabbim..." buyurdu ve bunu yaptığını söyledi (mealen). :: Beni yedirir ve içirir
+Hanefî mezhebi eyyâm-ı bîz, pazartesi ve perşembe oruçlarını bu türden sayar. :: Mendup
+"Nafile oruca başlayıp bozana kazâ gerekir" şeklindeki meşhur Hanefî kuralı bu ilkeye dayanır (meali). :: Bir ibadete başlamak onu bağlayıcı kılar
+Şâfiî mezhebinde itikâf, ihtiyaç olmadan mescidden çıkmakla ve bununla da bozulur. :: Eşler arası ilişki
+Şâfiî mezhebinde itikâfın en azı. :: Tuma'nîne süresinden biraz fazla
+Hanbelî mezhebinde nafile itikâfın en azı. :: Bir an
+Mü'minlerin anneleri (رِضْوَانُ اللَّهِ عَلَيْهِنَّ) Sevgilimiz ve Efendimiz Hz. Muhammed'den ﷺ sonra itikâfa girdiler. Şâfiî mezhebinde bu, kadınların mescidde itikâfının bu olduğunu gösterir. :: Sahih
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ bir defa Ramazan'da itikâfı bırakıp onu bu ayda kazâ etti. :: Şevval
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ iki Ensârîye, Hz. Safiyye'yi ﵂ kastederek "Bu Safiyye'dir" dedi; şeytan kalplerine bunu atmasın diye (meali). :: Şüphe (şeytanın vesvesesi)
+Hanefî mezhebinde âdeti gündüz biten kadın günün geri kalanında bunu yapar. :: Saygıdan yemekten uzak durur (imsak)
+Şâfiî mezhebinde gündüz oruçsuz olarak evine dönen yolcu günün geri kalanında bunu yapar. :: Yemekten uzak durması müstehabdır (gerekli değil)
+Hanefî mezhebinde günün geri kalanında imsak etmesi gereken kişiye (dönen yolcu gibi) bu da gerekir. :: O günü kazâ etmek
+"Allâhümme leke sumtü" (meali: Senin için oruç tuttum) iftar duası bu kitaptadır. :: Sünen-i Ebû Dâvûd (mürsel)
+Hz. Zeyd b. Sâbit ﵁, Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ ile sahur yemekle namaz arasında bunu okuyacak kadar zaman olduğunu söyledi (meali). :: Elli âyet
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ oruç borcuyla ölenin yerine vârisinin oruç tutacağını buyurdu (mealen); râvisi. :: Hz. Âişe ﵂
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ Hz. Davud'un ﵇ orucu için söylediği. :: Allah'a en sevimli oruç
+Şâfiî mezhebinde tutulamayan oruçların fidyesi bunlara verilir. :: Fakirler ve miskinler
+Yirmi yedinci gece olduğuna yemin edip güneşle ilgili alameti bildiren sahâbî. :: Hz. Übey b. Kâ'b ﵁
+Şevval'in altı günü hadîsini kendisinden öğrendiğimiz sahâbî. :: Hz. Ebû Eyyûb el-Ensârî ﵁
+## 500
+Hanefî mezhebinde açık havada Ramazan hilali bunun görmesini gerektirir. :: Büyük bir topluluk
+Hanefî mezhebinde bulutlu havada Ramazan hilali bunu gerektirir. :: Adil bir şahit
+Hanefî mezhebinde bulutlu havada Şevval hilali bunu gerektirir. :: İki erkek veya bir erkek ve iki kadın
+İnsanların hilali gördüğünü, kendisinin Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ haber verdiğini ve Onun ﷺ oruç tuttuğunu söyleyen sahâbî. :: Abdullah b. Ömer (رِضْوَانُ اللَّهِ عَلَيْهِمَا)
+Küreyb'in Şam'da ve Medine'de hilalin görülmesiyle ilgili rivayeti bu meseleyi ortaya koyar. :: Farklı ülkelerde farklı rü'yet (ihtilâf-ı metâli')
+Hanefî mezhebinin esas görüşünde farklı ufuklar (metâli') ayın başlangıcı için bunu yapar. :: Dikkate alınmaz
+Şâfiî mezhebinde farklı ufuklar bunu yapar. :: Dikkate alınır
+İbadet için evliliği terk etme isteğini Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ kabul etmediği sahâbî (mealen). :: Hz. Osman b. Maz'ûn ﵁
+Hanefî mezhebi toz, duman ve bu üçüncü şeyin, içeri ulaşsalar da orucu bozmadığını söyler. :: Boğaza giren sinek
+Hanefî mezhebinde oruçlunun yemeği yutmadan tatmasının hükmü. :: İhtiyaç yoksa mekruh
+Hanefî mezhebinde altı tür oruç: farz, vâcib, sünnet, mendup, nafile ve bu. :: Mekruh
+Oruç tutmaya adak adamaya bu denir. :: Adak orucu (savmü'n-nezr)
+Hanefî mezhebinde yemin keffâretindeki üç günlük oruç böyle olmalıdır. :: Peş peşe
+Ramazan gecelerinde yemeye ve eşler arası ilişkiye izin veren âyet. :: Bakara 2:187
+Yemek yemeden uyuyup işte bayılan ve geceleyin yemeye izin veren âyetin (2:187) inmesine vesile olan sahâbî. :: Hz. Kays b. Sırme ﵁
+Tan yerini anlamak için beyaz ve siyah bir ip bağlayan sahâbî. :: Hz. Adî b. Hâtim ﵁
+"Susuzluk gitti, damarlar ıslandı..." (meali) iftar duasını rivayet eden kitap. :: Sünen-i Ebû Dâvûd
+Hanefî âlimi Tahâvî'nin رحمة الله عليه fıkıhta hadîsleri uzlaştırmaya dair kitabı. :: Şerhu Meâni'l-Âsâr
+Mâlikî âlimi İbn Rüşd el-Hafîd'in رحمة الله عليه mezhepleri karşılaştıran eseri. :: Bidâyetü'l-Müctehid
+Hükümlere dair hadîs derlemesi Umdetü'l-Ahkâm'ı yazan âlim رحمة الله عليه. :: Abdülganî el-Makdisî
+İbn Dakîkulîd'in رحمة الله عليه Umdetü'l-Ahkâm'a yazdığı şerhin adı. :: İhkâmü'l-Ahkâm
+Zeylaî'nin رحمة الله عليه el-Hidâye'nin hadîslerini tahric ettiği kitabın adı. :: Nasbü'r-Râye
+Belirli bir adak gününün orucunun genel bir niyetle sahih olduğuna dair Hanefî ilkesi, o günün bu olmasından kaynaklanır. :: Ona tayin edilmiş (muayyen)
+İki ay peş peşe oruç tutması gereken kişi hakkında Şâfiî kuralı: mazeretsiz bozmak bunu yapar. :: Sayımı baştan başlatır
+İki aylık keffâret orucunda kadının âdeti dört mezhebe göre peş peşeliğe bunu yapar. :: Bozmaz
+Hanefî mezhebinin mutemed görüşü: bir ülke halkı hilali görürse bu, bunları bağlar. :: Haberi ulaşan bütün ülkeler
+Hanefî mezhebinin mutemed görüşüne göre Ramazan'ı başlatmak için astronomik hesap kullanmak. :: Esas alınmaz; asıl olan rü'yettir
+"Biz ümmî bir ümmetiz; yazmayız, hesap yapmayız" (meali) hadîsi bununla ilgilidir. :: Ayın uzunluğu (29 veya 30)
+"Ay yirmi dokuz gecedir" (meali) hadîsi, Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ bir ay hanımlarından uzak durmaya yemin etmesinden sonra geldi. Bu yeminin adı. :: Îlâ (bir aylık yemin)
+Hanefî mezhebinde Ramazan gündüzünde ihtilam olan kişinin orucu budur. :: Geçerli
+Hanefî mezhebinde lavman oruca bunu yapar. :: Bozar (yalnızca kazâ)
+Hanefî mezhebinde klasik metinlere göre kulağa yağ damlatmak bunu yapar. :: Orucu bozar (yalnızca kazâ)
+Hanefî mezhebinde mutemed görüşe göre yıkanırken kulağa su kaçması bunu yapar. :: Orucu bozmaz
+Hanefî mezhebinde oruçluyken koku koklamakla bilerek tütsü dumanını içine çekmek arasındaki fark. :: Koklamak bozmaz; dumanı bilerek çekmek bozar
+Şâfiî mezhebinde mutemed görüşe göre yemeye zorlanan oruçlunun orucu budur. :: Geçerli
+Hanefî mezhebinde orucunu bozmaya zorlanan kişinin orucu budur. :: Bozulur (yalnızca kazâ)
+"Ramazan gelince cennet kapıları açılır" (meali) hadîsini rivayet eden sahâbî. :: Hz. Ebû Hüreyre ﵁
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ hayatı boyunca oruç tuttuğu Ramazan sayısı. :: 9
+Mâlikî âlimi İbn Âşir'in رحمة الله عليه oruç hükümlerini nazma döktüğü manzum metin. :: el-Mürşidü'l-Muîn
+Hanefî metni Mülteka'l-Ebhur'u yazan âlim رحمة الله عليه. :: İbrâhim el-Halebî رحمة الله عليه
+Hanefî metni Kenzü'd-Dekâik'i yazan âlim رحمة الله عليه. :: Ebü'l-Berekât en-Nesefî رحمة الله عليه
+Hanefî kitabı el-İhtiyâr li-Ta'lîli'l-Muhtâr'ı yazan âlim رحمة الله عليه. :: Mevsılî
+Şâfiî kitabı el-Mühezzeb'i yazan âlim رحمة الله عليه. :: Ebû İshak eş-Şîrâzî
+Mâlikî kitabı ez-Zahîre'yi yazan âlim رحمة الله عليه. :: Karâfî رحمة الله عليه
+Hanbelî kitabı el-İnsâf'ı yazan âlim رحمة الله عليه. :: Merdâvî

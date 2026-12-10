@@ -1,0 +1,146 @@
+# Turkish for isl-akhlaq.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Ahlâk ve Âdâb
+## 100
+Güzel ahlâkın Arapçası. :: Hüsn-i hulk
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, kendisinin ﷺ bunu tamamlamak için gönderildiğini buyurmuştur (manen). :: Güzel ahlâk (mekârim-i ahlâk)
+Doğruluğun Arapçası. :: Sıdk
+Güvenilirliğin Arapçası. :: Emânet
+Sabrın Arapçası. :: Sabr
+Şükrün Arapçası. :: Şükr
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ imanın bir şubesi olarak andığı utanma duygusu (manen). :: Hayâ
+İslâm'ın selamı. :: Esselâmü aleyküm
+İslâm selamına verilen karşılık. :: Ve aleyküm selâm
+Bir Müslüman yemekten önce bunu söyler. :: Bismillah
+Bir Müslüman yemekten sonra bunu söyler. :: Elhamdülillah
+Bir Müslüman bu eliyle yer. :: Sağ eliyle
+Birini arkasından hoşlanmayacağı şekilde anmak. :: Gıybet
+İnsanların arasını bozmak için söz taşımak. :: Nemîme (koğuculuk)
+Birinin elindeki nimetin yok olmasını istemek. :: Hased
+İnsanlar övsün diye iyiliklerini gösterişle yapmak. :: Riyâ
+Kendini başkalarından üstün görmek. :: Kibir
+Alçak gönüllülüğün Arapçası. :: Tevâzu
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, kardeşine gülümsemenin bu olduğunu buyurmuştur (manen). :: Sadaka
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, güçlü kişinin bu hâlde kendine hâkim olan kimse olduğunu buyurmuştur (manen). :: Öfke
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, doğruluğun iyiliğe, iyiliğin de buraya götürdüğünü buyurmuştur (manen). :: Cennet
+Kur'ân-ı Kerîm'e göre (meali) verilen ahitten ne olunacaktır? :: Sorguya çekilecektir
+Bağışlamanın Arapçası. :: Afv
+Adaletin Arapçası. :: Adl
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Allah'ın kullarından bu vasıftakilere merhamet edeceğini buyurmuştur (manen). :: Merhametliler
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, çocuk yaştaki Ömer b. Ebû Seleme'ye (رِضْوَانُ اللَّهِ عَلَيْهِمَا) besmele çekmesini, sağ eliyle yemesini ve buradan yemesini söyledi. :: Önündeki yerden
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ bir yemeği beğenirse yerdi; beğenmezse bunu yapardı. :: Kusur bulmadan bırakırdı
+Esnerken mümkün olduğunca bu yapılmalıdır. :: Tutmaya çalışmak (ağzı kapatmak)
+Lokmân'ın öğüdüne göre (meali) seslerin en çirkini hangisidir? :: Merkeplerin sesi
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, en hayırlınızın bunda en güzel olanınız olduğunu buyurmuştur. :: Ahlâk
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Allah'a ve ahiret gününe iman edenin bu kişiye ikram etmesini buyurmuştur (manen). :: Misafirine (hadiste komşu da geçer)
+Akrabalık bağlarını gözetmenin Arapçası. :: Sıla-i rahim
+Hayvanlara ihsan: Bir adam bu hayvana su verdiği için bağışlandı. :: Susamış bir köpek
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, bir kadının bu hayvanı aç bırakıp hapsettiği için cehenneme girdiğini bildirmiştir (manen). :: Bir kedi
+## 200
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Allah'a ve ahiret gününe iman edenin ya hayır söylemesini ya da bunu yapmasını buyurmuştur (manen). :: Susmasını
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Hz. Cebrail'in ﵇ bu kişi hakkında Ona ﷺ o kadar tavsiyede bulunduğunu söyledi ki onu mirasçı kılacak sandı (manen). :: Komşu
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, sizden biriniz bunun için istediğini kardeşi için de istemedikçe gerçekten iman etmiş olmaz buyurmuştur (manen). :: Kendisi için
+"Yerhamükellah" (Allah sana rahmet etsin), bunu yapıp Allah'a hamdedene söylenir. :: Aksıran
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, küçüğün büyüğe, yürüyenin oturana, azın da bunlara selam vermesini buyurmuştur (manen). :: Çokluğa
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, dinin bu olduğunu buyurmuştur (manen). :: Nasihat (samimi hayırhahlık)
+Bir Müslümanın Müslüman üzerindeki hakları arasında hastayı ziyaret etmek ve buna katılmak vardır. :: Cenaze
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, bunu isteyen adama üç kez "Öfkelenme" dedi. :: Öğüt (nasihat)
+İsrâ sûresinde anne babaya iyilik, bundan hemen sonra emredilir. :: Yalnız Allah'a ibadet etmek
+İsrâ sûresinde anne babaya söylenmemesi gereken küçük bıkkınlık sözü. :: Öf
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, cennetin bunların ayaklarının altında olduğunu buyurmuştur (manen). :: Anneler
+İyi sohbete en çok kimin hak kazandığı sorulunca Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ üç kez bu kişiyi söyledi. :: Annen
+Yalan söylemek, sözünde durmamak ve emanete hıyanet etmek bunun alametidir. :: Münafık
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, en hayırlınızın bunlara karşı en hayırlı olanınız olduğunu buyurmuştur (manen). :: Ailesine (hanımına)
+Bir Müslümanın ayıbını örtmek, Allah'tan bunu kazandırır (manen). :: Allah'ın da onun ayıbını örtmesi
+Buradan eziyet veren bir şeyi kaldırmak imanın bir şubesidir (manen). :: Yol
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ sesinin üstüne ses yükseltmemek gibi edepleri öğreten sûre. :: Hucurât sûresi
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, birbirinize buğzetmeyin, haset etmeyin, sırt çevirmeyin; bu olun buyurmuştur (manen). :: Allah'ın kulları, kardeşler
+Oğluna "Yeryüzünde böbürlenerek yürüme" (meali) diye öğüt veren, Kur'ân'da anılan hikmet sahibi. :: Lokmân
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ: "Birbirinizi sevmenizi sağlayacak bir şey söyleyeyim mi?" buyurdu. Bu nedir? :: Selamı yaymak
+Hucurât sûresinde gıybet buna benzetilir. :: Ölmüş kardeşinin etini yemeye
+Kardeşin hakkında doğru olmayan bir şey söylemek gıybet değil budur. :: İftira (bühtan)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ: "Utanmıyorsan ___ yap" buyurdu (manen). :: Dilediğini
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, ayaktayken öfkelenen kişinin bunu yapmasını buyurdu. :: Oturmasını (geçmezse uzanmasını)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, susan kişinin bu olduğunu buyurmuştur. :: Kurtulmuş
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, gerçek sabrın bu anda gösterildiğini buyurmuştur. :: İlk darbe (ilk sarsıntı) anında
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, kalbinde bu ağırlıkta kibir bulunanın cennete giremeyeceğini buyurmuştur (manen). :: Zerre (hardal tanesi)
+"Bugün size bir kınama yok" (meali) sözünü kardeşlerine bu mübarek peygamber ﵇ söyledi. :: Hz. Yusuf ﵇
+Rahmân'ın kulları cahillere bu sözle karşılık verir. :: "Selâm"
+Kur'ân-ı Kerîm (meali), kötülüğü nasıl bir şeyle savmamızı emreder? :: En güzel olanla
+Toplantılarda "Yer açın" denildiğinde müminler bunu yapmalıdır (meali). :: Yer açmalı
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, iki kişinin bu kişiyi dışarıda bırakarak fısıldaşmamasını buyurmuştur (manen). :: Üçüncü kişi
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, bir kimsenin bunu yapmak için başkasını yerinden kaldırmamasını buyurmuştur (manen). :: Onun yerine oturmak
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, bu kişi onun kötülüğünden emin olmadıkça kişinin mümin olamayacağını buyurmuştur. :: Komşusu
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, karşılaşıp tokalaşan iki Müslümanın bunu yapmadan bağışlandığını buyurmuştur (manen). :: Ayrılmadan
+İmam Nevevî'nin رحمة الله عليه âdâb ve kalp üzerine bölümler içeren kitabı. :: Riyâzü's-Sâlihîn
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ ahlâkı sorulduğunda Hz. Âişe'nin ﵂ verdiği cevap. :: Onun ﷺ ahlâkı Kur'ân'dı
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ bunu alana da verene de lanet etti. :: Rüşvet
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, insanlara teşekkür etmeyenin buna da şükretmeyeceğini buyurmuştur. :: Allah'a
+Bir eve girme âdâbı: bu kadar kez izin istemek. :: 3
+İmanın yetmiş küsur şubesi hadisinde en yükseği "Lâ ilâhe illallah", en aşağısı budur. :: Yoldan eziyet veren şeyi kaldırmak
+## 300
+İmam Buhârî'nin رحمة الله عليه âdâb üzerine meşhur kitabı. :: el-Edebü'l-Müfred
+İmam Gazâlî'nin رحمة الله عليه ibadetler, âdetler, helâk ediciler ve kurtarıcılar üzerine kırk kitaptan oluşan eseri. :: İhyâü Ulûmi'd-Dîn
+İhyâ'nın helâk edici kötü huylar üzerine olan çeyreği. :: Rub'u'l-Mühlikât
+İhyâ'nın kurtarıcı güzel huylar üzerine olan çeyreği. :: Rub'u'l-Münciyât
+İmam Nevevî'nin رحمة الله عليه her durum için zikir ve dualar üzerine kitabı. :: el-Ezkâr
+Zernûcî'nin رحمة الله عليه talebe âdâbı üzerine kitabı. :: Ta'lîmü'l-Müteallim
+İmam Nevevî'nin رحمة الله عليه Kur'ân hâfızlarının âdâbı üzerine kitabı. :: et-Tibyân fî Âdâbi Hameleti'l-Kur'ân
+İmam Gazâlî'nin رحمة الله عليه bir talebeye yazdığı "Ey Oğul" mektubu. :: Eyyühe'l-Veled
+Akrabalık bağlarını koparmanın adı. :: Kat'-ı rahim
+Büyük günahlardan biri olan anne babaya isyan. :: Ukûku'l-vâlideyn
+Bir Müslüman din kardeşine bu kadar günden fazla küs duramaz. :: 3
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, sû-i zandan sakının, çünkü o budur buyurmuştur (manen). :: Sözün en yalanı
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, insanların en kötüsünün, birilerine bir yüzle, diğerlerine başka yüzle gelen bu kişi olduğunu buyurmuştur (manen). :: İki yüzlü (zü'l-vecheyn)
+Ensâr'ın yaptığı gibi başkalarını kendine tercih etmek. :: Îsâr
+Elindekiyle yetinmek. :: Kanaat
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, zenginliğin malın çokluğu değil, bunun zenginliği olduğunu buyurmuştur (manen). :: Gönül (nefis)
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ bulunduğu her şeyi güzelleştirdiğini buyurduğu yumuşaklık (manen). :: Rıfk
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Muâz'a ﵁ insanları cehenneme yüzüstü atan şeyin bunların ürünleri olduğunu söyledi. :: Dillerinin
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, meleklerin ﵈ bu sahâbîden hayâ ettiğini buyurmuştur. :: Hz. Osman b. Affân ﵁
+Allah, elbisesini bu sebeple yerde sürükleyene bakmayacaktır. :: Kibir
+Kur'ân-ı Kerîm'e göre kötülüğü en güzel olanla savarsan düşmanın bu olur (meali). :: Candan bir dost
+Lokmân oğluna, insanlardan küçümseyerek bunu çevirmemesini öğütledi (meali). :: Yanağını (yüzünü)
+Kur'ân-ı Kerîm (meali), yeryüzünde böbürlenerek yürüyen kimsenin boyca nelere asla ulaşamayacağını bildirir? :: Dağlara
+Allah İsrâiloğullarına, insanlara nasıl söz söylemelerini emretti (meali)? :: Güzel söz (hüsnâ)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ "Yavrularını alarak bunu kim üzdü? Geri verin" buyurduğunda bu canlıdan söz ediyordu (manen). :: Bir kuş
+"Allah katında en değerliniz, en takvalı olanınızdır" (meali) buyuran âyet. :: Hucurât 49:13
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Allah'ın her şeyde, hatta bunda bile ihsanı yazdığını buyurmuştur. :: Hayvan kesiminde (ve öldürmede)
+## 400
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, kıyamet günü mizanda en ağır gelecek şeyin bu olduğunu buyurmuştur (manen). :: Güzel ahlâk
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, kıyamet günü kendisine ﷺ en yakın olanların bunda en güzel olanlar olduğunu buyurmuştur (manen). :: Ahlâk
+"Şüphesiz sen yüce bir ahlâk üzeresin" (meali) âyeti bu sûrededir. :: Kalem sûresi (68:4)
+"Şüphe vereni bırak, şüphe vermeyene bak" (meali) hadisini Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ bu torunu rivayet etmiştir. :: Hz. Hasan b. Ali (رِضْوَانُ اللَّهِ عَلَيْهِمَا)
+"Kişinin kendisini ilgilendirmeyeni bırakması, Müslümanlığının güzelliğindendir" (meali) hadisi Nevevî'nin رحمة الله عليه bu derlemesindedir. :: el-Erbaûn en-Neveviyye
+"Nerede olursan ol Allah'tan kork..." (meali) hadisi bu iki sahâbîye (رِضْوَانُ اللَّهِ عَلَيْهِمَا) söylenmiştir. :: Ebû Zer ve Muâz b. Cebel (رِضْوَانُ اللَّهِ عَلَيْهِمَا)
+"Dünyada bir garip veya yolcu gibi ol" (meali) denilen sahâbî. :: Abdullah b. Ömer (رِضْوَانُ اللَّهِ عَلَيْهِمَا)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ "Allah güzeldir, güzelliği sever" (meali) sözünü bu günahı açıklarken söyledi. :: Kibir
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, kibrin hakkı reddetmek ve bu olduğunu buyurmuştur (manen). :: İnsanları küçük görmek
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, küçüklerimize merhamet etmeyen ve bunlara saygı göstermeyenin bizden olmadığını buyurmuştur (manen). :: Büyüklerimize
+Zernûcî'nin رحمة الله عليه kitabı bu mezhebin talebeleri için yazılmıştır. :: Hanefî
+İbn Cemâa'nın رحمة الله عليه hoca ve talebe âdâbı üzerine kitabı. :: Tezkiretü's-Sâmi' ve'l-Mütekellim
+Hatîb el-Bağdâdî'nin رحمة الله عليه râvî ve dinleyici âdâbı üzerine kitabı. :: el-Câmi' li-Ahlâki'r-Râvî ve Âdâbi's-Sâmi'
+İmam Gazâlî'nin رحمة الله عليه ibadet ve ahlâka dair daha kısa rehberi, "Hidayetin Başlangıcı" (anlamında). :: Bidâyetü'l-Hidâye
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ insanların arasını bulmak için izin verdiği "yalan" türü. :: Barıştırmak için güzel söz söylemek
+Hucurât sûresinde yasaklanan, başkalarının gizli hâllerini araştırmak. :: Tecessüs
+Hucurât sûresinde yasaklanan, başkalarıyla alay etmek. :: Suhriye (alay)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ elbise sürümekten söz edince Hz. Ebû Bekir'e ﵁ ne söylendi? :: Sen bunu kibirden yapanlardan değilsin
+Bir deve gözyaşları içinde Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ geldi; O ﷺ sahibine devenin, onun bunu yaptığından şikâyet ettiğini söyledi. :: Aç bırakıp aşırı çalıştırdığından
+Mâverdî'nin رحمة الله عليه dünya ve din âdâbı üzerine kitabı. :: Edebü'd-Dünyâ ve'd-Dîn
+Muhâsibî'nin رحمة الله عليه Allah'ın haklarını gözetmek üzerine kitabı. :: er-Riâye li-Hukûkıllâh
+## 500
+İmam Gazâlî'nin رحمة الله عليه İhyâ'sında güzel ahlâkın dört temeli. :: Hikmet, şecaat, iffet ve adalet
+İmam Gazâlî'nin رحمة الله عليه İhyâ'da nefis terbiyesine ayırdığı kitabın adı. :: Kitâbu Riyâzati'n-Nefs
+Râgıb el-İsfahânî'nin رحمة الله عليه şeriatın ve ahlâkın yüceliklerine giden yollar üzerine kitabı. :: ez-Zerîa ilâ Mekârimi'ş-Şerîa
+Harâitî'nin رحمة الله عليه güzel ahlâk üzerine kitabı. :: Mekârimü'l-Ahlâk
+Taberânî'nin رحمة الله عليه aynı adı taşıyan kitabı. :: Mekârimü'l-Ahlâk
+"Mümin; ta'n eden, lanet eden, hayâsız ve kaba sözlü değildir" (meali) hadisini rivayet eden sahâbî. :: Abdullah b. Mes'ûd ﵁
+"Kurtuluş nedir?" diye sorup "Diline hâkim ol" (meali) cevabını alan sahâbî. :: Ukbe b. Âmir ﵁
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, "Kolaylaştırın, zorlaştırmayın" (meali) sözünü bu ikisini Yemen'e gönderirken söyledi. :: Muâz ve Ebû Mûsâ (رِضْوَانُ اللَّهِ عَلَيْهِمَا)
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ "Sende Allah'ın sevdiği iki haslet var: hilim ve teenni" (meali) buyurduğu sahâbî. :: Eşecc-i Abdülkays ﵁
+Yolun hakları arasında gözü sakınmak, eziyet etmemek, selam almak ve bu vardır. :: İyiliği emretmek, kötülükten sakındırmak
+Evlere girmeden önce izin istemeyle ilgili âyet bu sûrededir. :: Nûr sûresi (24:27)
+Hz. Ömer'in ﵁ kapısında durup üç kez izin isteyen ve dönüp giden sahâbî. :: Ebû Mûsâ el-Eş'arî ﵁
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ: "Müslüman Müslümanın kardeşidir; ona zulmetmez ve onu ___" buyurmuştur (manen). :: Düşmana teslim etmez (yüzüstü bırakmaz)
+Ebû Abdurrahman es-Sülemî'nin رحمة الله عليه arkadaşlık âdâbı üzerine kitabı. :: Âdâbü's-Sohbe
+İbn Ebi'd-Dünyâ'nın رحمة الله عليه susmak ve dil âdâbı üzerine kitabı. :: Kitâbü's-Samt
+İbn Hibbân'ın رحمة الله عليه âdâb kitabı, "Akıllıların Bahçesi" (anlamında). :: Ravzatü'l-Ukalâ

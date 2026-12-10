@@ -1,0 +1,108 @@
+# Turkish for isl-poetry.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Arap şiiri
+## 100
+Câhiliye Arabistanı'nın meşhur uzun kasideleri; en bilinen derlemede yedi tanedir. :: el-Muallakât
+Muallakası "Kıfâ nebki" ("Durun, ağlayalım") diye başlayan Câhiliye şairi. :: İmruülkays
+Tek vezin ve tek kafiyeyle yazılan uzun, resmî şiirin Arapça adı. :: Kaside
+Bir şairin şiirlerini bir araya getiren eserin Arapça adı. :: Divan
+İki mısradan oluşan tek bir şiir satırının Arapça adı. :: Beyit
+Bir kasidede her beyti bitiren ahenkli sesin adı. :: Kafiye
+Arap şiirinin vezinlerini inceleyen ilim. :: Arûz
+Arap vezinleri ilmini kuran Basralı âlim. :: Halil b. Ahmed el-Ferâhîdî رحمة الله عليه
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ şairi olarak bilinen ve düşmanlarına şiirle cevap veren sahâbî. :: Hassân b. Sâbit ﵁
+"Bânet Suâd" şiirini Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ huzurunda okuyan sahâbî şair. :: Kâ'b b. Züheyr ﵁
+Bûsîrî'nin رحمة الله عليه Sevgilimiz ve Efendimiz Hz. Muhammed'i ﷺ öven meşhur şiirine genellikle verilen ad. :: Kasîde-i Bürde
+Kardeşi Sahr için yazdığı mersiyelerle tanınan kadın sahâbî şair. :: Hansâ ﵂
+h. 1351 (m. 1932) yılında vefat eden, "Şairlerin Emîri" unvanı verilen Mısırlı şair. :: Ahmed Şevkî
+"Atlar, gece ve çöl beni tanır" diye övünen Abbâsî şairi. :: Mütenebbî
+Annesi köle olarak doğan, kasidesi Muallakât arasında yer alan Abs kabilesinin süvarisi. :: Antere b. Şeddâd
+Övgü şiirinin Arapça adı. :: Medih
+Vefat eden birinin ardından yazılan ağıt şiirinin Arapça adı. :: Risâ (mersiye)
+Pek çok eski kaside, sevgilinin terk edilmiş obasının izleri olan bunlar üzerine ağlayarak başlar. :: Atlâl (harabeler)
+Halil'in رحمة الله عليه belirlediği vezin sayısı. :: 15
+Arapların İslâm'dan önce her yıl şiir yarışmaları düzenlediği, Tâif yakınındaki panayır. :: Ukâz Panayırı (Sûku Ukâz)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ bu şaire müşriklere şiirle cevap vermesini söyledi ve Hz. Cebrail'in ﵇ onunla olduğunu bildirdi (manen). :: Hassân b. Sâbit ﵁
+## 200
+Muallakasında Dâhis ve Gabrâ savaşından sonra barışı sağlayan iki reisi öven, hikmetli şiirleriyle bilinen Câhiliye şairi. :: Züheyr b. Ebû Sülmâ
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, "Bilin ki Allah'tan başka her şey bâtıldır" mısraını bir şairin söylediği en doğru söz olarak andı. Bu mısra kimindir? :: Lebîd b. Rebîa ﵁
+Muallakât şairlerinin en genci; yirmili yaşlarında öldürüldüğü söylenir. :: Tarafe b. el-Abd
+Kabile gururunu anlatan muallakası "Elâ hubbî bi-sahniki" diye başlayan Tağlibli şair. :: Amr b. Külsûm
+Yaklaşık kırk yıl boyunca "Nakâiz" denilen karşılıklı hicivler yazışan iki Emevî şairi. :: Cerîr ve Ferazdak
+Cerîr ve Ferazdak ile birlikte büyük Emevî üçlüsünün üçüncüsü olan, Emevî sarayındaki Tağlibli Hristiyan şair. :: Ahtal
+"Dîvânü'l-Hamâse" antolojisini derleyen Abbâsî şairi. :: Ebû Temmâm
+Kisrâ'nın harap sarayını anlatan meşhur kasidesiyle bilinen, Ebû Temmâm'ın talebesi. :: Buhturî
+En çok dünyadan el etek çekmeyi anlatan zühdiyyeleriyle tanınan Abbâsî şairi. :: Ebü'l-Atâhiye
+"Nil Şairi" diye anılan Mısırlı şair. :: Hâfız İbrâhim
+Meşhur "Lâmiyyetü'l-Arab" bu Câhiliye dönemi kanun dışı şairine nispet edilir. :: Şenfera
+"Lâmiyyetü'l-Acem"i yazan vezir şair. :: Tuğrâî
+Şenfera ve Urve b. Verd gibi Câhiliye dönemi kanun dışı şairlerine verilen ad. :: Sa'âlîk (su'lûk şairleri)
+Kafiyeleri değişen, çoğunlukla bestelenip okunan Endülüs'e özgü kıtalı şiir türü. :: Muvaşşah
+"Edhe't-tenâî bedîlen min tedânînâ" diye başlayan Nûniyye'siyle meşhur Kurtubalı şair. :: İbn Zeydûn
+Bûsîrî'nin رحمة الله عليه Kasîde-i Bürde'sinde her beyti bitiren harf. :: Mîm
+Şairler ve şiirleri üzerine "eş-Şi'r ve'ş-Şuarâ" kitabını yazan âlim. :: İbn Kuteybe رحمة الله عليه
+Mütenebbî'nin en güzel kasidelerinin çoğunu kendisi için yazdığı Halep emîri. :: Seyfüddevle
+Mütenebbî'nin önce övüp sonra hicvettiği Mısır hükümdarı. :: Kâfûr el-İhşîdî
+Hiciv şiirinin Arapça adı. :: Hicâ
+Kişinin kendisiyle veya kabilesiyle övündüğü şiirin Arapça adı. :: Fahr
+"Milletler ancak ahlâklarıyla ayakta kalır; ahlâkları giderse kendileri de gider" (manen) diyen şair. :: Ahmed Şevkî
+Arap dilini konuşturduğu kasidesinde "Ben bir denizim; derinliklerinde inciler saklıdır" (manen) diyen şair. :: Hâfız İbrâhim
+Kardeşi için yazdığı "Ve inne Sahran le-te'temmü'l-hüdâtü bihî" mersiyesinde onu tepesinde ateş yanan bir dağa benzeten şair. :: Hansâ ﵂
+## 300
+Halil'den sonra Ahfeş el-Evsat'ın رحمة الله عليه eklediği on altıncı vezin. :: Mütedârik
+"Kıfâ nebki"nin vezni olan, feûlün mefâîlün üzerine kurulu uzun vezin. :: Tavîl
+Bûsîrî'nin رحمة الله عليه Bürde'sinin ve "Bânet Suâd"ın vezni olan, müstef'ilün fâilün üzerine kurulu vezin. :: Basît
+İbn Mâlik'in رحمة الله عليه Elfiyye'si gibi öğretici manzumelerin çoğunda kullanılan, müstef'ilün tekrarından oluşan hafif vezin. :: Recez
+Lebîd'in ﵁ muallakasında kullanılan, mütefâilün tekrarından oluşan vezin. :: Kâmil
+Eski "el-Mufaddaliyyât" antolojisini derleyen Kûfeli âlim. :: Mufaddal ed-Dabbî
+Ukâz Panayırı'nda kırmızı deriden bir çadırda diğer şairler arasında hakemlik yapan şair. :: Nâbiga ez-Zübyânî
+Şiirinin musikisi sebebiyle "Sannâcetü'l-Arab" (Arapların zili) lakabı verilen Câhiliye şairi. :: A'şâ (Meymûn b. Kays)
+Mûte'de ordunun üçüncü komutanı olarak şehit düşen sahâbî şair. :: Abdullah b. Revâha ﵁
+Tebük'ten geri kalan üç kişiden biri olan ve tövbesi kabul edilen sahâbî şair. :: Kâ'b b. Mâlik ﵁
+Hikmetli şiirlerden oluşan meşhur bir divan kendisine nispet edilen fıkıh mezhebi imamı. :: İmam Şâfiî رحمة الله عليه
+Bûsîrî'nin رحمة الله عليه Sevgilimiz ve Efendimiz Hz. Muhammed'i ﷺ öven, hemze kafiyeli ikinci büyük şiiri. :: Hemziyye
+Ahmed Şevkî'nin Bürde ile aynı vezin ve kafiyede yazdığı, Sevgilimiz ve Efendimiz Hz. Muhammed'i ﷺ öven şiiri. :: Nehcü'l-Bürde
+Meşhur bir şiire rakip olmak veya onu onurlandırmak için aynı vezin ve kafiyede şiir yazmak. :: Muâraza (nazîre)
+Eski bir şiirin her beytine üç mısra ekleyerek her bendi beş mısralı hâle getirmek. :: Tahmîs
+Mütenebbî'nin asıl adı ve künyesi. :: Ebü't-Tayyib Ahmed b. Hüseyin
+"Câdeke'l-gaysü" muvaşşahını yazan Gırnata veziri. :: Lisânüddîn İbnü'l-Hatîb
+Nâzik el-Melâike ve Bedr Şâkir es-Seyyâb'ın öncülük ettiği, tam beyit yerine tef'ileleri serbestçe sayan modern şiir türü. :: Serbest şiir (şi'rü't-tef'île)
+## 400
+Muallakasında Kral Amr b. Hind huzurunda Bekir kabilesini Tağlib'e karşı savunan şair. :: Hâris b. Hillize
+Hatîb et-Tebrîzî'nin رحمة الله عليه uzun kasideler şerhi bu kadar şiiri kapsar. :: On
+Ebû Temmâm'ın antolojisi adını, bu erdem üzerine olan ilk ve en uzun bölümünden alır. :: Kahramanlık (el-hamâse)
+Ebû Temmâm'ın h. 223 (m. 838) yılında Amorium'un fethi üzerine yazdığı kaside bu mısrayla başlar (manen). :: Kılıç, kitaplardan daha doğru haber verir
+Uzun Tâiyye'nin sahibi, "Sultânü'l-Âşıkîn" diye anılan Kahireli sûfî şair. :: İbnü'l-Fârız رحمة الله عليه
+Şâtıbî'nin رحمة الله عليه yedi kıraat üzerine lâm kafiyeli meşhur manzumesi. :: Hırzü'l-Emânî (eş-Şâtıbiyye)
+Lekânî'nin رحمة الله عليه Eş'arî akaidi üzerine manzumesi. :: Cevheretü't-Tevhîd
+Beykûnî'nin رحمة الله عليه hadis usulü terimleri üzerine kısa manzumesi. :: el-Manzûmetü'l-Beykûniyye
+Süleyman el-Cemzûrî'nin رحمة الله عليه yeni başlayanlar için tecvid manzumesi. :: Tuhfetü'l-Etfâl
+İbnü'l-Cezerî'nin رحمة الله عليه Kur'ân talebelerinin ezberlediği tecvid manzumesi. :: el-Mukaddimetü'l-Cezeriyye
+Bir ilmi baştan sona ezberlenmek üzere nazımla anlatan öğretici şiir. :: Manzûme (nazm)
+Mâlikî âlim İbnü'n-Nahvî'nin رحمة الله عليه yazdığı, "İşteddî ezmetü tenfericî" diye başlayan ümit şiirinin adı nedir? :: el-Munferice
+Arap arûzu yapı taşlarını çadırın parçalarına göre adlandırır: ip (sebeb) ve bu. :: Veted (kazık)
+Bir tef'ilede izin verilen küçük değişiklik; örneğin sakin bir harfin düşürülmesi. :: Zihâf
+Lakabı "kötülüğü koltuğunun altında taşıdı" anlamına gelen kanun dışı şair. :: Teebbeta Şerran
+Emevî döneminin son büyük bedevî şairi; Meyy'e olan sevgisiyle meşhurdur. :: Zü'r-Rimme
+Adını Cemîl Büseyne'nin kabilesinden alan iffetli bedevî aşk şiiri. :: Uzrî şiir
+Bûsîrî'nin رحمة الله عليه Bürde'sine verdiği tam ad. :: el-Kevâkibü'd-Dürriyye fî Medhi Hayri'l-Beriyye
+"Bânet Suâd"a meşhur bir şerh yazan nahiv âlimi. :: İbn Hişâm el-Ensârî رحمة الله عليه
+İbn Sellâm el-Cumahî'nin şairleri tabakalara ayıran kitabı. :: Tabakâtü Fühûli'ş-Şuarâ
+## 500
+Rivayete göre Hassân b. Sâbit ﵁ yarısı İslâm'dan önce, yarısı İslâm'da olmak üzere bu kadar yaşadı. :: 120 yıl
+Lebîd ﵁ gibi hayatı hem Câhiliye'yi hem İslâm'ı içine alan şairlere verilen ad. :: Muhadramûn
+Zibrikân b. Bedr'i hicvettiği için Hz. Ömer'in ﵁ hapsettiği iğneleyici hiciv şairi. :: Hutay'e
+Oğullarının hepsi bir yıl içinde vefat edince onlar için Ayniyye mersiyesini yazan Hüzeylli şair. :: Ebû Züeyb el-Hüzelî
+Kayrevanlı İbn Reşîk'in şiir ve şiir eleştirisi üzerine yazdığı kitap. :: el-Umde
+"Nakdü'ş-Şi'r" adlı eseriyle şiirleri değerlendirmenin kurallarını ortaya koyan erken Abbâsî dönemi yazarı. :: Kudâme b. Ca'fer
+Öğüt dolu Lâmiyye'si "İ'tezil zikra'l-egânî ve'l-gazel" diye başlayan Şâfiî âlim. :: İbnü'l-Verdî رحمة الله عليه
+"Ziyâdetü'l-mer'i fî dünyâhu nuksânü" diye başlayan hikmetli Nûniyye'nin şairi. :: Ebü'l-Feth el-Bustî
+Kısa elif kafiyeli şiirine "el-Maksûre" denilen lügat âlimi. :: İbn Düreyd
+Endülüs şehirlerinin düşüşüne "Li-külli şey'in izâ mâ temme nuksânü" diye başlayan Nûniyye'siyle ağıt yakan şair. :: Ebü'l-Bekâ er-Rundî
+"el-Cennân" (bahçıvan) lakaplı Endülüslü tabiat şairi. :: İbn Hafâce
+Klasik şiiri yeniden canlandıran, h. 1322 (m. 1904) yılında vefat eden ve "kılıç ve kalem sahibi" diye anılan Mısırlı şair ve devlet adamı. :: Mahmud Sâmî el-Bârûdî
+Bûsîrî'nin رحمة الله عليه Hemziyye'sine verdiği tam ad. :: Ümmü'l-Kurâ fî Medhi Hayri'l-Verâ
+Birbirini hicveden Cerîr ve Ferazdak, Necid'in bu büyük kabilesindendi. :: Temîm
+Esmaî'nin derlediği, el-Mufaddaliyyât'ın tamamlayıcısı olan eski şiirler antolojisi. :: el-Asmaiyyât
+İbnü'l-Fârız'ın رحمة الله عليه "Nazmü's-Sülûk" diye de bilinen uzun sûfî şiiri bu harfle kafiyelenir. :: Tâ (et-Tâiyyetü'l-Kübrâ)
+Çoğu kasidenin ilk beytinde olduğu gibi, iki mısraı da kafiyeyle biten beytin adı. :: Tasrî'
+Bir cümleyi bir beyitten sonraki beyte taşımak; eski eleştirmenler bunu kusur sayardı. :: Tazmîn

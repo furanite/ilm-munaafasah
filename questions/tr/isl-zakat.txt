@@ -1,0 +1,253 @@
+# Turkish for isl-zakat.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Fıkıh: Zekât
+## 100
+İslâm'ın üçüncü şartı olan farz sadaka. :: Zekât
+"Zekât" kelimesi temizlik ve bu anlama gelir. :: Artma, bereketlenme (nemâ)
+Para ve ticaret mallarında zekâtın olağan oranı. :: %2,5 (kırkta bir)
+Zekâtın gerektiği en az mal miktarı. :: Nisab
+Zekâtın gerekmesi için malın bu kadar süre elde tutulması gerekir. :: Bir kamerî yıl (havl)
+Zekât alacak sekiz sınıfı sayan âyet. :: Tevbe 9:60
+Tevbe 9:60'ta sayılan ilk iki zekât sınıfı. :: Fakirler ve miskinler (fukarâ ve mesâkîn)
+Kur'ân-ı Kerîm'de zekât çoğu zaman bununla birlikte anılır. :: Namaz
+Zekât vermeyi reddedenlerle savaşan halife. :: Hz. Ebû Bekir es-Sıddîk ﵁
+Ramazan'ın sonunda verilen sadaka. :: Fıtır sadakası (zekâtü'l-fıtr)
+Zekât altın ve bu madenden verilir. :: Gümüş
+Serbestçe otlayan bu hayvanlardan zekât verilir. :: Deve, sığır, koyun ve keçi
+Hasat zamanı bu ürünlerden zekât verilir. :: Tahıllar ve meyveler (hurma gibi)
+Ürünlerin zekâtı bu günde gerekir. :: Hasat günü
+Kişinin oturduğu ev zekât açısından budur. :: Zekâta tâbi değildir
+Kişinin kendi bineği veya arabası zekât açısından budur. :: Zekâta tâbi değildir
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, zekâtın zenginlerden alınıp fakirlere verileceğini öğretmesi için bu sahâbîyi Yemen'e gönderdi. :: Hz. Muâz b. Cebel ﵁
+İttifakla, bakmakla yükümlü olunan bu yakın akrabalara zekât verilemez. :: Anne-baba ve çocuklar
+Zekât bu zatın ailesine verilemez. :: Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ (Hâşimoğulları)
+Zekât verirken niyetin hükmü. :: Şarttır
+Zekât alabilecek sınıfların sayısı. :: 8
+Zekâtın dışında, gönülden verilen yardım. :: Sadaka
+Fakire verilen zekât parası onun bu olur. :: Malı (mülkü)
+Kişinin giydiği elbiselerden ittifakla zekât gerekmez, çünkü bunlar budur. :: Şahsî kullanım eşyası
+"Onların mallarından, kendilerini temizleyeceğin bir sadaka al" (meali) âyeti bu sûrededir. :: Tevbe sûresi (9:103)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, sadakanın malı böyle yapmadığını bildirdi (mana olarak). :: Eksiltmez
+Zekât veren kişi onu gönül hoşluğuyla ve bunu yapmadan vermelidir. :: Başa kakmadan (minnet)
+Fıtır sadakası küçük-büyük, erkek ve bu her Müslüman için verilir. :: Kadın
+Fıtır sadakası esas olarak bu topluluğa verilir. :: Fakirler
+Topraktan çıkan ürünün zekâtına verilen ad. :: Öşür (onda bir)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, binek için tutulan atta ve bunda zekât olmadığını bildirdi (mana olarak). :: Müslümanın kölesi
+Kendi malının zekâtını vermekle yükümlü kişi Müslüman, hür ve böyle olmalıdır. :: Nisab sahibi
+Bankada nisabın üstündeki parayı tam bir yıl biriktirmek bunu gerektirir. :: Zekât (%2,5)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, üstteki elin bundan daha hayırlı olduğunu bildirdi (mana olarak). :: Alttaki el
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, üstteki elin bunu yapan el olduğunu açıkladı (mana olarak). :: Veren
+Baştaki âyetlerinde müminlerin "zekâtı verenler" olduğunu bildiren sûre. :: Mü'minûn sûresi
+Kural olarak zekât önce kişinin kendi şehrindeki fakirlere verilir; çünkü Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ zekâtın zenginlerinden alınıp bunlara verileceğini bildirdi. :: Onların fakirlerine
+Çoğunluğa göre zekâtla bu yapılamaz, çünkü zekât bir kişiye verilir. :: Cami (mescid inşası)
+Zekâtı vakti geldikten sonra mazeretsiz geciktirmek budur. :: Günahtır (hemen verilmelidir)
+Bir işletmenin ticaret mallarının zekâtına verilen ad. :: Ticaret zekâtı
+Allah, Kendi yolunda harcamayı yedi başak bitiren ve her başakta bu kadar tane bulunan bir tohuma benzetir. :: 100
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, sağ elinin verdiğini sol eli bilmeyecek kadar gizli sadaka vereni, Allah'ın o Gün bunu lütfedeceği yedi kişi arasında saydı (mana olarak). :: Gölge; O'nun gölgesinden başka gölgenin olmadığı Gün
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, akrabaya verilen sadakanın iki sevabı olduğunu bildirdi: sadaka ve bu (mana olarak). :: Sıla-i rahim (akrabalık bağını gözetmek)
+Gümüşte zekâtın oranı. :: %2,5
+Fıtır sadakasının diğer adı. :: Sadaka-i fıtr
+## 200
+Hadise göre altının nisabı. :: 20 miskal (dinar)
+Hadise göre gümüşün nisabı. :: 200 dirhem (5 ukıyye)
+Yaygın bir günümüz hesabına göre gram olarak altının nisabı. :: Yaklaşık 85 gram
+Yaygın bir günümüz hesabına göre gram olarak gümüşün nisabı. :: Yaklaşık 595 gram
+Hadise göre ürünlerin nisabı. :: 5 vesk
+Yağmur veya nehirle sulanan ürünlerde zekâtın oranı. :: %10 (öşür)
+Emek veya masrafla sulanan ürünlerde zekâtın oranı. :: %5
+Koyunun nisabı. :: 40
+40 ile 120 koyunun zekâtı. :: Bir koyun
+Devenin nisabı. :: 5
+5 ile 9 devenin zekâtı. :: Bir koyun
+Sığırın nisabı. :: 30
+Gömülü hazinenin (rikâz) zekât oranı. :: Beşte bir (%20)
+Sekiz sınıf arasında zekâtı toplamakla görevli olanlara verilen ad. :: el-Âmilîne aleyhâ
+Kalpleri İslâm'a ısındırılmak istenen sınıf. :: el-Müellefe-i kulûbuhum
+Borçlu olan sınıf. :: el-Gārimîn
+Yolda kalmış olan sınıf. :: İbnü's-sebîl
+"Allah yolunda" (meali) olan sınıf. :: Fî sebîlillâh
+Köleleri ve esirleri hürriyete kavuşturmak bu sınıftır. :: Fi'r-rikāb
+Hz. Ebû Bekir'in ﵁ hayvanların zekâtını belirleyen mektubu bu sahâbîye verildi. :: Hz. Enes b. Mâlik ﵁
+Ticaret mallarının nisabı bunun değeriyle ölçülür. :: Altın veya gümüş (ikisinden birinin nisabı)
+Hanefî mezhebinde paranın nisabı, fakire yarar olsun diye hangisi böyleyse onunla ölçülür. :: Daha düşük olan (fakire daha faydalı olan)
+10 ile 14 devenin zekâtı. :: İki koyun
+15 ile 19 devenin zekâtı. :: Üç koyun
+20 ile 24 devenin zekâtı. :: Dört koyun
+Yarısı yağmurla yarısı sulamayla yetişen ürünlerde zekâtın oranı. :: %7,5
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Hz. Muâz'a ﵁ zekât toplarken sürünün en iyisini almamasını, bundan sakınmasını söyledi. :: Mallarının en kıymetlisi
+Zekât memurları hasta, yaşlı veya böyle hayvanları almamalıdır. :: Kusurlu hayvanları
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ zekât memuruna bundan sakınmasını söyledi, çünkü onunla Allah arasında perde yoktur. :: Mazlumun duası
+Hanefî mezhebine göre malı uzun süre elinden alınıp sonra geri verilen kişi bunun zekâtını verir. :: Geçmiş yılların hiçbirinin (mâl-i dımâr)
+Hanefîlerin kaybolan veya el konulup sonra geri alınan mala verdiği ad. :: Mâl-i dımâr
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, zekâtın zengine ve böyle olana verilmeyeceğini bildirdi (mana olarak). :: Güçlü ve kazanabilecek durumda olan
+Hanefî mezhebinde bu kişi eşine zekât veremez. :: Koca (hanımına)
+Hanefî mezhebinde, Ebû Hanîfe'nin رحمة الله عليه görüşüne göre kadının fakir kocasına zekât vermesinin hükmü. :: Caiz değildir
+Zekâtın niyeti ödenirken veya şu anda yapılmalıdır. :: Maldan ayrıldığı anda
+Birinin zekâtını onun izni olmadan ödemek bunu doğurur. :: Onun yerine geçmez
+Zekâtı mal sahibi adına dağıtan emin kişiye verilen ad. :: Vekil
+Dört mezhebe göre "fî sebîlillâh" payı bu kişiler içindir. :: Cihad edenler (Hanefîlere göre onların fakirleri)
+Borcu malından fazla olan kişi bu zekât sınıfından sayılır. :: el-Gārimîn (borçlular)
+Memleketinde zengin olup yolda kalan yolcu zekâtı bu sıfatla alabilir. :: İbnü's-sebîl
+Hanefî mezhebinde nisaba sahip olunduktan sonra zekât bu kadar yıl için peşin verilebilir. :: Birkaç yıl
+Şâfiî mezhebinde zekât yalnızca bu süre için peşin verilebilir. :: Bir yıl
+Yağmurla sulanan araziden çıkan beş vesk hurmanın zekâtı. :: Yarım vesk (onda bir)
+Hanefî mezhebinde fıtır sadakası bu anda vâcib olur. :: Bayram günü fecir doğduğunda
+Şâfiî mezhebinde fıtır sadakası bu anda vâcib olur. :: Ramazan'ın son günü güneş batınca
+Fıtır sadakasını vermenin en faziletli vakti. :: Bayram namazından önce
+Gayrimüslim tebaanın zekât ve askerlik yerine ödediği vergi. :: Cizye
+## 300
+Hanefî mezhebinde kadınların altın takılarının zekâtı budur. :: Gerekir
+Şâfiî, Mâlikî ve Hanbelî mezheplerinde kadınların mubah takılarının zekâtı budur. :: Gerekmez (esas görüşe göre)
+Hanefî mezhebinde fıtır sadakası ve kurban için "nisab", ihtiyaç fazlası olarak buna sahip olmakla gerçekleşir. :: Nisab değeri
+Hanefî mezhebinde altın ve gümüş nisabı tamamlamak için bununla birleştirilir. :: Değer (kıymet)
+Şâfiî mezhebinde altın ve gümüş şöyle birleştirilir. :: Birleştirilmez
+Ticaret malları zekât için bu zamanda değerlendirilir. :: Yıl sonunda, piyasa değeriyle
+Hanefî mezhebinde ödenmesini beklediğiniz alacağın zekâtı. :: Tahsil edilince geçmiş yıllar için gerekir
+Hanefî mezhebinde Ebû Hanîfe'nin رحمة الله عليه görüşüne göre miktarı ne olursa olsun bunlarda ürün zekâtı gerekir. :: Topraktan çıkan her şey
+Şâfiî mezhebinde bunlarda ürün zekâtı gerekir. :: Depolanabilen temel gıdalar ile hurma ve kuru üzüm
+Çoğunluğun caiz gördüğü, zekâtı yılı dolmadan ödemeye verilen ad. :: Ta'cîlü'z-zekât
+Zekâtını erken vermek için Sevgilimiz ve Efendimiz Hz. Muhammed'den ﷺ izin isteyen sahâbî. :: Hz. Abbas ﵁
+Hanefî mezhebinde zekât yalnızca bir sınıfa verilebilir mi? :: Evet, verilebilir
+Şâfiî mezhebinde zekât, bulundukları takdirde bu kadar sınıf arasında paylaştırılmalıdır. :: Sekizinin hepsi (bulunanların hepsi)
+Hanefî mezhebinde zekâtı başka şehre göndermek mekruhtur; bunlara gönderilmesi hariç. :: Muhtaç akrabalar veya daha muhtaç bir topluluk
+Hanefî mezhebinde fakirin sahip olduğu şey. :: Nisabdan az mal
+Hanefî mezhebinde miskinin sahip olduğu şey. :: Hiçbir şey
+Şâfiî mezhebinde fakirin durumu bundan daha kötüdür. :: Miskin
+Şâfiî mezhebinde kadın, fakir olduğu takdirde zekâtını bu kişiye verebilir. :: Kocasına
+Kocasına sadaka vermeyi soran, İbn Mes'ûd'un ﵁ hanımı. :: Hz. Zeyneb ﵂
+Hanefî, Şâfiî ve Hanbelî mezheplerinde hayvanlarda zekât, ancak yılın çoğunda bunu yaparlarsa gerekir. :: Serbestçe otlamak (sâime)
+Hanefî mezhebinde altın veya gümüş olmasalar da bu ticaret mallarında zekât gerekir. :: Ticaret için tutulan bütün mallar, değerleri üzerinden
+Hanefî mezhebinde ticaret mallarının değeri bununla hesaplanır. :: Altın veya gümüşten nisaba ulaşan ve fakire faydalı olanla
+Şâfiî mezhebinde ticaret malları bununla değerlendirilir. :: Satın alındıkları para birimiyle
+Mâlikî mezhebinde iyi fiyat bekleyen tüccar (muhtekir), mallarının zekâtını şu durumda verir. :: Onları satınca (bir yıl için)
+Mâlikî mezhebinde sürekli alım satım yapan tüccar (müdîr) zekâtını böyle verir. :: Her yıl stokunu değerlendirir
+Hanefî mezhebinde 60'tan sonra sığırın zekâtı her 30 için bir tebî' ve her bu kadar için bir müsinne'dir. :: 40
+Hanefî mezhebinde mandalar zekâtta bunlarla birlikte sayılır. :: Sığırlar
+Hanefî mezhebinde Ebû Hanîfe'nin رحمة الله عليه görüşüne göre atlarda zekât, böyle olurlarsa gerekir. :: Otlayan, erkekli dişili, üretim için tutulan
+Hanefî mezhebinde iki talebe Ebû Yûsuf ve İmam Muhammed'in رحمة الله عليهما atlar hakkında söylediği. :: Zekât gerekmez
+Hanefî mezhebinde iki talebeye göre ürünler için gereken nisab. :: 5 vesk
+Şâfiî mezhebinde meyvelerde zekât yalnızca bu ikisinde gerekir. :: Hurma ve üzüm (kuru üzüm)
+Zekâtını bilmek için hasattan önce ağaçtaki meyveyi tahmin etmeye verilen ad. :: Hars
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, tahmin yapanlara mal sahibi için bu payı bırakmalarını söyledi. :: Üçte bir veya dörtte bir
+Şâfiî mezhebinde bal için gereken. :: Zekât gerekmez
+Şâfiî mezhebinde erkeğin altın yüzüğü gibi takılması haram olan süs eşyası için gereken. :: Zekât
+Hanefî mezhebinde altın ve gümüş kaplar için gereken. :: Zekât (kullanılmaları da haramdır)
+Hanefîler, iki altın bilezikli kadının meşhur hadisini bunu gerekli görmek için delil alır. :: Takıların zekâtı
+Hz. Âişe'nin ﵂ yeğenlerinin takılarının zekâtını vermediğine dair meşhur rivayeti bu mezhepler delil alır. :: Mâlikî, Şâfiî ve Hanbelî mezhepleri
+Hanefî mezhebinde, ödeme gücü olan ve borcunu ikrar eden borçludaki alacak bu tür borçtur. :: Kuvvetli borç (deyn-i kavî)
+Hanefî mezhebinde kuvvetli borcun zekâtı bu kadarı tahsil edilince verilir. :: Nisabın beşte biri (40 dirhem)
+Hanefî mezhebinde kadının alacağı olan mehrin zekâtı bundan sonra gerekir. :: Onu teslim alıp üzerinden bir yıl geçince
+Şâfiî mezhebinde ödeme gücü olan ve ikrar eden birindeki alacağınızın zekâtı. :: Her yıl gerekir (tahsil edilince ödenir)
+Hanefî mezhebinde nisab yılı nisaba ilk sahip olunduğu andan sayılır ve nisabın bu iki noktada tam olması gerekir. :: Yılın başında ve sonunda
+Şâfiî mezhebinde hayvan ve para nisabının bu süre boyunca tam olması gerekir. :: Bütün yıl
+Şâfiî mezhebinde yıl içinde sürüde doğan yavruların zekât için anneleriyle birlikte sayılmasına verilen ad. :: Nitâc (yavrular annelerine tâbidir)
+Şâfiî mezhebinde ortakların karışık sürülerinin zekâtta tek sürü sayılmasına verilen ad. :: Hulta
+Hanefî mezhebinde karışık sürülere (hulta) böyle muamele edilir. :: Her sahibin payı ayrı ayrı
+Hanefî mezhebinde zekâtla ölünün borçları ödenemez, çünkü bu eksiktir. :: Yaşayan bir kişiye temlik (mülk olarak verme)
+Hanefî mezhebinde gayrimüslime zekât vermenin hükmü. :: Caiz değildir
+Mâlikî, Şâfiî ve Hanbelî mezheplerinde, velisi tarafından ödenmek üzere bu küçük malikin malında zekât gerekir. :: Çocuk
+Hanefî mezhebinde bu küçük malikin parasında zekât gerekmez. :: Çocuk
+Mâlikî, Şâfiî ve Hanbelî mezheplerinde tahıl ve hurmanın nisabı bu kadar vesktir. :: 5
+İmam-ı Âzam Ebû Hanîfe'nin رحمة الله عليه görüşüne göre topraktan çıkan ürünün zekâtında en az miktar budur. :: Yoktur (her miktarda gerekir)
+Sadakayı başa kakmak ve incitmekle boşa çıkarmaya karşı uyaran âyet. :: Bakara 2:264
+Her başağında yüz tane bulunan yedi başak bitiren tohum âyeti. :: Bakara 2:261
+Altın ve gümüşü biriktirip Allah yolunda harcamayanları uyaran sûre. :: Tevbe sûresi (9:34)
+Rivayetlere göre zekât alacak kimse bulunamayacak kadar zekât dağıtmasıyla meşhur tâbiîn halifesi. :: Ömer b. Abdülazîz رحمة الله عليه
+Hazineden ve ganimetten alınan beşte bire verilen ad. :: Humus
+## 400
+Mâlikî mezhebinde çalıştırılan veya yemle beslenen hayvanların zekâtı budur. :: Yine de gerekir
+Hanefî mezhebinde malın üzerinden yıl geçmesine verilen ad. :: Havelânü'l-havl
+Hanefî mezhebinde yıl içinde kazanılıp nisaba eklenen mal. :: Asıl malın yılına katılır
+Şâfiî mezhebinde yıl içinde kazanılan yeni mal bunu başlatır. :: Kendi yılını
+121 ile 200 koyunun zekâtı. :: İki koyun
+201 ile 300 koyunun zekâtı. :: Üç koyun
+300 koyundan sonra her bu kadar koyun için bir koyun zekât verilir. :: 100
+25 ile 35 deve için verilen, ikinci yaşındaki dişi deve. :: Bintü mehâz
+36 ile 45 deve için verilen, üçüncü yaşındaki dişi deve. :: Bintü lebûn
+46 ile 60 deve için verilen, dördüncü yaşındaki dişi deve. :: Hıkka
+61 ile 75 deve için verilen, beşinci yaşındaki dişi deve. :: Cez'a
+30 sığırın zekâtı. :: Bir yaşında bir buzağı (tebî')
+40 sığırın zekâtı. :: İki yaşında bir sığır (müsinne)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ sürüleri bu sebeple birleştirmeyi veya ayırmayı yasakladı. :: Zekâtı azaltmak için
+Bir vesk bu kadar sâ'dır. :: 60
+Hanefî mezhebinde haraç vergisi ödeyen arazinin ürün zekâtı. :: Haraçla birlikte gerekmez
+Hanefî ve Hanbelî mezheplerinde arıların bu ürününde de zekât gerekir. :: Bal
+Hanefî mezhebinde fıtır sadakasını baba bunlar için vermekle yükümlüdür. :: Küçük çocukları
+Şâfiî mezhebinde koca bu kişinin fıtır sadakasını da verir. :: Hanımının
+Hanefî mezhebinde "kalpleri ısındırılacaklar" payının bununla sona erdiği kabul edilir (anlamı). :: Sahâbenin (رِضْوَانُ اللَّهِ عَلَيْهِمْ) icmâı
+Şâfiî mezhebinde "kalpleri ısındırılacaklar" payı budur (anlamı). :: Hâlâ geçerlidir; imanı zayıf Müslümanlar ve diğerleri için
+Şâfiî mezhebinde zekât memurunun payı buna göre belirlenir. :: Yaptığı işin ücreti
+Şâfiî mezhebinde "fî sebîlillâh" payı, bu durumda olan gönüllü savaşçılara verilir. :: Devletten maaş almayan
+Hanefî mezhebinde "fî sebîlillâh" payı bu tür savaşçıya verilir. :: Ordudan kopmuş fakir savaşçı
+Şâfiî mezhebinde iki taraf arasını bulmak için borçlanan kişi, böyle olsa bile zekât alabilir. :: Zengin olsa bile
+Barış sağlamak için borç yüklenen ve Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ kendisine istemenin üç durumda caiz olduğunu bildirdiği sahâbî. :: Hz. Kabîsa b. Muhârık ﵁
+Kabîsa hadisindeki üç durum: barış için borç, bir felaket ve bu. :: Kavminden üç akıllı kişinin şahit olduğu fakirlik
+Şâfiî mezhebinde her mal türünün zekâtı bundan ödenmelidir. :: Kendi cinsinden (değerinden değil)
+Hanefî mezhebinde zekâtın değerini para olarak ödemenin hükmü. :: Caizdir
+Hanefî âlim Ebû Yûsuf رحمة الله عليه Kitâbü'l-Harâc'ı bu halife için yazdı. :: Hârûnürreşîd رحمة الله عليه
+Hanefî mezhebinde zorla fethedilip halkının elinde bırakılan arazi bunu öder. :: Haraç
+Hanefî mezhebinde halkı kendi isteğiyle İslâm'ı kabul eden arazi bunu öder. :: Öşür
+Mâlikî mezhebinde madenlerde zekât oranı. :: %2,5
+Hanefî mezhebinde rikâz (gömülü hazine) madenleri de kapsar; oranı budur. :: Beşte bir
+Hanefî mezhebinde Ebû Hanîfe'ye رحمة الله عليه göre denizden çıkan amber ve inci için gereken. :: Hiçbir şey
+Şâfiî mezhebinde rikâz sayılması için hazinenin bu döneme ait olması gerekir. :: İslâm'dan önceye (câhiliye dönemi defini)
+Şâfiî mezhebinde rikâzda zekât, ancak buna ulaşan altın ve gümüşte gerekir. :: Nisab
+Şâfiî mezhebinde fıtır sadakası, bayram günü ve gecesinin ihtiyacından fazla buna sahip olana gerekir. :: Kendisinin ve bakmakla yükümlü olduklarının yiyeceği ve miktarı
+Hanefî mezhebinde baba, böyle olan çocuklarının fıtır sadakasını verir. :: Küçük ve fakir
+Hanefî mezhebinde koca, hanımının fıtır sadakasını ancak bu şekilde verir. :: Gönüllü bir iyilik olarak (vâcib değil)
+Şâfiî mezhebinde fıtır sadakası bu yerin temel gıdasından verilir. :: Verenin bulunduğu memleket
+Fıtır sadakasının "bir sâ' hurma veya bir sâ' arpa" olduğunu rivayet eden sahâbî (anlamı). :: Hz. Abdullah b. Ömer (رِضْوَانُ اللَّهِ عَلَيْهِمَا)
+5 vesk, 5 deve ve 5 ukıyye zekâtı hakkındaki hadisi rivayet eden sahâbî. :: Hz. Ebû Saîd el-Hudrî ﵁
+Birçok müfessirin bir zekât memuruyla ilgili rivayete bağladığı "Bir fâsık size bir haber getirirse onu araştırın" (meali) âyeti. :: Hucurât 49:6
+Şâfiî mezhebinde muteber görüşe göre fakir ve miskine bu süreye yetecek kadar verilebilir. :: Olağan bir ömrün ihtiyacı
+Hanefî mezhebinde fıtır sadakası bu kadar erken verilebilir. :: Ramazan'dan önce bile
+76 ile 90 devenin zekâtı. :: İki bintü lebûn
+91 ile 120 devenin zekâtı. :: İki hıkka
+120 deveden sonra her 40 deve için bir bintü lebûn, her bu kadar deve için bir hıkka verilir. :: 50
+60 sığırın zekâtı. :: İki tebî' (iki adet bir yaşında)
+Zekât toplarken "Bu sizin, bu da bana hediye edildi" dediği için Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ azarladığı adam (anlamı). :: İbnü'l-Lütbiyye
+## 500
+Fıtır sadakasının "oruçluyu boş sözlerden temizleme" olduğunu rivayet eden sahâbî (anlamı). :: Hz. Abdullah b. Abbas (رِضْوَانُ اللَّهِ عَلَيْهِمَا)
+Fıtır sadakasının miktarını bir sâ' yiyecek, hurma, arpa, peynir veya kuru üzüm olarak bildiren sahâbî. :: Hz. Ebû Saîd el-Hudrî ﵁
+Yarım sâ' Şam buğdayının bir sâ' hurmaya denk olduğunu söyleyen sahâbî (anlamı). :: Hz. Muâviye ﵁
+Yaygın bir hesaba göre bir dinarın (miskal) gram olarak ağırlığı. :: Yaklaşık 4,25 gram
+Hanefî mezhebi hayvan zekâtında hayvan yerine değerini vermeye izin verir mi? :: Evet
+Hanefî mezhebinde zekâta tâbi, artan mala verilen ad. :: el-Mâlü'n-nâmî
+Hanefî mezhebinde küçüğün veya akıl hastasının malındaki zekât hakkındaki görüş. :: Gerekmez (öşür ve fıtır hariç)
+Şâfiî, Mâlikî ve Hanbelî mezheplerinde küçüğün malındaki zekât hakkındaki görüş. :: Gerekir (velisi öder)
+Vasilere "Yetimlerin malıyla ticaret yapın ki zekât onu tüketmesin" diyen sahâbî (anlamı). :: Hz. Ömer b. Hattâb ﵁
+Ebû Ubeyd Kāsım b. Sellâm'ın رحمة الله عليه mal ve devlet gelirlerine dair meşhur kitabı. :: Kitâbü'l-Emvâl
+Hz. Ömer'in ﵁ sınırı geçen tüccarlardan alınmasını belirlediği onda bir vergi. :: Uşûr
+Şâfiî mezhebinde madenlerin (maden) zekâtı. :: Madenden çıkan altın ve gümüşte %2,5
+Hanefî mezhebinde madenlerin zekâtı. :: Rikâz gibi beşte bir
+"Üzerinden yıl geçmedikçe malda zekât yoktur" (anlamı) hadisini başkalarıyla birlikte bu sahâbî de rivayet eder. :: Hz. Ali b. Ebû Tâlib ﵁
+Hanefî mezhebinde kişinin kendi borçlarının zekâttaki yeri. :: Nisab hesaplanmadan önce borçlar düşülür
+Şâfiî mezhebinin yeni görüşünde kişinin borçları zekâta bunu yapar. :: Engel olmaz
+Ganimetin "beşte biri" bu sûrede açıklanır. :: Enfâl sûresi (8:41)
+İbn Zenceveyh'in رحمة الله عليه Kitâbü'l-Emvâl'i bu âlimin eserine dayanır. :: Ebû Ubeyd
+Şâfiî kadı Mâverdî'nin رحمة الله عليه zekâtı da içine alan devlet yönetimine dair kitabı. :: el-Ahkâmü's-Sultâniyye
+Hanbelî Ebû Ya'lâ el-Ferrâ رحمة الله عليه, Mâverdî'nin رحمة الله عليه kitabıyla aynı adı taşıyan bir kitap yazdı. :: el-Ahkâmü's-Sultâniyye
+Hanefîlerin "zekât maldaki bir haktır" ilkesi, zekâtın buna bağlı olduğu anlamına gelir (anlamı). :: Malın kendisine (ayn)
+Şâfiî mezhebinde zekât mala bu tür bir bağla bağlıdır. :: Muteber görüşe göre fakirlerle ortaklık (şirket)
+Hanefî mezhebinde zekât vâcib olduktan sonra nisab ihmal olmadan telef olursa zekât ne olur? :: Düşer
+Şâfiî mezhebinde zekât vâcib olup ödeme imkânı varken nisab telef olursa zekât ne olur? :: Borç olarak kalır
+Hanefî mezhebinde vasiyet etmemişse ölünün malındaki zekât ne olur? :: Düşer (mirasçıların ödemesi gerekmez)
+Şâfiî mezhebinde ölünün borçlu olduğu zekât terekesinden bu şekilde ödenir. :: Bir borç olarak, mirasçıların paylarından önce
+Hanefîlerin çocuğun malında zekât gerekmediği hükmü, zekâtın bu olmasına dayanır. :: Niyet ve ehliyet gerektiren bir ibadet
+Hz. Ömer'in ﵁ uygulamasında Müslüman topraklarına giren gayrimüslim tüccarın mallarından alınan verginin oranı. :: Onda bir
+Hz. Ömer'in ﵁ sınır ticareti vergisi uygulamasında Müslüman tüccarın mallarındaki oran. :: %2,5
+Hz. Ömer'in ﵁ sınır ticareti vergisi uygulamasında zımmî tüccarın mallarındaki oran. :: %5
+Sınırda mallardan ticaret vergisi toplayan memura verilen ad. :: Âşir
+Hanefî mezhebinde bütün zekâtı tek bir fakire nisabın üstünde vermenin hükmü. :: Caiz ama mekruh
+Şâfiî mezhebinde zekât, bakımı zekât verene ait olan bu kişilere verilmez. :: Anne-baba, çocuklar ve hanım
+Hanefî mezhebi zekâtın kardeşlere, amcalara, halalara, dayılara ve teyzelere verilmesine bu şartla izin verir. :: Fakir olmaları
+Hanefî mezhebinde fakir sanılan kişiye zekât verilip zengin olduğu anlaşılırsa, Ebû Hanîfe ve İmam Muhammed رحمة الله عليهما zekâtın ne olacağını söyler? :: Geçerli olur (yerine geçer)
+Gece sadakasını bir hırsıza, bir zâniyeye ve bir zengine veren ve sadakası kabul edilen adamın hadisi bu kitaptadır. :: Sahîh-i Buhârî
+Sonraki Hanefî âlimlerine göre kâğıt paranın zekâtı. :: Altın ve gümüş gibi gerekir
+"Altın ve gümüşü biriktirenler" (meali) âyeti Tevbe sûresinin bu numaralı âyetidir. :: 9:34
+O Gün biriktirilen altın ve gümüş kızdırılarak alınlar, yanlar ve bunlar dağlanacak. :: Sırtlar
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, zekâtı verilmeyen malın bu tür bir yılan olarak geleceğini bildirdi (mana olarak). :: Kel bir yılan (şucâ'-ı akra')
+İmam Gazâlî'nin رحمة الله عليه zekâtın iç anlamlarına dair bölümü bu kitaptadır. :: İhyâü Ulûmi'd-Dîn (Esrârü'z-Zekât)
+İmam Gazâlî رحمة الله عليه zekâtın çabuk, gizli ve bu olmadan verilmesi gerektiğini söyler. :: Başa kakma ve incitme (men ve ezâ)
+Hanefî mezhebinde kiraya verilmek için tutulan ev bunun zekâtını gerektirir. :: Evin değil, biriken kiranın
+Hanefî mezhebinde Ebû Hanîfe'nin رحمة الله عليه görüşüne göre bir sâ' bu kadar Irak rıtlıdır. :: 8
+Şâfiî, Mâlikî ve Hanbelî mezheplerinde bir sâ' bu kadar Irak rıtlıdır. :: 5 ve üçte bir

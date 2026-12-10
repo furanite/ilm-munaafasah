@@ -264,7 +264,7 @@ export default function App() {
             <div className="row">
               {screen === 'home' && (
                 <button className="btn" onClick={() => setGuide('rules')} data-testid="rules-btn">
-                  {lang === 'ur' ? 'قواعد' : lang === 'ar' ? 'القواعد' : 'Rules'}
+                  {lang === 'ur' ? 'قواعد' : lang === 'ar' ? 'القواعد' : lang === 'tr' ? 'Kurallar' : 'Rules'}
                 </button>
               )}
               {HOST_EDITION && (

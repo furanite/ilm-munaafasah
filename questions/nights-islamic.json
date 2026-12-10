@@ -4,9 +4,11 @@
     "name": "Blessed Mawlid Night",
     "nameAr": "ليلة المولد المبارك",
     "nameUr": "مولدِ مبارک کی رات",
+    "nameTr": "Mevlid-i Şerif Gecesi",
     "about": "The Blessed Seerah in Makkah and Madinah, the Companions (رِضْوَانُ اللَّهِ عَلَيْهِمْ), hadith, character and tasawwuf.",
     "aboutAr": "السيرة المباركة في مكة والمدينة، والصحابة (رِضْوَانُ اللَّهِ عَلَيْهِمْ)، والحديث، والأخلاق، والتصوف.",
     "aboutUr": "مکہ اور مدینہ میں سیرتِ مبارکہ، صحابۂ کرام (رِضْوَانُ اللَّهِ عَلَيْهِمْ)، حدیث، اخلاق اور تصوف۔",
+    "aboutTr": "Mekke ve Medine'de Siyer-i Nebî, sahâbe (رِضْوَانُ اللَّهِ عَلَيْهِمْ), hadis, ahlâk ve tasavvuf.",
     "cats": [
       "isl-seerah-makkah",
       "isl-seerah-madinah",
@@ -31,9 +33,11 @@
     "name": "Ramadan Special",
     "nameAr": "أمسية رمضان",
     "nameUr": "رمضان خصوصی",
+    "nameTr": "Ramazan Özel",
     "about": "Fasting, the Qur'an that was sent down in Ramadan, Complete the Ayah, charity and zakat, and the Blessed Seerah in Madinah.",
     "aboutAr": "الصيام، والقرآن الذي أُنزل في رمضان، وأكمل الآية، والصدقة والزكاة، والسيرة المباركة في المدينة.",
     "aboutUr": "روزہ، رمضان میں نازل ہونے والا قرآن، آیت مکمل کریں، صدقہ و زکوٰۃ، اور مدینہ میں سیرتِ مبارکہ۔",
+    "aboutTr": "Oruç, Ramazan'da indirilen Kur'ân, Âyeti Tamamla, sadaka ve zekât, ve Medine dönemi Siyer-i Nebî.",
     "cats": [
       "isl-sawm",
       "isl-quran",
@@ -57,9 +61,11 @@
     "name": "Hajj and Eid al-Adha",
     "nameAr": "الحج وعيد الأضحى",
     "nameUr": "حج اور عید الاضحیٰ",
+    "nameTr": "Hac ve Kurban Bayramı",
     "about": "Hajj, food and the udhiyah, the early Blessed Prophets ﵈, the Companions (رِضْوَانُ اللَّهِ عَلَيْهِمْ), Complete the Ayah and Islamic history.",
     "aboutAr": "الحج، والطعام والأضحية، والأنبياء الأوائل ﵈، والصحابة (رِضْوَانُ اللَّهِ عَلَيْهِمْ)، وأكمل الآية، والتاريخ الإسلامي.",
     "aboutUr": "حج، کھانا اور قربانی، ابتدائی انبیاءِ کرام ﵈، صحابۂ کرام (رِضْوَانُ اللَّهِ عَلَيْهِمْ)، آیت مکمل کریں اور اسلامی تاریخ۔",
+    "aboutTr": "Hac, yiyecekler ve kurban, ilk mübarek peygamberler ﵈, sahâbe (رِضْوَانُ اللَّهِ عَلَيْهِمْ), Âyeti Tamamla ve İslâm tarihi.",
     "cats": [
       "isl-hajj",
       "isl-food",
@@ -83,9 +89,11 @@
     "name": "Islamic Civilisation",
     "nameAr": "الحضارة الإسلامية",
     "nameUr": "اسلامی تہذیب",
+    "nameTr": "İslâm Medeniyeti",
     "about": "Picture questions on Islamic architecture, with history, scholars, the Companions (رِضْوَانُ اللَّهِ عَلَيْهِمْ), the Qur'an and Complete the Ayah.",
     "aboutAr": "أسئلة مصوّرة عن العمارة الإسلامية، مع التاريخ والعلماء والصحابة (رِضْوَانُ اللَّهِ عَلَيْهِمْ) والقرآن وأكمل الآية.",
     "aboutUr": "اسلامی فنِ تعمیر پر تصویری سوالات، ساتھ میں تاریخ، علماء، صحابۂ کرام (رِضْوَانُ اللَّهِ عَلَيْهِمْ)، قرآن اور آیت مکمل کریں۔",
+    "aboutTr": "İslâm mimarisi üzerine resimli sorular; tarih, âlimler, sahâbe (رِضْوَانُ اللَّهِ عَلَيْهِمْ), Kur'ân ve Âyeti Tamamla ile.",
     "cats": [
       "isl-architecture",
       "isl-history",
@@ -109,9 +117,11 @@
     "name": "Fiqh Night",
     "nameAr": "ليلة الفقه",
     "nameUr": "فقہ کی رات",
+    "nameTr": "Fıkıh Gecesi",
     "about": "Purification, prayer, fasting, zakat, food and drink, and money. Pick your madhhab on the setup screen.",
     "aboutAr": "الطهارة والصلاة والصيام والزكاة والطعام والشراب والمال. اختر مذهبك في شاشة الإعداد.",
     "aboutUr": "طہارت، نماز، روزہ، زکوٰۃ، کھانا پینا اور مال۔ ترتیب کی اسکرین پر اپنا مسلک چنیں۔",
+    "aboutTr": "Temizlik, namaz, oruç, zekât, yiyecek ve içecek, ve para. Mezhebinizi kurulum ekranında seçin.",
     "cats": [
       "isl-taharah",
       "isl-salah",
@@ -135,9 +145,11 @@
     "name": "Family Night",
     "nameAr": "ليلة العائلة",
     "nameUr": "خاندان کی رات",
+    "nameTr": "Aile Gecesi",
     "about": "All six Kids categories, parents against children.",
     "aboutAr": "فئات الأطفال الست كلها، الآباء ضد الأبناء.",
     "aboutUr": "بچوں کے تمام چھ زمرے، والدین بمقابلہ بچے۔",
+    "aboutTr": "Altı Çocuk kategorisinin hepsi; anne babalar çocuklara karşı.",
     "cats": [
       "kids-prophets",
       "kids-pillars",
@@ -149,6 +161,10 @@
     "teams": [
       "Parents",
       "Kids"
+    ],
+    "teamsTr": [
+      "Anne babalar",
+      "Çocuklar"
     ],
     "extras": {
       "golden": 2,
@@ -165,9 +181,11 @@
     "name": "Hanafi Night",
     "nameAr": "ليلة الحنفية",
     "nameUr": "حنفی رات",
+    "nameTr": "Hanefî Gecesi",
     "about": "The Hanafi school of Imam Abu Hanifah رحمة الله عليه: its imams and books, with cleanliness, prayer, fasting, zakat and Hajj by Hanafi rulings.",
     "aboutAr": "مذهب الإمام أبي حنيفة رحمة الله عليه: أئمته وكتبه، مع الطهارة والصلاة والصيام والزكاة والحج على المذهب الحنفي.",
     "aboutUr": "امام ابو حنیفہ رحمة الله عليه کا مسلک: اس کے ائمہ اور کتابیں، ساتھ میں حنفی احکام کے مطابق طہارت، نماز، روزہ، زکوٰۃ اور حج۔",
+    "aboutTr": "İmam Ebû Hanîfe'nin رحمة الله عليه Hanefî mezhebi: imamları ve kitapları; temizlik, namaz, oruç, zekât ve hac Hanefî hükümlerine göre.",
     "cats": [
       "isl-school-hanafi",
       "isl-taharah",
@@ -192,9 +210,11 @@
     "name": "Maliki Night",
     "nameAr": "ليلة المالكية",
     "nameUr": "مالکی رات",
+    "nameTr": "Mâlikî Gecesi",
     "about": "The Maliki school of Imam Malik رحمة الله عليه: its imams and books, with cleanliness, prayer, fasting, zakat and Hajj by Maliki rulings.",
     "aboutAr": "مذهب الإمام مالك رحمة الله عليه: أئمته وكتبه، مع الطهارة والصلاة والصيام والزكاة والحج على المذهب المالكي.",
     "aboutUr": "امام مالک رحمة الله عليه کا مسلک: اس کے ائمہ اور کتابیں، ساتھ میں مالکی احکام کے مطابق طہارت، نماز، روزہ، زکوٰۃ اور حج۔",
+    "aboutTr": "İmam Mâlik'in رحمة الله عليه Mâlikî mezhebi: imamları ve kitapları; temizlik, namaz, oruç, zekât ve hac Mâlikî hükümlerine göre.",
     "cats": [
       "isl-school-maliki",
       "isl-taharah",
@@ -219,9 +239,11 @@
     "name": "Shafi'i Night",
     "nameAr": "ليلة الشافعية",
     "nameUr": "شافعی رات",
+    "nameTr": "Şâfiî Gecesi",
     "about": "The Shafi'i school of Imam al-Shafi'i رحمة الله عليه: its imams and books, with cleanliness, prayer, fasting, zakat and Hajj by Shafi'i rulings.",
     "aboutAr": "مذهب الإمام الشافعي رحمة الله عليه: أئمته وكتبه، مع الطهارة والصلاة والصيام والزكاة والحج على المذهب الشافعي.",
     "aboutUr": "امام شافعی رحمة الله عليه کا مسلک: اس کے ائمہ اور کتابیں، ساتھ میں شافعی احکام کے مطابق طہارت، نماز، روزہ، زکوٰۃ اور حج۔",
+    "aboutTr": "İmam Şâfiî'nin رحمة الله عليه Şâfiî mezhebi: imamları ve kitapları; temizlik, namaz, oruç, zekât ve hac Şâfiî hükümlerine göre.",
     "cats": [
       "isl-school-shafii",
       "isl-taharah",
@@ -246,9 +268,11 @@
     "name": "Hanbali Night",
     "nameAr": "ليلة الحنابلة",
     "nameUr": "حنبلی رات",
+    "nameTr": "Hanbelî Gecesi",
     "about": "The Hanbali school of Imam Ahmad رحمة الله عليه: its imams and books, with cleanliness, prayer, fasting, zakat and Hajj by Hanbali rulings.",
     "aboutAr": "مذهب الإمام أحمد رحمة الله عليه: أئمته وكتبه، مع الطهارة والصلاة والصيام والزكاة والحج على المذهب الحنبلي.",
     "aboutUr": "امام احمد رحمة الله عليه کا مسلک: اس کے ائمہ اور کتابیں، ساتھ میں حنبلی احکام کے مطابق طہارت، نماز، روزہ، زکوٰۃ اور حج۔",
+    "aboutTr": "İmam Ahmed'in رحمة الله عليه Hanbelî mezhebi: imamları ve kitapları; temizlik, namaz, oruç, zekât ve hac Hanbelî hükümlerine göre.",
     "cats": [
       "isl-school-hanbali",
       "isl-taharah",

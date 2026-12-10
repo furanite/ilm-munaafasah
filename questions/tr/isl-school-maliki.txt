@@ -1,0 +1,132 @@
+# Turkish for isl-school-maliki.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Mâlikî Mezhebi
+## 100
+Mezhebine Mâlikî mezhebi denilen imam. :: İmam Mâlik b. Enes رحمة الله عليه
+İmam Mâlik رحمة الله عليه ömrü boyunca bu şehirde yaşadı ve ders verdi. :: Medine-i Münevvere
+İmam Mâlik'in رحمة الله عليه meşhur hadis ve fıkıh kitabı. :: el-Muvatta'
+İmam Mâlik'e رحمة الله عليه "İmâmu Dâri'l-Hicre", yani bu şehrin imamı denir. :: Medine-i Münevvere (Hicret yurdu)
+Mâlikî mezhebi, Libya'dan Fas'a kadar İslâm dünyasının bu bölgesinde başlıca mezheptir. :: Kuzey Afrika (Mağrib)
+Âlimleri ve kadıları Mâlikî mezhebine bağlı olan İspanya'daki Müslüman ülke. :: Endülüs
+İbn Ebû Zeyd el-Kayrevânî'nin رحمة الله عليه yeni başlayanların okuduğu kısa Mâlikî kitabı. :: er-Risâle
+Mâlikî mezhebindeki bilinen uygulamaya göre namazda ayakta dururken eller bu şekilde tutulur. :: Yanlara salıverilmiş (sedl)
+Mâlikî mezhebinde imam ve tek başına kılan kişi namazı bu kadar selamla bitirir. :: Bir
+Mâlikî mezhebinde abdestte başın bu kısmının meshedilmesi gerekir. :: Tamamının (bütün baş)
+Mâlikî mezhebinde kunut, sessizce bu namazda okunur. :: Sabah namazı
+Mâlikî mezhebinde abdest ve gusülde azaları ovmanın (delk) hükmü. :: Farz
+Başkenti Rabat olan bu ülkenin Müslümanlarının çoğu Mâlikî mezhebine bağlıdır. :: Fas
+Başkenti Tunus olan bu ülkenin Müslümanlarının çoğu Mâlikî mezhebine bağlıdır. :: Tunus
+Âlimleri asırlarca Mâlikî fıkhı okutan Timbuktu'nun bulunduğu Batı Afrika ülkesi. :: Mali
+Mâlikî mezhebinde abdestin farzlarının sayısı. :: 7
+Başkenti Nuakşot olan bu ülkenin Müslümanlarının çoğu Mâlikî mezhebine bağlıdır. :: Moritanya
+Başkenti Cezayir olan bu ülkenin Müslümanlarının çoğu Mâlikî mezhebine bağlıdır. :: Cezayir
+Başkenti Hartum olan bu ülkenin Müslümanlarının çoğu Mâlikî mezhebine bağlıdır. :: Sudan
+"el-Muvatta'" isminin anlamı. :: Çok çiğnenmiş, kolaylaştırılmış yol
+İmam Mâlik رحمة الله عليه, hürmetinden dolayı Medine-i Münevvere içinde bunu yapmazdı. :: Binek hayvanına binmek
+İmam Mâlik رحمة الله عليه bir kabri işaret ederek herkesin sözünün alınabileceğini veya terk edilebileceğini, bu kabrin sahibi hariç, söylemiştir (meali). :: Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ kabri
+Mâlikî mezhebinde vitir namazının hükmü. :: Sünnet-i müekkede (en kuvvetli sünnet)
+Mâlikî mezhebinde Fâtiha'dan sonra "Âmîn"i cemaat ve bu kişi söyler; açıktan okunan namazlarda imam söylemez. :: Tek başına namaz kılan
+## 200
+İmam Mâlik رحمة الله عليه yaklaşık bu yılda doğdu. :: h. 93 (m. 711-712)
+İmam Mâlik رحمة الله عليه bu yılda vefat etti. :: h. 179 (m. 795)
+Muvatta'ı İmam Mâlik'ten رحمة الله عليه okuyan, başka bir mezhebin kurucusu olan büyük imam. :: İmam Şâfiî رحمة الله عليه
+Cevapları el-Müdevvene'nin özünü oluşturan, İmam Mâlik'in رحمة الله عليه öğrencisi. :: Abdurrahman b. Kâsım رحمة الله عليه
+el-Müdevvene'yi derleyen Kayrevanlı âlim. :: Sahnûn رحمة الله عليه
+Muvatta' rivayeti bugün en çok bilinen rivayet olan Endülüslü öğrenci. :: Yahyâ b. Yahyâ el-Leysî رحمة الله عليه
+Mâlikî mezhebi bu şehir halkının uygulamasını hüküm kaynağı sayar. :: Medine-i Münevvere (amel-i ehl-i Medine)
+Mâlikî mezhebinde farz namazlarda Fâtiha'dan önce bu, ne açıktan ne de gizlice okunur. :: Besmele
+Mâlikî mezhebinde canlı köpeğin temizlik bakımından hükmü. :: Temiz (tâhir)
+Mâlikî mezhebinde abdest azalarını uzun ara vermeden peş peşe yıkamanın (muvâlât) hükmü. :: Farz (hatırladığı ve gücü yettiği sürece)
+Mâlikî mezhebinde fıtır sadakası bu şekilde verilir. :: Temel gıda olarak (parasal değeri olarak değil)
+Mâlikî mezhebinde Ramazan'ın başındaki tek bir niyet bunu kapsar. :: Bütün ay boyunca orucu
+Mâlik, İbn Ömer'in (رِضْوَانُ اللَّهِ عَلَيْهِمَا) bu âzatlısından, o da İbn Ömer'den: bu senede "altın zincir" denir. :: Nâfi' رحمة الله عليه
+Mâlikî mezhebinde teşehhüd, bu sahâbînin minberden öğrettiği teşehhüddür. :: Hz. Ömer b. Hattâb ﵁
+Mâlikî mezhebinde yolculukta namazı kısaltmanın hükmü. :: Sünnet-i müekkede (kuvvetli sünnet)
+Muvatta' ve el-Câmi' adlı kendi eserlerini yazan, İmam Mâlik'in رحمة الله عليه Mısırlı öğrencisi. :: Abdullah b. Vehb رحمة الله عليه
+"Rebîatü'r-Re'y" diye bilinen, İmam Mâlik'in رحمة الله عليه hocası. :: Rebîa b. Ebû Abdurrahman رحمة الله عليه
+İmam Mâlik'in رحمة الله عليه kendisinden çok hadis rivayet ettiği, Kureyş'ten Medineli büyük hadis âlimi. :: İbn Şihâb ez-Zührî رحمة الله عليه
+İmam Mâlik رحمة الله عليه bu konudaki fetvası yüzünden Medine'de kırbaçlandı. :: Zorla yaptırılan boşamanın geçersiz olması
+Mâlikî mezhebinde mestler üzerine meshin, muteber görüşe göre süre sınırı. :: Yoktur (belirli bir süre yok)
+Mâlikî mezhebinde Ramazan orucunda unutarak yiyen kişi bunu yapmalıdır. :: O günü kaza etmek
+Mâlikî mezhebinde imam açıktan okurken cemaat bunu yapar. :: Dinler, okumaz
+Mâlikî mezhebinde en bilinen görüşe göre namazda eller bu noktada kaldırılır. :: Sadece iftitah tekbirinde
+İmam Mâlik'in رحمة الله عليه Medine ameli hakkındaki meşhur mektubunu yazdığı, dostu olan Mısırlı âlim. :: Leys b. Sa'd رحمة الله عليه
+Mâlikî mezhebinde namaza sadece bu sözlerle başlanır. :: "Allâhu ekber"
+Mâlikî mezhebinde nikâh akdi için gelin tarafında bu kişi gerekir. :: Velî
+## 300
+Mâlikî âlimi İbn Ebû Zeyd el-Kayrevânî'ye رحمة الله عليه verilen lakap. :: Küçük Mâlik (Mâlik es-Sağîr)
+Sonraki dönem Mâlikî mezhebinde fetvanın esası olan, Halîl b. İshak'ın رحمة الله عليه kısa metni. :: Muhtasar-ı Halîl
+eş-Şifâ ve Tertîbü'l-Medârik'i yazan Sebte (Ceuta) Mâlikî kadısı. :: Kadı İyâz رحمة الله عليه
+Mâlikî âlimi ed-Derdîr'in رحمة الله عليه Halîl'e yazdığı şerh. :: eş-Şerhu'l-Kebîr
+İbn Âşir'in رحمة الله عليه akaid, ibadet ve tasavvufa dair Mâlikî manzumesi. :: el-Mürşidü'l-Muîn
+Mâlikî mezhebinde su, ne kadar az olursa olsun, necaset onun bunlardan birini değiştirene kadar temizleyici kalır. :: Rengi, tadı veya kokusu
+Mâlikî mezhebinde başka birine dokunmak abdesti ancak bu bulunduğunda bozar. :: Lezzet (kastedilen veya hissedilen)
+Mâlikî mezhebinde bir şeyi eksik bırakma sebebiyle yapılan sehiv secdesi bu noktada yapılır. :: Selamdan önce
+Mâlikî mezhebinde bir şeyi fazla yapma sebebiyle yapılan sehiv secdesi bu noktada yapılır. :: Selamdan sonra
+Mâlikî mezhebinde sabah namazının kunutu bu noktada okunur. :: Rükûdan önce (ikinci rekâtta kıraatten sonra)
+Mâlikî mezhebinde vitir, bu iki rekâttan sonra kılınan bir rekâttır. :: Şef' (iki rekât)
+Mâlikî mezhebinde şiddetli yağmurlu bir gecede camide bu iki namaz birleştirilebilir. :: Akşam ve yatsı
+Mâlikî mezhebinde namazların kısaltılması için yolculuğun bu mesafeye ulaşması gerekir. :: 48 mil (dört berîd)
+Mâlikî mezhebinde bir kızın ilk âdetinde en uzun hayız süresi. :: 15 gün
+Mâlikî mezhebinde Ramazan orucunu kasten yiyip içerek bozmak, kazanın yanında bunu da gerektirir. :: Kefâret
+Mâlikî mezhebinde Ramazan orucunu bozmanın kefâret çeşitlerinden en faziletlisi sayılan. :: Altmış fakiri doyurmak
+Mâlikî mezhebinde iki bayram namazının hükmü. :: Sünnet-i müekkede
+Mâlikî mezhebinde muteber görüşe göre cuma namazı, imam dışında sonuna kadar kalan bu kadar erkekle sahih olur. :: 12
+İbn Âsım'ın رحمة الله عليه Fas'ta kadıların okuduğu, yargılamaya dair Mâlikî manzumesi. :: Tuhfetü'l-Hükkâm (el-Âsımiyye)
+Muhammed ez-Zürkânî'nin رحمة الله عليه Muvatta' şerhi bu adla bilinir. :: Şerhu'z-Zürkânî ale'l-Muvatta'
+İbn Ferhûn'un رحمة الله عليه Mâlikî âlimlerin tabakalarına dair kitabı. :: ed-Dîbâcü'l-Müzheb
+Mâlikî mezhebinde sabah namazından önceki iki rekâta verilen özel ad. :: er-Ragîbe
+## 400
+Mâlikî mezhebinde köpek temiz kabul edildiği için, köpeğin içtiği kabın yedi kez yıkanması bu sebeple yapılır. :: Taabbüdî olarak (necaset için değil)
+Mâlikî mezhebinde kadının mubah kullanım için taktığı altın ziynete zekât düşmez. Başka hangi iki mezhep buna katılır? :: Şâfiî ve Hanbelî mezhepleri
+Mâlikî mezhebinde deniz hayvanlarının yenmesi hükmü. :: Helal (muteber görüşe göre hepsi)
+el-Furûk ve ez-Zahîre'yi yazan Mısırlı Mâlikî âlimi. :: Şihâbüddîn el-Karâfî رحمة الله عليه
+Şerîatın maksatlarına dair el-Muvâfakât'ı yazan Gırnatalı Mâlikî âlimi. :: Ebû İshak eş-Şâtıbî رحمة الله عليه
+ed-Desûkî'nin رحمة الله عليه meşhur hâşiyesi bu Mâlikî şerhi üzerinedir. :: eş-Şerhu'l-Kebîr (ed-Derdîr'in رحمة الله عليه)
+Abdurrahman el-Ahdarî'nin رحمة الله عليه ibadete dair kısa Mâlikî metni. :: Muhtasarü'l-Ahdarî
+Mâlikî mezhebinde birinci rekâttaki bayram tekbirleri, iftitah tekbiri dahil bu kadardır. :: 7
+Mâlikî mezhebinde ikinci rekâttaki bayram tekbirleri, kıyam tekbiri dahil bu kadardır. :: 6
+Mâlikî âlimi büyük İbn Rüşd (dede) رحمة الله عليه, el-Utbiyye'yi açıklayan bu büyük eseri yazdı. :: el-Beyân ve't-Tahsîl
+Sahnûn رحمة الله عليه gibi âlimleriyle mezhebi Kuzey Afrika'ya yayan Tunus'taki Mâlikî şehri. :: Kayrevan
+Mâlikî mezhebinde A'lâ ve Kâfirûn ile kılınan şef'den sonra, vitrin tek rekâtında bunlar okunur. :: İhlâs, Felak ve Nâs
+Mâlikî mezhebinde namazda hem fazlalık hem eksiklik yapan kişinin sehiv secdesi bu noktada olur. :: Selamdan önce
+Mâlikî âlimi el-Hattâb'ın رحمة الله عليه Halîl'e yazdığı şerh. :: Mevâhibü'l-Celîl
+Muhtasar-ı Halîl'de "ihtiyâr" kelimesi bu âlimin tercihine işaret eder. :: el-Lahmî رحمة الله عليه
+Muhtasar-ı Halîl'de "tercîh" kelimesi bu âlimin tercihine işaret eder. :: İbn Yûnus رحمة الله عليه
+Muhtasar-ı Halîl'de "zuhûr" kelimesi bu âlimin açık bulduğu görüşe işaret eder. :: İbn Rüşd (dede) رحمة الله عليه
+Muhtasar-ı Halîl'de "kavl" kelimesi bu âlimin görüşüne işaret eder. :: el-Mâzerî رحمة الله عليه
+Muhtasar-ı Halîl'de "hilâf" kelimesi bu anlama gelir. :: Âlimler hangi görüşün meşhur olduğunda ihtilaf etmiştir
+el-Venşerîsî'nin رحمة الله عليه Mağrib ve Endülüs âlimlerinin fetvalarını toplayan büyük eseri. :: el-Mi'yârü'l-Mu'rib
+İmam Mâlik'in رحمة الله عليه gençliğinde uzun yıllar ders aldığı hocası. :: Abdullah b. Hürmüz رحمة الله عليه
+Meyyâre رحمة الله عليه, İbn Âşir'in رحمة الله عليه el-Mürşidü'l-Muîn'ine bu şerhi yazdı. :: ed-Dürrü's-Semîn
+İbn Ebû Zeyd'in رحمة الله عليه er-Risâle'si bu adla da bilinir. :: Bâkûretü's-Sa'd
+Muhammed Mahlûf'un رحمة الله عليه Mâlikî âlimlerin tabakalarına dair kitabı. :: Şeceretü'n-Nûri'z-Zekiyye
+İbnü'l-Kâsım'a رحمة الله عليه sorduğu sorularla Müdevvene'yi başlatan ve Sicilya'da orduya kumanda ederken vefat eden İmam Mâlik'in رحمة الله عليه öğrencisi. :: Esed b. Furât رحمة الله عليه
+el-Utbî'nin رحمة الله عليه derlediği, sonra İbn Rüşd'ün (dede) رحمة الله عليه açıkladığı erken dönem Mâlikî kitabı. :: el-Utbiyye (el-Müstahrece)
+Endülüslü Abdülmelik b. Habîb'in رحمة الله عليه erken dönem Mâlikî kitabı. :: el-Vâzıha
+Mısırlı İbnü'l-Mevvâz'ın رحمة الله عليه erken dönem Mâlikî kitabı. :: el-Mevvâziyye
+## 500
+Zarara götüren yolları kapatmak anlamına gelen bu Mâlikî hüküm kaynağı. :: Sedd-i zerâi'
+Nasla belirtilmemiş maslahatlara verilen, Mâlikî mezhebinin kaynak olarak kullandığı ad. :: el-Mesâlihu'l-mürsele
+Müdevvene'nin ötesinde mezhebin görüşlerini toplayan, İbn Ebû Zeyd'in رحمة الله عليه erken dönem Mâlikî kitabı. :: en-Nevâdir ve'z-Ziyâdât
+et-Telkîn ve el-İşrâf'ı yazan Bağdatlı Mâlikî kadısı. :: Kadı Abdülvehhâb el-Bağdâdî رحمة الله عليه
+Endülüslü Mâlikî âlimi İbn Abdülber'in رحمة الله عليه Muvatta'a yazdığı büyük şerh. :: et-Temhîd (ve el-İstizkâr)
+Mâlikî mezhebinde "el-meşhûr" terimi bu anlama gelir. :: En bilinen görüş; çoğunlukla İbnü'l-Kâsım'ın رحمة الله عليه rivayeti
+Halîl b. İshak رحمة الله عليه girişinde kitabının Mâlikî mezhebinde bunu açıkladığını söyler. :: Fetvaya esas olan görüş (mâ bihi'l-fetvâ)
+el-Hareşî'nin رحمة الله عليه Halîl'e yazdığı Mâlikî şerhi bu ülkedendir. :: Mısır
+Mâlikî âlimi el-Mevvâk'ın رحمة الله عليه Halîl'e yazdığı şerh. :: et-Tâc ve'l-İklîl
+Mâlikî âlimi Ebü'l-Velîd el-Bâcî'nin رحمة الله عليه Muvatta'a yazdığı şerh. :: el-Müntekâ
+Gırnatalı Mâlikî âlimi İbn Cüzey'in رحمة الله عليه mezhepleri karşılaştıran derli toplu kitabı. :: el-Kavânînü'l-Fıkhiyye
+İbnü'l-Hâcib'in رحمة الله عليه Halîl'inkinden önce gelen kısa Mâlikî kitabı. :: Câmiu'l-Ümmehât (Muhtasaru İbni'l-Hâcib)
+Mâlikî âlimi en-Nefrâvî'nin رحمة الله عليه er-Risâle'ye yazdığı şerh. :: el-Fevâkihü'd-Devânî
+Mâlikî âlimi Şeyh Illeyş'in رحمة الله عليه Halîl'e yazdığı şerh. :: Minehu'l-Celîl
+Fas'ta fetvada takip edilen, bir memleketin kadılarının uygulamasını ifade eden Mâlikî terimi. :: Mâ cerâ bihi'l-amel (el-amel)
+Bir fiil işlendikten sonra zarardan kaçınmak için diğer mezhebin görüşüne de bir ağırlık veren Mâlikî ilkesi. :: Murâât-ı hilâf
+el-Lahmî'nin رحمة الله عليه el-Müdevvene şerhinin adı. :: et-Tabsıra
+el-Mâzerî'nin رحمة الله عليه Kadı Abdülvehhâb'ın رحمة الله عليه et-Telkîn'ine yazdığı şerhin adı. :: Şerhu't-Telkîn
+İbn Şâs'ın رحمة الله عليه Gazâlî'nin رحمة الله عليه el-Vecîz'i gibi düzenlenmiş Mâlikî kitabı. :: İkdü'l-Cevâhiri's-Semîne
+İbnü'l-Hâcib'in رحمة الله عليه sonraki âlimlerin çokça şerh ettiği kısa usûl-i fıkıh kitabı. :: Muhtasarü'l-Müntehâ
+İbn Âşir'in رحمة الله عليه el-Mürşidü'l-Muîn manzumesinin tam adı bu kelimelerle biter. :: ale'd-Darûrî min Ulûmi'd-Dîn
+Sicilyalı İbn Yûnus'un رحمة الله عليه mezhebin hükümlerini toplayan Mâlikî eseri el-Câmi'. :: el-Câmi' li-Mesâili'l-Müdevvene
+Mâlikî mezhebinde selamdan önceki sehiv secdesinin ardından, selamdan önce bu yapılır. :: Teşehhüd tekrar okunur
+Hukukî tariflere dair kısa kitabı el-Hudûd'u er-Rassâ'ın رحمة الله عليه şerh ettiği Tunuslu Mâlikî âlimi. :: İbn Arafe رحمة الله عليه
+el-Mukaddimâtü'l-Mümehhidât adlı eseri Müdevvene'nin esaslarını açıklayan Kurtubalı Mâlikî âlimi. :: İbn Rüşd (dede) رحمة الله عليه

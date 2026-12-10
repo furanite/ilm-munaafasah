@@ -1,0 +1,95 @@
+# Turkish for isl-scholars-modern.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Çağdaş âlimler
+## 100
+Kur'ân-ı Kerîm üzerine "Havâtır" adlı televizyon sohbetleriyle bütün Arap dünyasında sevilen Mısırlı âlim. :: Şeyh Muhammed Mütevellî eş-Şa'râvî رحمة الله عليه
+"Fıkhu's-Sîre"nin müellifi olan ve h. 1434 (m. 2013) yılında bir camide ders verirken şehid edilen Şamlı âlim. :: Şeyh Muhammed Saîd Ramazan el-Bûtî رحمة الله عليه
+Büyük tefsiri "et-Tahrîr ve't-Tenvîr" adını taşıyan Tunuslu âlim. :: Şeyh Muhammed et-Tâhir b. Âşûr رحمة الله عليه
+Çok ciltli "el-Fıkhu'l-İslâmî ve Edilletüh" eserinde mezheplerin görüşlerini ortaya koyan Suriyeli âlim. :: Şeyh Vehbe ez-Zuhaylî رحمة الله عليه
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ soyundan gelen, "Mefâhîm Yecibü en Tusahhah"ı yazan Mekke-i Mükerreme âlimi. :: Seyyid Muhammed b. Alevî el-Mâlikî رحمة الله عليه
+Çok bölümlü tefsiri ve öğretisi "Risale-i Nur" diye anılan, Türkiyeli Kürt âlim. :: Bediüzzaman Said Nursî رحمة الله عليه
+Yemen'in Terîm şehrinde Dârü'l-Mustafâ medresesini kuran âlim. :: Habîb Ömer b. Hafîz حفظه الله
+h. 1431 (m. 2010) yılından beri Ezher Şeyhi olan Mısırlı âlim. :: Şeyh Ahmed et-Tayyib حفظه الله
+h. 1424 (m. 2003) yılından h. 1434 (m. 2013) yılına kadar Mısır Büyük Müftüsü olan Mısırlı âlim. :: Şeyh Ali Cum'a حفظه الله
+Tasavvuf ve Siyer-i Nebî üzerine yazan, "asrın Gazâlî'si" diye bilinen Ezher Şeyhi. :: Şeyh Abdülhalîm Mahmûd رحمة الله عليه
+Müslüman Toplumlarda Barışı Teşvik Forumu'na başkanlık eden, Mâlikî fıkhı ve usûl âlimi Moritanyalı âlim. :: Şeyh Abdullah b. Beyyah حفظه الله
+Abu Dabi'de Tâbah Vakfı'nı kuran Terîmli Yemenli dâvetçi. :: Habîb Ali el-Cifrî حفظه الله
+Şeyhi Mısır âlimlerine önderlik eden, Kahire'nin köklü camii ve üniversitesi. :: Ezher
+Yemen'in Hadramut bölgesinde, pek çok âlimi ve Dârü'l-Mustafâ medresesiyle meşhur kasaba. :: Terîm
+Şeyh Şa'râvî رحمة الله عليه televizyonda bunu açıklamasıyla meşhur oldu. :: Kur'ân-ı Kerîm (tefsir)
+Mısır ve Suriye'de olduğu gibi bir ülkenin baş müftüsünün unvanı. :: Büyük Müftü (Müftü-i Âzam)
+Şeyh Bûtî'nin رحمة الله عليه on yıllarca ders verdiği ve şehid edildiği şehir. :: Dımaşk (Şam)
+## 200
+Şeyh Şa'râvî رحمة الله عليه bu yılda vefat etti. :: h. 1419 (m. 1998)
+Şeyh Muhammed et-Tâhir b. Âşûr'un رحمة الله عليه şerîatın yüce amaçlarına dair kitabı. :: Makāsıdü'ş-Şerîati'l-İslâmiyye
+Şeyh Vehbe ez-Zuhaylî'nin رحمة الله عليه Kur'ân-ı Kerîm'in tamamını kapsayan tefsiri. :: et-Tefsîru'l-Münîr
+Şeyh Bûtî'nin رحمة الله عليه medrese ve camilerde çokça okutulan Siyer-i Nebî kitabı. :: Fıkhu's-Sîreti'n-Nebeviyye
+"Menhecü'n-Nakd fî Ulûmi'l-Hadîs" adlı eseri pek çok üniversitede okutulan Suriyeli hadîs âlimi. :: Şeyh Nûreddin Itr رحمة الله عليه
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ vasıflarına dair "Seyyidünâ Muhammed Resûlullah ﷺ" kitabını yazan Halepli âlim. :: Şeyh Abdullah Sirâceddin رحمة الله عليه
+Pek çok rivayet senedi sebebiyle "Müsnidü'd-Dünyâ" diye anılan, Endonezya asıllı Mekke-i Mükerreme âlimi. :: Şeyh Muhammed Yâsîn el-Fâdânî رحمة الله عليه
+"el-Medhalü'l-Fıkhiyyü'l-Âmm" eseriyle İslâm hukukunu modern hukuk çalışmalarına açan Suriyeli fakih. :: Şeyh Mustafa Ahmed ez-Zerkā رحمة الله عليه
+h. 1354 (m. 1935) yılında vefat eden, "Muhaddisü'ş-Şâm" diye anılan büyük Dımaşk hadîs âlimi. :: Şeyh Bedreddin el-Hasenî رحمة الله عليه
+Seyyid Muhammed b. Alevî el-Mâlikî رحمة الله عليه bu yılda vefat etti. :: h. 1425 (m. 2004)
+Şeyh Muhammed Zâhid el-Kevserî رحمة الله عليه bu şehirde vefat etti. :: Kahire
+Pek çok eserin ve meşhur bir Urduca na't kitabının müellifi olan, Hindistan'ın Bareilly şehrinden Hanefî âlim. :: İmam Ahmed Rıza Han رحمة الله عليه
+Şeyh Said Nursî'ye رحمة الله عليه verilen, "asrın harikası" anlamındaki unvan. :: Bediüzzaman
+Şeyh Said Nursî'nin رحمة الله عليه h. 1379 (m. 1960) yılında vefat ettiği, Türkiye'nin güneydoğusundaki şehir. :: Urfa (Şanlıurfa)
+Habîb Ömer b. Hafîz'le حفظه الله bağlantılı, Terîm'deki kız medresesi. :: Dârü'z-Zehrâ
+Şeyh Mustafa Sabri'nin رحمة الله عليه îmanı materyalizme ve şüpheciliğe karşı savunan büyük eseri. :: Mevkıfü'l-Akl ve'l-İlm ve'l-Âlim
+Şeyh Bedreddin el-Hasenî رحمة الله عليه Dımaşk'taki bu büyük camide on yıllarca ders verdi. :: Emevî Camii
+## 300
+Şeyh Abdülhalîm Mahmûd رحمة الله عليه bu yılda vefat etti. :: h. 1398 (m. 1978)
+Şeyh Muhammed et-Tâhir b. Âşûr رحمة الله عليه bu yılda vefat etti. :: h. 1393 (m. 1973)
+Şeyh Vehbe ez-Zuhaylî رحمة الله عليه bu yılda vefat etti. :: h. 1436 (m. 2015)
+Şeyh Nûreddin Itr رحمة الله عليه bu yılda vefat etti. :: h. 1442 (m. 2020)
+Sıddîkī ailesinden, h. 1413 (m. 1993) yılında vefat eden Tancalı Faslı hadîs âlimi. :: Şeyh Abdullah b. es-Sıddîk el-Gumârî رحمة الله عليه
+Eş'arî akîdesine dair "Miftâhu'l-Cenne"yi yazan, Cezayir doğumlu Dımaşklı Şâzelî şeyhi. :: Şeyh Muhammed el-Hâşimî et-Tilimsânî رحمة الله عليه
+Mesleği dokumacılık olan ve tasavvufî şiirler yazan Dımaşklı Şâzelî şeyhi. :: Şeyh Abdurrahman eş-Şâğûrî رحمة الله عليه
+Kabir ziyaretine ve teberrüke saldıranlara karşı "Tathîru'l-Fuâd"ı yazan Mısır Büyük Müftüsü. :: Şeyh Muhammed Bahît el-Mutîî رحمة الله عليه
+Pek çok Habîb'in hocası olan, h. 1431 (m. 2010) yılında vefat eden Hadramutlu Cidde âlimi. :: Habîb Abdülkādir es-Sekkāf رحمة الله عليه
+Yûsuf en-Nebhânî'nin رحمة الله عليه, Sevgilimiz ve Efendimiz Hz. Muhammed'den ﷺ yardım istemenin (istiğâse) delillerine dair kitabı. :: Şevâhidü'l-Hak
+Şeyh Bûtî'nin رحمة الله عليه, mezhebe uymayı reddedenlere karşı dört mezhebi savunan kitabı. :: el-Lâmezhebiyye
+Şeyh Bûtî'nin رحمة الله عليه şerîatta kamu yararının (maslahat) sınırlarına dair kitabı. :: Davâbitu'l-Maslaha
+Ezher Şeyhliği ve daha önce Ezher Üniversitesi Rektörlüğü görevlerinde bulunan Mısırlı âlim. :: Şeyh Ahmed et-Tayyib حفظه الله
+Şeyh Ali Cum'a'nın حفظه الله okuyucuyu klasik İslâm mirasına yönlendiren kitabı. :: et-Tarîk ile't-Türâsi'l-İslâmî
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ soyundan gelen, Mâlikî mezhebi ve hadîs okutan, babası da Emevî Camii âlimi olan Dımaşklı âlim. :: Şeyh Muhammed Ebü'l-Hüdâ el-Ya'kūbî حفظه الله
+Şeyh Ali Cum'a'nın حفظه الله öğrencisi olan ve "Esânîdü'l-Mısriyyîn"i yazan Ezherli Mısırlı âlim. :: Şeyh Üsâme es-Seyyid el-Ezherî حفظه الله
+"Câmiu Kerâmâti'l-Evliyâ"yı ve el-Mecmûatü'n-Nebhâniyye'yi derleyen Filistin doğumlu kadı ve şair. :: Şeyh Yûsuf en-Nebhânî رحمة الله عليه
+Şeyh Muhammed et-Tâhir b. Âşûr رحمة الله عليه Tunus'un bu büyük camii ve üniversitesine başkanlık etti. :: Zeytûne
+## 400
+Şeyh Mustafa Sabri رحمة الله عليه bu yılda vefat etti. :: h. 1373 (m. 1954)
+Şeyh Muhammed Zâhid el-Kevserî رحمة الله عليه bu yılda vefat etti. :: h. 1371 (m. 1952)
+Şeyh Hasaneyn Mahlûf رحمة الله عليه bu yılda vefat etti. :: h. 1410 (m. 1990)
+Şeyh Mustafa ez-Zerkā رحمة الله عليه bu yılda vefat etti. :: h. 1420 (m. 1999)
+Şeyh Yâsîn el-Fâdânî رحمة الله عليه bu yılda vefat etti. :: h. 1410 (m. 1990)
+Şeyh Abdullah Sirâceddin رحمة الله عليه bu yılda vefat etti. :: h. 1422 (m. 2002)
+İmam Ahmed Rıza Han رحمة الله عليه bu yılda vefat etti. :: h. 1340 (m. 1921)
+Şeyh Kevserî'nin رحمة الله عليه pek çok kısa yazısı bu başlık altında toplandı. :: Makālâtü'l-Kevserî
+Şeyh Kevserî'nin رحمة الله عليه İmam Ebû Yûsuf'un رحمة الله عليه hayatına dair kitabı. :: Hüsnü't-Tekādî
+Şeyh Mustafa ez-Zerkā'nın رحمة الله عليه, kendisi de âlim olan babası, Mecelle'nin küllî kaidelerine bu meşhur şerhi yazdı. :: Şerhu'l-Kavâidi'l-Fıkhiyye
+Seyyid Muhammed b. Alevî el-Mâlikî'nin رحمة الله عليه, kendisi de Mekke-i Mükerreme'deki Harem'de ders veren babası. :: Seyyid Alevî b. Abbas el-Mâlikî رحمة الله عليه
+Seyyid Muhammed b. Alevî el-Mâlikî رحمة الله عليه mübarek Mevlid ve delilleri üzerine bu kitabı yazdı. :: Havle'l-İhtifâl bi-Zikra'l-Mevlidi'n-Nebeviyyi'ş-Şerîf
+Şeyh Abdülhalîm Mahmûd'un رحمة الله عليه, adı Allah'ın kendisine olan nimetlerinden söz eden otobiyografisi. :: el-Hamdü lillâh Hâzihî Hayâtî
+Şeyh Abdullah b. Beyyah'ın حفظه الله şerîatın amaçları ve fıkıh usûlüne dair kitabı. :: Alâkatü Makāsıdi'ş-Şerîa bi-Usûli'l-Fıkh
+Şeyh Nûreddin Itr'ın رحمة الله عليه hocası olan ve Şa'bâniyye medresesini yöneten Halepli Hanefî hadîs âlimi. :: Şeyh Abdullah Sirâceddin رحمة الله عليه
+Şeyh Kevserî'nin رحمة الله عليه notları, Beyhakî'nin رحمة الله عليه Allah'ın isim ve sıfatlarına dair bu kitabıyla basılır. :: el-Esmâ ve's-Sıfât
+Bu makamı taşıyan son kişilerden olan ve Kahire'de vefat eden Osmanlı şeyhülislâmı. :: Şeyh Mustafa Sabri رحمة الله عليه
+Hanefî mezhebini ve Eş'arî-Mâtürîdî akîdesini savunmasıyla meşhur, Osmanlı şeyhülislâm vekili âlim. :: Şeyh Muhammed Zâhid el-Kevserî رحمة الله عليه
+Kısa tefsiri "Safvetü'l-Beyân" pek çok mushafın kenarında basılan Mısır Büyük Müftüsü. :: Şeyh Hasaneyn Muhammed Mahlûf رحمة الله عليه
+## 500
+Şeyh Bûtî'nin رحمة الله عليه, İbn Atâullah'ın رحمة الله عليه tasavvuf klasiği el-Hikem üzerine şerhi. :: Şerhu'l-Hikemi'l-Atâiyye
+Şeyh Bûtî'nin رحمة الله عليه akîde delillerine dair, "kâinatın büyük kesin gerçekleri" anlamındaki büyük eseri. :: Kübre'l-Yakīniyyâti'l-Kevniyye
+Şeyh Kevserî'nin رحمة الله عليه, Hatîb el-Bağdâdî'nin رحمة الله عليه İmam Ebû Hanîfe رحمة الله عليه aleyhine naklettiklerine cevap verdiği kitabı. :: Te'nîbü'l-Hatîb
+Şeyh Abdülhalîm Mahmûd رحمة الله عليه, er-Riâye li-Hukūkıllâh'ın müellifi olan bu ilk dönem sûfîsi üzerine meşhur bir çalışma yazdı. :: Hâris el-Muhâsibî رحمة الله عليه
+Şeyh Muhammed Bahît el-Mutîî رحمة الله عليه bu yılda vefat etti. :: h. 1354 (m. 1935)
+Şeyh Yâsîn el-Fâdânî رحمة الله عليه Mekke-i Mükerreme'de doğdu; ancak ailesi Sumatra'daki bu şehirdendi. :: Padang
+Hadramî âlimlerin fetvalarını derleyen "Buğyetü'l-Müsterşidîn"i yazan Hadramut müftüsü. :: Seyyid Abdurrahman b. Muhammed el-Meşhûr رحمة الله عليه
+Şeyh Muhammed et-Tâhir b. Âşûr'un رحمة الله عليه, kendisi de âlim ve Tunus müftüsü olan ve babasından önce vefat eden oğlu. :: Şeyh Muhammed el-Fâdıl b. Âşûr رحمة الله عليه
+İmam Ahmed Rıza Han'ın رحمة الله عليه Kur'ân-ı Kerîm'in Urduca mealinin adı. :: Kenzü'l-Îmân
+İmam Ahmed Rıza Han'ın رحمة الله عليه büyük fetva külliyatının adı. :: el-Atâya'n-Nebeviyye fi'l-Fetâva'r-Rızaviyye (Fetâvâ-yı Rızaviyye)
+Şeyh Şa'râvî رحمة الله عليه Mısır'ın Dakādûs köyünde bu yılda doğdu. :: h. 1329 (m. 1911)
+Şeyh Şa'râvî رحمة الله عليه bir süre Mısır'ın bu bakanlığını yürüttü. :: Evkāf (vakıflar)
+"Sefînetü'n-Necâ" şerhi "Neylü'r-Recâ" çokça okutulan Hadramutlu Şâfiî âlim. :: Seyyid Ahmed b. Ömer eş-Şâtırî رحمة الله عليه
+Şeyh Bûtî'nin رحمة الله عليه, "Selef"in ayrı bir mezhep değil, mübarek bir dönem olduğunu savunan kitabı. :: es-Selefiyye Merhaletün Zemeniyyetün Mübâraketün lâ Mezhebün İslâmî
+Şeyh Yûsuf en-Nebhânî'nin رحمة الله عليه Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ salevât derlemesi. :: Efdalü's-Salavât alâ Seyyidi's-Sâdât
+Habîb Ömer b. Hafîz'in حفظه الله gençliğinde yanında okuduğu, el-Beydâ'lı Hadramî âlim. :: Habîb Muhammed b. Abdullah el-Haddâr رحمة الله عليه
+Seyyid Muhammed b. Alevî el-Mâlikî'nin رحمة الله عليه Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ özelliklerine dair kitabı. :: ez-Zehâiru'l-Muhammediyye

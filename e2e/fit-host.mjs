@@ -93,7 +93,7 @@ async function run(lang, theme) {
       }
     }
     await check('waiting')
-    await page.getByRole('button', { name: /new game|لعبة جديدة|نیا کھیل/i }).click()
+    await page.getByRole('button', { name: /new game|لعبة جديدة|نیا کھیل|yeni oyun/i }).click()
     await page.waitForSelector('.cat-pick')
     // Our two long custom categories and the four built-ins with the longest names.
     const builtins = await page.$$eval('.cat-pick[data-cat]:not([disabled])', (els) => els.map((e) => [e.dataset.cat, e.textContent.length]).filter(([id]) => !id.startsWith('c-')).sort((a, b) => b[1] - a[1]).slice(0, 4).map(([id]) => id))
@@ -114,7 +114,7 @@ async function run(lang, theme) {
     // A second game with the closing rounds on: each of their states is checked on the big screen too.
     const has = async (id) => (await page.getByTestId(id).count()) > 0
     const pickCats = async () => { for (const id of ['c-long', 'c-word', ...builtins]) if ((await page.locator(`[data-cat="${id}"]`).getAttribute('aria-pressed')) !== 'true') await page.click(`[data-cat="${id}"]`) }
-    const newGame = async () => { await page.locator('.brand').first().click(); await page.getByRole('button', { name: /new game|لعبة جديدة|نیا کھیل/i }).first().click(); await page.waitForSelector('.cat-pick') }
+    const newGame = async () => { await page.locator('.brand').first().click(); await page.getByRole('button', { name: /new game|لعبة جديدة|نیا کھیل|yeni oyun/i }).first().click(); await page.waitForSelector('.cat-pick') }
     await newGame(); await pickCats()
     for (let i = 0; i < 3; i++) if (await page.locator(`#team-${i}`).count()) await page.fill(`#team-${i}`, TEAMS[i])
     if (!(await extras.isChecked())) await extras.check()
@@ -172,7 +172,13 @@ async function run(lang, theme) {
 
 try {
   for (const lang of langs) for (const theme of themes) {
-    try { await run(lang, theme) } catch (e) { errors.push(`${lang}/${theme}: ${String(e.message || e).split('\n')[0]}`); console.log('ERROR', lang, theme, String(e.message || e).split('\n').slice(0, 4).join(' ')) }
+    try { await run(lang, theme) } catch (e) {
+      const msg = String(e.message || e)
+      errors.push(`${lang}/${theme}: ${msg.split('\n')[0]}`)
+      console.log('ERROR', lang, theme, msg.split('\n')[0])
+      // Playwright's call log says which button it was waiting for and what was in the way.
+      for (const line of msg.split('\n').slice(1, 25)) if (line.trim()) console.log('   ', line.trim())
+    }
   }
 } finally {
   await browser.close()

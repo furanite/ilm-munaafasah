@@ -1,0 +1,252 @@
+# Turkish for isl-hajj.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Fıkıh: Hac ve Umre
+## 100
+İslâm'ın beşinci şartı olan kutsal yolculuk. :: Hac
+Her zaman yapılabilen küçük hac. :: Umre
+Haccın gücü yetene ömürde bir kez farz olduğu bu sûrede bildirilir. :: Âl-i İmrân sûresi (3:97)
+Hac ayı. :: Zilhicce
+Hacının girdiği kutsal hâl. :: İhram
+Hacının tekrarladığı "Lebbeyk Allâhümme lebbeyk" sözleri. :: Telbiye
+Kâbe'nin etrafında yedi kez dönmek. :: Tavaf
+Safâ ile Merve arasında yürümek. :: Sa'y
+Tavaftaki şavt sayısı. :: 7
+Safâ ile Merve arasındaki gidiş-geliş sayısı. :: 7
+Haccın en büyük rüknü olan vakfe günü. :: Arefe günü (9 Zilhicce)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ haccın bu olduğunu buyurmuştur (mealen). :: Arafat (vakfesi)
+Hacıların Arafat'tan sonra geceyi geçirdiği yer. :: Müzdelife
+Hacıların teşrik günlerinde kaldığı yer. :: Mina
+Cemrelere taş atmaya bu ad verilir. :: Remy-i cimâr (şeytan taşlama)
+Zilhiccenin 10'unda başlayan bayram. :: Kurban Bayramı
+Kurban Bayramı'nda kesilen hayvan. :: Udhiye (kurban)
+Erkekler hac veya umrenin sonunda bunu kestirir ya da tıraş eder. :: Saçlarını
+Hacıların bu kuyunun suyundan içtiği bilinir. :: Zemzem
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ makbul haccın karşılığının ancak bu olduğunu buyurmuştur (mealen). :: Cennet
+Etrafında tavaf edilen Ev. :: Kâbe
+Kâbe'yi çevreleyen mescid. :: Mescid-i Haram
+Aralarında sa'y yapılan iki tepe. :: Safâ ve Merve
+Oğluyla birlikte Beyt'in temellerini yükselten mübarek peygamber ﵇. :: Hz. İbrahim ﵇
+Hz. İbrahim'e ﵇ Beyt'i inşa ederken yardım eden oğlu. :: Hz. İsmail ﵇
+Su ararken Safâ ile Merve arasında koşan, Hz. İsmail'in ﵇ annesi. :: Hz. Hâcer ﵍
+Kâbe'nin yakınında, Hz. İbrahim'in ﵇ üzerinde durduğu taş. :: Makâm-ı İbrahim
+Kâbe'nin yanında, Beyt'in parçası olan yarım daire şeklindeki alçak duvar. :: Hicr-i İsmail (Hatîm)
+Kâbe'yi örten örtü. :: Kisve
+Tavafın yönü: Kâbe bu tarafta tutulur. :: Sol
+Arefeden sonraki gün, kurban günü. :: Yevmü'n-nahr (10 Zilhicce)
+Mina'da taş atılan üç sütun. :: Cemreler
+10'unda taş atılan en büyük cemre. :: Cemre-i Akabe
+Hacıların 9'unda vakfe yaptığı ova. :: Arafat
+Erkekler telbiyeyi bu şekilde söyler. :: Yüksek sesle
+Kadınlar telbiyeyi bu şekilde söyler. :: Alçak sesle
+İhrama girmeden önce bunu yapmak sünnettir. :: Gusül (boy abdesti)
+Sünnet olarak erkek ihramının iki parçasının rengi. :: Beyaz
+Hac, imkânı ve bunu olan kişiye farzdır. :: Güç (sağlık ve yol güvenliği)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, çirkin söz ve günah işlemeden hac yapanın böyle döneceğini buyurmuştur (mealen). :: Annesinden doğduğu gün gibi
+"Hacda kadına yaklaşmak, günah işlemek ve kavga etmek yoktur" (meali) âyeti bu sûrededir. :: Bakara sûresi (2:197)
+Âyete göre hac için en hayırlı azık budur. :: Takvâ
+Adını hacdan alan sûre. :: Hac sûresi
+İnsanları hacca bu mübarek peygamber ﵇ çağırmıştır. :: Hz. İbrahim ﵇
+Zilhiccenin, salih ameller için yılın en faziletli günleri olan günleri. :: İlk on gün
+Kurban Bayramı günlerinde namazlardan sonra getirilen tekbirler. :: Teşrik tekbirleri
+Hacının Harem'de kesmek için getirdiği hayvan. :: Hedy
+Cemreler için taşlar genellikle buradan toplanır. :: Müzdelife
+Teşrik günlerinin sayısı. :: 3
+10'unda yalnızca bu cemreye taş atılır. :: Cemre-i Akabe
+Hanefîlerin, Arafat vakfesinin en büyük rükün olduğu ilkesi "Hac ___'tır" hadîsinden gelir. :: Arafat
+## 200
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ hicretten sonra bu kadar hac yapmıştır. :: Bir kez
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ h. 10 (m. 632) yılındaki haccına bu ad verilir. :: Haccetü'l-Vedâ (Veda Haccı)
+Uzun rivayeti Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ haccı hakkındaki temel kaynak olan sahâbî. :: Câbir b. Abdullah (رِضْوَانُ اللَّهِ عَلَيْهِمَا)
+Hacıların ihrama girmek zorunda olduğu yerler. :: Mîkat (mevâkît)
+Medine halkının mîkatı. :: Zülhuleyfe
+Şam (ve Mısır) halkının mîkatı. :: Cuhfe
+Necid halkının mîkatı. :: Karnü'l-Menâzil
+Yemen halkının mîkatı. :: Yelemlem
+Hz. Ömer'in ﵁ belirlediği Irak halkının mîkatı. :: Zâtüırk
+Haccın üç yapılış şekli. :: İfrad, temettu, kıran
+Umre yapıp ihramdan çıkmak, sonra aynı mevsimde hac yapmak. :: Temettu
+Hac ile umreyi tek ihramda birleştirmek. :: Kıran
+Yalnızca hac. :: İfrad
+Erkeklerin ihram kıyafeti bu iki parçadır. :: Dikişsiz iki beyaz örtü (izar ve ridâ)
+Mekke'ye varınca yapılan tavaf. :: Kudüm tavafı
+Zilhiccenin 10'undan itibaren yapılan, haccın rüknü olan asıl tavaf. :: İfâda (ziyaret) tavafı
+Mekke'den ayrılmadan önce yapılan veda tavafı. :: Veda tavafı
+Kâbe'nin köşesinde, tavafın başladığı taş. :: Hacerü'l-Esved
+Kâbe'nin Hacerü'l-Esved'den önceki, tavafta dokunulan köşesi. :: Rükn-i Yemânî
+Rükn-i Yemânî ile Hacerü'l-Esved arasında okunan "Rabbimiz, bize dünyada iyilik ver..." (meali) duası bu sûrededir. :: Bakara sûresi (2:201)
+Zilhiccenin 8'ine bu ad verilir. :: Terviye günü
+Hacılar 8'inde buraya gider. :: Mina
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ 8'inde Mina'da bu beş vakti kılmıştır. :: Öğle, ikindi, akşam, yatsı ve sabah
+Arafat'ta imamın hutbe verdiği mescid. :: Nemire Mescidi
+Mina'da cemrelerin yakınındaki mescid. :: Mescid-i Hayf
+Arafat'taki, rahmet dağı denen dağ. :: Cebel-i Rahme
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ en hayırlı duanın bu günün duası olduğunu buyurmuştur (mealen). :: Arefe günü
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Allah'ın kullarını cehennemden en çok azat ettiği günün bu olduğunu buyurmuştur (mealen). :: Arefe günü
+"Bugün dininizi sizin için kemâle erdirdim" (meali) âyeti bu günde inmiştir. :: Arefe günü
+11, 12 ve 13'ünde taşlar bu vakitten sonra atılır. :: Zevâl (öğleden sonra)
+Zilhiccenin 11-13'ünde üç cemreye bu sırayla taş atılır. :: Küçük, orta, sonra Akabe
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ küçük ve orta cemreye taş attıktan sonra bunu yapmıştır. :: Kıbleye dönüp uzun dua etmiştir
+Telbiye, hacı 10'unda buna başlayınca kesilir. :: Cemre-i Akabe'ye taş atmaya
+Umrenin telbiyesi bu noktada kesilir. :: Tavafa başlayınca
+Sa'y bu tepeden başlar. :: Safâ
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ "Şüphesiz Safâ ile Merve Allah'ın nişanelerindendir" âyetini okuyup "___ ile başlıyorum" (mealen) buyurdu. :: Allah'ın başladığı şey
+Sa'yde iki yeşil işaret arasında erkekler bunu yapar. :: Hızlı yürür (hafifçe koşar)
+Bir tavafta her şavtın başında Hacerü'l-Esved'e bu kadar kez yönelinir. :: 7 (sonunda bir de 8. kez)
+Kimseye zarar vermeden mümkünse Hacerü'l-Esved'i öpmek böyledir. :: Sünnet
+Hz. Ömer ﵁ Hacerü'l-Esved'e "Senin bir taş olduğunu biliyorum" demiş, onu sadece bu sebeple öptüğünü söylemiştir (mealen). :: Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ onu öptüğünü gördüğü için
+Hacerü'l-Esved'i öpmek mümkün değilse hacı bunu yapar. :: Ona işaret eder (işaretle istilâm)
+Zemzem kuyusu bu çocuk için fışkırmıştır. :: Hz. İsmail ﵇
+Rüyasında oğlunu kurban ettiği gösterilen mübarek peygamber ﵇. :: Hz. İbrahim ﵇
+Oğlunun yerine verilen koça Kur'ân-ı Kerîm'de bu ad verilir. :: Büyük bir kurbanlık (zibhun azîm)
+Umrenin amelleri ihram, tavaf, sa'y ve budur. :: Saçı tıraş etmek veya kısaltmak
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ tıraş olanlar için üç kez, bunlar için bir kez dua etmiştir. :: Saçını kısaltanlar
+Tevbe sûresi 3. âyetteki "Hacc-ı Ekber" (büyük hac), birçok âlime göre bu gündür (mealen). :: Kurban günü (10'u)
+Veda Haccı'ndan önce Hz. Ebû Bekir'in ﵁ hac emîri olduğu yıl. :: h. 9 (m. 631)
+Bilinen bir görüşe göre haccın farz kılındığı yıl. :: h. 9 (bazılarına göre h. 6)
+Her cemreye atılan taş sayısı. :: 7
+İhramda yasak olanlar arasında güzel koku, saç veya tırnak kesmek ve erkekler için bu vardır. :: Dikişli elbise giymek ve başı örtmek
+Hayızlı kadın şunun dışında bütün menâsiki yapabilir. :: Tavaf
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ tavafın, konuşmanın caiz olması dışında buna benzediğini buyurmuştur (mealen). :: Namaz
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ ve ashâbı (رِضْوَانُ اللَّهِ عَلَيْهِمْ) h. 6 (m. 628) yılında bu yerde engellenmiştir. :: Hudeybiye
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ Ramazan'da yapılan umrenin buna denk olduğunu buyurmuştur (mealen). :: (Onunla ﷺ birlikte yapılan) bir hac
+Başkası adına yapılan hacca bu ad verilir. :: Bedel haccı
+## 300
+Hanefî mezhebinde haccın rükünleri. :: Arafat vakfesi ve ifâda tavafı
+Şâfiî mezhebinde haccın rükünleri arasında ihram, Arafat, tavaf, sa'y ve bu vardır. :: Saçı tıraş etmek veya kesmek
+Hanefî mezhebinde sa'y böyledir. :: Vâcib
+Haccın bir vâcibini terk etmenin cezası. :: Dem (bir koyun kesmek)
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ tarif ettiği üzere her taşın büyüklüğü. :: Küçük bakla veya nohut kadar (hasa'l-hazf)
+Temettu veya kıran haccı yapan bunu sunmak zorundadır. :: Kurban (hedy)
+Kurban bulamayan hacı toplam bu kadar gün oruç tutar. :: 10 (üçü hacda, yedisi dönünce)
+10'undaki dört menâsik: taş atmak, kurban, tıraş ve bu. :: İfâda tavafı
+İhramdan ilk çıkış (tehallül-i evvel), şu dışında her şeyi helal kılar. :: Eşler arası birliktelik
+Kudüm tavafının ilk üç şavtında erkeklerin çalımlı ve hızlı yürümesi. :: Remel
+Tavafta erkeklerin sağ omzu açması. :: Iztıbâ
+Tavaftan sonraki iki rekât bunun arkasında kılınır. :: Makâm-ı İbrahim
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ 9'unda öğle ile ikindiyi bu yerde birleştirmiştir. :: Arafat (Nemire'de)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ akşam ile yatsıyı bu yerde birleştirmiştir. :: Müzdelife
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ şafakta dua ederek durduğu Müzdelife'deki tepe. :: Meş'ar-i Haram
+Müzdelife ile Mina arasında hacıların hızlı geçtiği vadi. :: Muhassir vadisi
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ "Menâsikinizi benden alın" (mealen) sözünü bunu yaparken buyurmuştur. :: Cemreye taş atarken (hacda)
+Hanefî mezhebinde haccın farz olma şartları arasında İslâm, ergenlik, akıl, hürriyet ve bu vardır. :: Azık ve binek imkânı
+Hanefî mezhebinde umrenin vâcibleri sa'y ve budur. :: Tıraş veya saç kısaltma
+Şâfiî mezhebinde umrenin hükmü. :: Bir kez farz (hac gibi)
+Hanefî ve Mâlikî mezheplerinde umrenin hükmü. :: Sünnet-i müekkede
+Hanbelî mezhebinde umrenin hükmü. :: Bir kez farz
+Hanefî mezhebinde ihramdan çıkaran en az tıraş, başın bu kadarıdır. :: Dörtte biri
+Şâfiî mezhebinde ihramdan çıkmak için en az bu kadar kıl giderilir. :: 3
+Mâlikî ve Hanbelî mezheplerinde saç kısaltma başın bu kadarını kapsamalıdır. :: Tamamını
+Hanefî mezhebinde hac tıraşı bu yer ve zamanda yapılmalıdır; yoksa ceza gerekir. :: Harem'de, nahr günlerinde
+Hanefî mezhebinde temettu yapan için 10'unda taş, kurban ve tıraş sırası böyledir. :: Vâcib (Ebû Hanîfe'ye رحمة الله عليه göre bozulursa dem gerekir)
+Şâfiî mezhebinde 10'undaki menâsikin sırasını değiştirmek böyledir. :: Cezasız caiz
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ 10'undaki menâsiki sırasız yapanlara bu sözle cevap vermiştir. :: "Yap, bir sakıncası yok" (if'al ve lâ harac)
+Hanefî mezhebinde ziyaret tavafının çoğu bu kadar şavttır; bunlar olmadan tavaf sayılmaz. :: 4 (çoğunluk)
+Şâfiî mezhebinde tavafın yedi şavtının hepsi böyledir. :: Gerekli (rükün)
+Hanefî mezhebinde Ebû Hanîfe'ye رحمة الله عليه göre ziyaret tavafını nahr günlerinden sonraya bırakmak bunu gerektirir. :: Dem (kurban)
+Hanefî mezhebinde ziyaret tavafını cünüp olarak yapmanın cezası. :: Bedene (deve veya sığır)
+Hanefî mezhebinde ziyaret tavafını abdestsiz yapmanın cezası. :: Bir koyun (dem)
+Hanefî mezhebinde temettu ve kıran kurbanı bu türden bir kurbandır. :: Şükür kurbanı; sahibi ondan yiyebilir
+Hanefî mezhebinde üç günlük oruç bu günden önce tutulmalıdır. :: Kurban günü (10'u)
+Hanefî mezhebinde mîkatların içinde (ama Harem dışında) oturanların mîkatı. :: Kendi evleri (Hil bölgesi)
+Mekke halkı hac için buradan ihrama girer. :: Mekke'nin kendisi (evleri)
+Mekke halkı umre için bu bölgeden ihrama girer. :: Harem dışındaki Hil bölgesi
+Hz. Âişe ﵂ umre için bu yerden ihrama girmiştir. :: Ten'îm
+Hac veya umre niyetiyle mîkatı ihramsız geçmek bunu gerektirir. :: Dem (geri dönmezse)
+Hanefî mezhebinde Müzdelife'den özürsüz ayrılmanın cezası. :: Dem (kurban)
+Hanefî mezhebinde güneş batmadan Arafat'tan ayrılmak bunu gerektirir. :: Dem (güneş batmadan geri dönmezse)
+Hanefî mezhebinde teşrik günlerinde geceyi Mina'da geçirmek böyledir. :: Sünnet
+12'sinde Mina'dan ayrılan hacıya bu âyet izin verir. :: Bakara sûresi (2:203)
+Haccı tamamlaması engellenen, kurban kesip ihramdan çıkan kişiye bu ad verilir. :: Muhsar
+Hudeybiye'den sonraki yıl, engellenen umrenin yerine yapılan umre. :: Umretü'l-Kazâ
+Hanefî mezhebi haccın vâciblerini sayar; özürsüz birini terk etmek bunu gerektirir. :: Dem
+## 400
+İhramlıyken kara hayvanlarını avlamak bu âyetle yasaklanmıştır. :: Mâide sûresi (5:95)
+İhramlıyken av öldürmenin cezası, bu kadar adil kişinin hükmettiği benzer bir hayvandır. :: 2
+İhramlıyken bir sebeple başı tıraş etmenin cezası: oruç, sadaka veya bu. :: Kurban
+İhramda tıraş âyetinin hakkında indiği, başında bit olan sahâbî. :: Hz. Ka'b b. Ucre ﵁
+İhramda başı tıraş etme cezasında oruç seçeneği bu kadar gündür. :: 3
+İhramda başı tıraş etme cezasında sadaka seçeneği bu kadar fakiri doyurmaktır. :: 6
+Kadının ihramı: yüzünü bununla örtemez ve eldiven giyemez. :: Peçe (nikab)
+Serif'te hayzı başlayan ve tavaf dışında her şeyi yapması söylenen mü'minlerin annesi. :: Hz. Âişe ﵂
+Hayızlı kadın bu tavafı yapmadan ayrılabilir. :: Veda tavafı
+Hanefî mezhebinde veda tavafının hükmü. :: Vâcib
+Mâlikî mezhebinde veda tavafının hükmü. :: Sünnet
+Hanefî mezhebinde abdestsiz tavaf böyledir. :: Sahih ama ceza gerektirir
+Şâfiî, Mâlikî ve Hanbelî mezheplerinde abdestsiz tavaf böyledir. :: Sahih değil
+Hanefî mezhebinde haccın üç şeklinin en faziletlisi. :: Kıran
+Şâfiî ve Mâlikî mezheplerinde üç şeklin en faziletlisi. :: İfrad
+Hanbelî mezhebinde üç şeklin en faziletlisi. :: Temettu
+Şâfiî mezhebinde teşrik günlerinde geceleri Mina'da kalmak böyledir. :: Vâcib
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, su dağıttığı için bu sahâbînin Mina gecelerinde Mekke'de kalmasına izin vermiştir. :: Hz. Abbas ﵁
+Deve çobanlarına iki günün taşlarını bir günde atma izninin adı. :: Taşları birleştirmek (cem'u'r-remy)
+Hanefî mezhebinde bütün taş atmaları kaçırmak bunu gerektirir. :: Bir dem
+Hanefî mezhebinde 11'inde zevâlden önce taş atmak böyledir. :: Sahih değil (muteber görüşe göre)
+Hanefî mezhebinde Ebû Hanîfe'ye رحمة الله عليه göre 13'ünde zevâlden önce taş atmak böyledir. :: Sahih (mekruh)
+Hanefî mezhebinde hacı özrü varsa gece taş atabilir; çünkü günün taş atma vakti buna kadar sürer. :: Ertesi günün fecrine
+Hanefî mezhebinde kadının ihramına özel bir kıyafet yoktur; bunu giyer. :: Normal dikişli elbisesini; örtü yüzüne değmeden
+Hanefî mezhebinde ihramda tam bir gün dikişli elbise giymenin cezası. :: Dem (koyun)
+Hanefî mezhebinde bir günden az dikişli elbise giymenin cezası. :: Sadaka (yarım sâ' buğday)
+Hanefî mezhebinde ihramda bir uzvun tamamına koku sürmek bunu gerektirir. :: Dem
+Hanefî mezhebinde ihramda bir elin tırnaklarını kesmek bunu gerektirir. :: Dem
+Şâfiî mezhebinde ihramda üç tırnak veya üç kıl kesmenin cezası. :: Dem, üç gün oruç veya altı fakiri doyurmak arasında seçim
+Dört mezhebe göre Arafat vakfesinden önce eşler arası birliktelik hacca bunu yapar. :: Bozar (tamamlanır ve kaza edilir)
+Hanefî mezhebinde Arafat'tan önce birliktelikle haccı bozmanın cezası. :: Bir koyun ve haccı kaza etmek
+Şâfiî mezhebinde birliktelikle haccı bozmanın cezası. :: Bir bedene (deve) ve kazası
+Hanefî mezhebinde Arafat'tan sonra ama tıraştan önce birliktelik bunu gerektirir. :: Bir bedene (hac bozulmaz)
+İhramda ve Harem'de bu beş zararlı canlıyı öldürmek caizdir. :: Karga, çaylak, akrep, fare ve kuduz köpek
+Harem'in ağaç ve otlarını kesmek yasaktır; Hz. Abbas'ın ﵁ sorduğu bu bitki hariç. :: İzhir
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ Harem'de bulunan kayıp eşyayı ancak bu kişinin alabileceğini buyurmuştur. :: Onu ilan edecek kişi
+Hanefî mezhebinde çocuğun haccı böyledir. :: Nafile olarak sahih (farz yerine geçmez)
+Bir kadın Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ "Bu çocuğa hac var mı?" diye sordu. Onun ﷺ cevabı (mealen). :: "Evet, sana da ecir var"
+Düşman veya hastalık yüzünden durmak zorunda kalan kişi için Hanefî terimi. :: Muhsar
+Hanefî mezhebinde muhsar, kurbanını kesilmesi için buraya gönderir. :: Harem
+Şâfiî mezhebinde muhsar kurbanını bu yerde keser. :: Engellendiği yerde
+Arafat vakfesini kaçıran kişi bunu yapmış olur. :: Haccı kaçırmış (fevât)
+Arafat'ı kaçıran kişi bunu yaparak ihramdan çıkar. :: Umre amelleri
+Hanefî mezhebinde yaşayan biri adına hac, ancak o kişi böyleyse sahihtir. :: Sürekli âciz
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ "Şübrüme için lebbeyk" derken işittiği adama önce bunu yapması söylendi (mealen). :: Kendisi için hac yapmak
+Şâfiî mezhebinde kendi haccını yapmamış kişi başkası için hac yapabilir mi? :: Hayır (kendisi için sayılır)
+Hanefî mezhebinde kendi haccını yapmamış kişinin başkası için haccı böyledir. :: Sahih ama mekruh
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ zemzemin ne niyetle içilirse onun için olduğunu buyurmuştur (mealen); râvisi. :: Câbir b. Abdullah (رِضْوَانُ اللَّهِ عَلَيْهِمَا)
+## 500
+Hanefî mezhebinde haccın vâcibleri arasında Müzdelife'de durmak, taş atmak, tıraş ve bu vardır. :: Sa'y (ve veda tavafı)
+Hanefî mezhebinde Müzdelife'de vâcib olan vakit. :: 10'unda fecir ile güneşin doğuşu arası
+Şâfiî mezhebinde Müzdelife'de vâcib olan vakit. :: Gece yarısından sonra bir müddet
+Âlimlerin çoğuna göre Arafat vakfesinin vakti 9'unda bu saatte başlar. :: Öğleden sonra (zevâl)
+Arafat vakfesi bu vakte kadar sürer. :: 10'unun fecri
+Arafat'a gece geç gelen ve Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ haccının tamam olduğunu buyurduğu sahâbî. :: Hz. Urve b. Müderris ﵁
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, ihramlıyken devesinden düşüp vefat eden bir sahâbînin kıyamet günü bunu söyleyerek dirileceğini buyurmuştur (mealen). :: Telbiye
+Yanında hedy olduğu için Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ ile birlikte ihramdan çıkmayan sahâbî. :: Hz. Ali b. Ebî Tâlib ﵁
+Hz. Enes'in ﵁ sayımına göre Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ yaptığı umre sayısı. :: 4
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ, haccıyla birlikte olan dışındaki bütün umrelerini yaptığı ay. :: Zilkade
+Bu kabileden bir kadın, binek üzerinde duramayan yaşlı babası adına hac yapmak için izin istedi. :: Has'am
+Has'amlı kadın soru sorduğunda Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ terkisinde bulunan sahâbî. :: Fadl b. Abbas (رِضْوَانُ اللَّهِ عَلَيْهِمَا)
+Hanefî mezhebinde kadının hac yolculuğu için buna ihtiyacı vardır. :: Bir mahrem veya kocası
+Şâfiî mezhebinde kadın farz hac için bununla yolculuk yapabilir. :: Güvenilir kadınlardan bir grup
+Aliyyü'l-Kârî'nin رحمة الله عليه hac menâsikine dair Hanefî eseri. :: el-Meslekü'l-Mütekassıt
+Şâfiî âlimi İmam Nevevî رحمة الله عليه hac menâsikine dair bu eseri yazmıştır. :: el-Îzâh fî Menâsiki'l-Hac
+Hanefî âlimi Aliyyü'l-Kârî'nin رحمة الله عليه hac kitabı, Sindî'nin رحمة الله عليه bu metninin şerhidir. :: Lübâbü'l-Menâsik
+Tarihçi Ezrakî رحمة الله عليه Mekke'nin bu erken tarihini yazmıştır. :: Ahbâru Mekke
+Tarihçi Fâsî رحمة الله عليه Mekke'nin bu tarihini yazmıştır. :: Şifâü'l-Garâm
+Kureyş Kâbe'yi yeniden inşa ettiğinde Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ bu yaştaydı. :: 35
+Kureyş Kâbe'yi yeniden yaparken Hicr'in bir kısmını bu sebeple dışarıda bıraktı. :: Helal paranın yetmemesi
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ Hz. Âişe'ye ﵂, şu olmasa Kâbe'yi Hz. İbrahim'in ﵇ temelleri üzerine yeniden inşa edeceğini buyurmuştur. :: Kavminin yeni Müslüman olması
+Kâbe'yi Hz. İbrahim'in ﵇ temelleri üzerine iki kapılı olarak yeniden inşa eden sahâbî. :: Abdullah b. Zübeyr (رِضْوَانُ اللَّهِ عَلَيْهِمَا)
+Zamanında Kâbe'nin h. 1039 (m. 1630) selinden sonra yeniden inşa edildiği Osmanlı padişahı. :: Sultan IV. Murad رحمة الله عليه
+"Hac Arafat'tır" (mealen) hadîsinin râvisi. :: Hz. Abdurrahman b. Ya'mer ﵁
+Hanefî mezhebinde ihlal yapan kârin bu kadar ceza öder. :: İki (her ibadet için bir)
+Hanefî mezhebinde kârin bu kadar tavaf ve sa'y yapar. :: Her birinden iki
+Şâfiî mezhebinde kârin bu kadar tavaf ve sa'y yapar. :: Her birinden bir
+Hanefî mezhebinde bu kimseler için temettu caiz değildir. :: Mekke halkı (ve mîkatların içindekiler)
+Temettuun "ailesi Mescid-i Haram'da oturmayanlar için" (meali) olduğunu bildiren âyet. :: Bakara sûresi (2:196)
+Veda Haccı'nda haccı umreye çevirme hakkında "Bu yalnız bu yıl için mi, yoksa ebedî mi?" (mealen) diye soran sahâbî. :: Hz. Sürâka b. Mâlik ﵁
+Arafat'taki Veda Hutbesi bunları; gün, ay ve belde gibi dokunulmaz ilan etti. :: Canlarınız ve mallarınız
+Veda Hutbesi'nde Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ aralarında, sarıldıkları sürece sapıtmayacakları bunu bıraktığını buyurdu. :: Allah'ın Kitabı
+Veda Hutbesi'nde Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ ilk olarak amcası olan bu zatın faiz alacağını kaldırdı. :: Hz. Abbas b. Abdülmuttalib ﵁
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ Veda Hutbesi'nde kaldırdığı ilk kan davası bu akrabasınınkiydi. :: İbn Rebîa b. Hâris
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ Veda Haccı'nda kestiği deve sayısı. :: 100 (63'ünü Kendisi ﷺ kesti)
+Yüz devenin geri kalanını kesen sahâbî. :: Hz. Ali ﵁
+Hanefî mezhebinde Ebû Yûsuf'a رحمة الله عليه göre hac "hemen" (fevren) farzdır; İmam Muhammed'in رحمة الله عليه görüşü budur. :: Kaçırmamak şartıyla ertelenebilir (terâhî)
+Şâfiî mezhebinde farz olduktan sonra hac böyledir. :: Ertelenebilir (ama erken yapmak efdaldir)
+Hayzı sebebiyle Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ dönüşten önce "Bizi alıkoyacak mı?" (mealen) diye sorduğu mü'minlerin annesi. :: Hz. Safiyye ﵂
+Hanefî mezhebinde ifâda tavafının en erken vakti bu anda başlar. :: 10 Zilhicce'nin fecri
+Şâfiî mezhebinde ifâda tavafının en erken vakti bu anda başlar. :: 10'una ait gecenin yarısından sonra

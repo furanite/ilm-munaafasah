@@ -1,0 +1,119 @@
+# Turkish for isl-mustalah.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Hadis Usûlü (Mustalah)
+## 100
+Hadisleri değerlendirmede kullanılan terim ve kuralları inceleyen ilim. :: Mustalahu'l-hadîs (hadis usûlü)
+Bir hadisin râviler zinciri. :: İsnad (sened)
+Hadisin, senedden sonra gelen metin kısmı. :: Metin
+En yüksek derecedeki sağlam hadis. :: Sahih
+Sahihten biraz aşağı derecedeki güzel hadis. :: Hasen
+Zayıf hadis. :: Zayıf (daîf)
+Yalan yere hadis diye ileri sürülen uydurma söz. :: Mevzû
+Yalan üzerinde birleşmeleri mümkün olmayacak kadar çok kişinin rivayet ettiği haber. :: Mütevâtir
+Mütevâtir derecesine ulaşmayan haber. :: Âhâd
+Kur'ân dışında, Allah'ın sözlerinin Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ tarafından kendi ifadesiyle aktarıldığı hadis. :: Hadîs-i kudsî
+Güvenilir ve zabtı sağlam râvi. :: Sika
+Râvileri övme ve tenkit etme ilmi. :: el-Cerh ve't-ta'dîl
+Doğrudan Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ ulaşan rivayet. :: Merfû
+Bir sahâbîde duran rivayet. :: Mevkûf
+Bir tâbiîde duran rivayet. :: Maktû
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Onun ﷺ adına bile bile yalan söyleyenin cehennemdeki yerine hazırlanmasını bildirdi (mealen). Bu hadisin rivayet bakımından derecesi. :: Mütevâtir
+Bir hadisi rivayet eden kişiye verilen ad. :: Râvi
+Hadis ilminde uzmanlaşmış âlime verilen ad. :: Muhaddis
+Beykûnî'nin رحمة الله عليه hadis terimlerine dair kısa manzumesi. :: el-Manzûmetü'l-Beykûniyye
+İbn Hacer el-Askalânî'nin رحمة الله عليه hadis terimlerine dair kısa kitabı. :: Nuhbetü'l-Fiker
+Sahâbe (رِضْوَانُ اللَّهِ عَلَيْهِمْ) ve tâbiînden رحمة الله عليهم gelen rivayetlere çoğunlukla verilen ad. :: Eser
+Tâbiînden رحمة الله عليهم sonraki nesil. :: Etbâu't-tâbiîn
+## 200
+Bir hadisin sahih olması için gereken şartların sayısı. :: 5
+Her râvinin hadisi kendisinden öncekinden duymuş olması şartı. :: İttisâlü's-sened (kesintisiz sened)
+Her râvinin dinde dürüst ve güvenilir olması şartı. :: Adâlet
+Her râvinin ezberde veya yazıda titiz ve sağlam olması şartı. :: Zabt
+Gizli kusurları ve aykırı rivayetleri dışarıda bırakan iki sahih şartı. :: İllet ve şüzûz bulunmaması
+Bir tâbiînin sahâbîyi atlayarak doğrudan Sevgilimiz ve Efendimiz Hz. Muhammed'den ﷺ rivayet ettiği hadis. :: Mürsel
+Senedin ortasında bir yerde bir râvinin düştüğü hadis. :: Munkatı'
+Senedde art arda iki veya daha fazla râvinin düştüğü hadis. :: Mu'dal
+Senedin başından (musannif tarafından) bir veya daha fazla râvinin düştüğü hadis. :: Muallak
+Her tabakada en az üç kişinin rivayet ettiği, tevâtüre ulaşmayan âhâd haber. :: Meşhur
+Her tabakada en az iki kişinin rivayet ettiği âhâd haber. :: Azîz
+Bir tabakada yalnızca bir kişinin rivayet ettiği haber. :: Garîb
+Destekleyen senedlerle derecesi yükselen zayıf hadis. :: Hasen li-gayrihî
+Destekleyen senedlerle derecesi yükselen hasen hadis. :: Sahih li-gayrihî
+Râvinin, "bana anlattı" yerine "ondan" diyerek senetteki boşluğu gizlediği hadis (manası). :: Müdelles
+Böyle bir boşluğu gizleme uygulaması. :: Tedlîs
+Metnine bir râvinin sözlerinin karıştığı hadis. :: Müdrec
+Yalancılıkla itham edilen ve hadisleri terk edilen râvi. :: Metrûk
+Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ kadar kesintisiz senedle ulaşan hadis. :: Müsned
+Zayıf bir râvinin güvenilir bir râviye aykırı düşen rivayeti. :: Münker
+Sahih hadis derecelerinin en yükseği. :: Buhârî ve Müslim'in رحمة الله عليهما birlikte rivayet ettikleri
+Buhârî ve Müslim'in رحمة الله عليهما aynı sahâbîden birlikte rivayet ettiği hadis. :: Müttefekun aleyh
+İbnü's-Salâh'ın رحمة الله عليه saydığı hadis alma (tahammül) yollarının sayısı. :: 8
+## 300
+Güvenilir bir râvinin kendisinden daha güvenilir olanlara aykırı rivayeti. :: Şâz
+Ancak uzmanların fark edebildiği gizli bir kusur taşıyan rivayet. :: Muallel (ma'lûl)
+Senedi veya metni yanlışlıkla yer değiştirmiş hadis. :: Maklûb
+Eşit güçte birbirine aykırı şekillerde rivayet edilen hadis. :: Muzdarib
+Bir kelimenin noktalarının değiştiği hadis. :: Musahhaf
+Bir kelimenin şeklinin veya harekesinin değiştiği hadis. :: Muharref
+Musannif ile Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ arasında az râvi bulunan kısa sened. :: İsnâd-ı âlî (yüksek sened)
+Daha çok râvi bulunan uzun sened. :: İsnâd-ı nâzil (düşük sened)
+Her râvinin aynı sözleri söylediği veya aynı hareketi yaptığı sened. :: Müselsel
+Âlimlerin talebelerine ilk olarak okuduğu, rahmet hakkındaki meşhur müselsel hadis. :: el-Müselsel bi'l-evveliyye
+Hem cahiliyeyi hem İslâm'ı idrak eden, fakat Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ ile mümin olarak görüşmemiş râvi. :: Muhadram
+Aynı sahâbîye ulaşan destekleyici sened. :: Mütâbi'
+Başka bir sahâbîden gelen, aynı anlamdaki destekleyici rivayet. :: Şâhid
+Destekleyici senedleri araştırma çalışması. :: el-İ'tibâr
+Hayatının sonlarında hafızası karışan râvinin hadisi. :: Muhtalit
+Sekiz hadis alma yolunun ilki olan semâ', bu anlama gelir. :: Hocadan dinlemek
+Talebenin hocaya okuduğu hadis alma yolu. :: Kırâat (arz)
+Hocanın kitaplarını rivayet etmek için verdiği izin. :: İcâzet
+Hocanın yazılı kitabını teslim ettiği hadis alma yolu. :: Münâvele
+Hocadan gelen bir mektupla hadis alma yolu. :: Mükâtebe
+Sahih gibi olup râvilerinin zabtı biraz daha hafif olan hadis. :: Hasen li-zâtihî
+Senedde adı verilmeden "bir adam" gibi anılan râvi. :: Mübhem
+Abdullah b. Mübârek رحمة الله عليه isnadın bunun bir parçası olduğunu söyledi. :: Din
+Muhammed b. Sîrîn رحمة الله عليه, bu ilmin din olduğunu söyledi; öyleyse neye dikkat etmeli? :: Dininizi kimden aldığınıza
+## 400
+İbnü's-Salâh'ın رحمة الله عليه (vefatı h. 643 / m. 1245) hadis usûlüne dair en meşhur kitabı. :: Ulûmü'l-Hadîs (Mukaddimetü İbni's-Salâh)
+Râmhürmüzî'nin رحمة الله عليه hadis usûlüne dair bilinen ilk kitabı. :: el-Muhaddisü'l-Fâsıl
+Hâkim en-Nîsâbûrî'nin رحمة الله عليه hadis ilimlerine dair kitabı. :: Ma'rifetü Ulûmi'l-Hadîs
+Hatîb el-Bağdâdî'nin رحمة الله عليه rivayet kurallarına dair kitabı. :: el-Kifâye fî İlmi'r-Rivâye
+Irâkī'nin رحمة الله عليه hadis usûlüne dair bin beyitlik manzumesi. :: Elfiyyetü'l-Irâkī (et-Tabsıra ve't-Tezkira)
+Suyûtî'nin رحمة الله عليه, Nevevî'nin رحمة الله عليه et-Takrîb'i üzerine yazdığı şerh. :: Tedrîbü'r-Râvî
+İbn Hacer'in رحمة الله عليه kendi Nuhbetü'l-Fiker'i üzerine yazdığı şerh. :: Nüzhetü'n-Nazar
+Sehâvî'nin رحمة الله عليه, Irâkī'nin رحمة الله عليه Elfiyye'si üzerine yazdığı şerh. :: Fethu'l-Mugīs
+Bir sahâbînin ancak vahiyle bilinebilecek bir konudaki sözü bu hükmü alır. :: Merfû hükmü (hükmühû er-ref')
+Âlimlerin çoğunluğunun bütün sahâbenin (رِضْوَانُ اللَّهِ عَلَيْهِمْ) güvenilirliği hakkındaki görüşü. :: Hepsi adildir (udûl)
+Bir râvi için "insanların en güvenilirlerinden" (manası) gibi en yüksek övgü derecesi. :: Evsaku'n-nâs (ef'al kalıbı)
+Buhârî ve Müslim'in رحمة الله عليهما şartlarına uyan, fakat ikisinin de rivayet etmediği hadis. :: Alâ şartı'ş-şeyhayn
+Tirmizî'nin رحمة الله عليه sıkça "hasen sahih" dediği hadis kategorisi. :: Farklı sened veya görüşlere göre hem hasen hem sahih
+Adı bilinen fakat durumu bilinmeyen râvi. :: Mechûlü'l-hâl (mestûr)
+Kendisinden yalnızca bir talebenin rivayet ettiği râvi. :: Mechûlü'l-ayn
+Âlimlerin çoğu, doğru sözlü bir bid'at ehlinin rivayetini bu şartla kabul eder. :: Bid'atine başkalarını davet etmemesi
+Belirli şartlarla faziletli amellerde zayıf hadisle amel etmenin hükmü. :: Âlimlerin çoğuna göre caizdir (fezâilü'l-a'mâl)
+"Ameller niyetlere göredir" hadisi senedinin sonraki tabakalarında mütevâtirdir, ilk tabakalarında ise bu tür bir haberdir (manası). :: Garîb (ferd)
+Buhârî'nin رحمة الله عليه, kendisiyle Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ arasında yalnızca üç râvi bulunan hadislerine verilen ad. :: Sülâsiyyât (22 tanedir)
+Güvenilir bir râvinin, diğerlerinin rivayet etmediği fazladan bir kelimeyi rivayet etmesi. :: Ziyâdetü's-sika
+Dinleme veya izin olmadan bir âlimin yazısını bularak hadis alma. :: Vicâde
+## 500
+İmam Şâfiî'nin رحمة الله عليه mürsel hadisin kabulü için şartlar koyduğu kitap. :: er-Risâle (İmam Şâfiî رحمة الله عليه)
+Mezhebinin usûlüne uygun olarak büyük tâbiînin رحمة الله عليهم mürsellerini kabul eden imam. :: İmam-ı Âzam Ebû Hanîfe رحمة الله عليه (ve İmam Mâlik)
+Mürsellerini İmam Şâfiî'nin رحمة الله عليه özellikle kabul ettiği tâbiî. :: Saîd b. Müseyyeb رحمة الله عليه
+Râvinin hocasını bilinmeyen bir adla andığı tedlîs. :: Tedlîsü'ş-şuyûh
+İki güvenilir râvi arasındaki zayıf bir râvinin düşürüldüğü tedlîs. :: Tedlîsü't-tesviye
+İbn Hacer'in رحمة الله عليه tedlîsle tanınan râvileri sıraladığı kitap. :: Tabakātü'l-Müdellisîn (Ta'rîfü Ehli't-Takdîs)
+Dârekutnî'nin رحمة الله عليه hadislerdeki gizli kusurlara dair kitabı. :: el-İlel
+Dârekutnî'nin رحمة الله عليه iki Sahîh'teki hadisleri eleştirdiği kitap. :: el-İlzâmât ve't-Tetebbu'
+İbn Hacer'in رحمة الله عليه Sahîh-i Buhârî râvilerine yönelik eleştirilere cevap verdiği, Fethu'l-Bârî'nin mukaddimesi. :: Hedyü's-Sârî
+Yazılışı aynı fakat okunuşu farklı isimlere sahip râvileri inceleyen ilim. :: el-Mü'telif ve'l-Muhtelif
+Adı ve baba adı aynı olan, fakat farklı kişiler olan râvileri inceleyen ilim. :: el-Müttefik ve'l-Müfterik
+Birbiriyle çelişir gibi görünen hadisleri ve bunların uzlaştırılmasını inceleyen ilim. :: Muhtelifü'l-hadîs
+İmam Şâfiî'nin رحمة الله عليه hadisleri uzlaştırmaya dair kitabı. :: İhtilâfü'l-Hadîs
+Tahâvî'nin رحمة الله عليه anlaşılması güç hadisleri uzlaştırdığı kitap. :: Şerhu Müşkili'l-Âsâr
+Hadislerdeki garip (az bilinen) kelimeleri inceleyen ilim. :: Garîbü'l-hadîs
+İbnü'l-Esîr'in رحمة الله عليه hadislerdeki garip kelimelere dair meşhur sözlüğü. :: en-Nihâye fî Garîbi'l-Hadîs
+Bir talebenin kendisinden yaşça küçük bir hocadan rivayet etmesine verilen ad. :: Rivâyetü'l-ekâbir ani'l-esâğır
+Akran iki râvinin birbirinden rivayet etmesine verilen ad. :: el-Müdebbec
+İbn Hacer'in رحمة الله عليه et-Takrîb'de, hadisi ancak desteklendiğinde kabul edilen râvi için kullandığı terim. :: Makbûl
+İbn Hacer'in رحمة الله عليه Takrîb'indeki râvi tabakalarının sayısı. :: 12
+Bir hocanın vefatında kitaplarını birine vasiyet etmesiyle hadis alma. :: Vasiyye
+Ebû Dâvûd رحمة الله عليه, Sünen'inde hakkında sükût ettiği hadislerin böyle olduğunu söyledi. :: Sâlih (delil olmaya elverişli)

@@ -1,11 +1,12 @@
 import type { Lang } from '../lib/types'
-import { URDU } from '../lib/edition'
+import { TURKISH, URDU } from '../lib/edition'
 
-const LABEL: Record<Lang, string> = { en: 'English', ar: 'العربية', ur: 'اردو' }
+const LABEL: Record<Lang, string> = { en: 'English', ar: 'العربية', ur: 'اردو', tr: 'Türkçe' }
 
-/** Buttons for the other languages: English and Arabic, plus Urdu on Munaafasatul Ilm. */
+/** Buttons for the other languages: English and Arabic, plus Urdu and Turkish on Munaafasatul Ilm. */
 export function LangSwitch({ lang, setLang, testid }: { lang: Lang; setLang: (l: Lang) => void; testid?: string }) {
-  const others = (URDU ? (['en', 'ar', 'ur'] as const) : (['en', 'ar'] as const)).filter((l) => l !== lang)
+  const all: Lang[] = ['en', 'ar', ...(URDU ? (['ur'] as const) : []), ...(TURKISH ? (['tr'] as const) : [])]
+  const others = all.filter((l) => l !== lang)
   return (
     <>
       {others.map((l, i) => (

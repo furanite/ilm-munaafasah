@@ -76,6 +76,27 @@ const TEXT = {
     go: 'میزبان ورژن کھولیں',
     stay: 'یہیں رہیں',
   },
+  tr: {
+    button: 'Sunucu sürümü',
+    title: 'Tek ekran mı, iki ekran mı?',
+    intro: 'Normal sürümü kullanıyorsunuz. Sunucu sürümü aynı oyundur; bir salonun önünde yönetmek için hazırlanmıştır.',
+    regularHead: 'Normal sürüm (bu)',
+    regular: [
+      'Tek ekran. Sunucu dahil herkes aynı tahtaya bakar.',
+      'Cevabı açıkladığınızda o ekranda görünür.',
+      'Evde dizüstü bilgisayar ya da televizyon, küçük bir grup veya alıştırma için en iyisi.',
+    ],
+    hostHead: 'Sunucu sürümü',
+    host: [
+      'İki ekran. Oyunu dizüstü bilgisayarınızdan yönetir, projektör için ayrı bir seyirci ekranı açarsınız.',
+      'Salon tahtayı, soruyu ve puanları görür. Cevap yalnızca siz açıkladığınızda görünür.',
+      'Kimin bildiğine karar vermeden önce cevaba yalnızca siz kendi bilgisayarınızda bakabilirsiniz.',
+      'Projektörlü dersler, yarışmalar ve etkinlikler için en iyisi.',
+    ],
+    note: 'Kendi kategorileriniz, kategori oluşturucudaki Dışa aktar ve İçe aktar ile taşınabilir.',
+    go: 'Sunucu sürümünü aç',
+    stay: 'Burada kal',
+  },
 }
 
 export function HostLink({ lang, href = HOST_URL }: { lang: Lang; href?: string }) {

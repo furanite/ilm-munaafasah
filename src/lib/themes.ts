@@ -153,5 +153,6 @@ export function formatCountdown(ms: number, lang: Lang) {
   const m = Math.floor((ms % 3600_000) / 60_000)
   if (lang === 'ar') return `${d} يوم ${h} ساعة ${m} دقيقة`
   if (lang === 'ur') return `${d} دن ${h} گھنٹے ${m} منٹ`
+  if (lang === 'tr') return `${d} gün ${h} sa ${m} dk`
   return `${d}d ${h}h ${m}m`
 }

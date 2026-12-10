@@ -1,0 +1,273 @@
+# Turkish for isl-salah.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Fıkıh: Namaz
+## 100
+Günlük farz namazların sayısı. :: 5
+Şafak vaktinde kılınan namaz. :: Sabah namazı (Fecr)
+Öğle vaktinde kılınan namaz. :: Öğle namazı
+İkindi vaktinde kılınan namaz. :: İkindi namazı
+Güneş batınca kılınan namaz. :: Akşam namazı
+Gece kılınan farz namaz. :: Yatsı namazı
+Sabah namazının farzının rekât sayısı. :: 2
+Akşam namazının farzının rekât sayısı. :: 3
+Mukim için öğle namazının farzının rekât sayısı. :: 4
+Namaza çağrı. :: Ezan
+Namaz başlamadan hemen önce yapılan ikinci çağrı. :: Kamet (ikamet)
+Müslümanların namazda yöneldiği yön. :: Kıble (Kâbe)
+Namazda eğilmek. :: Rükû
+Namazda yere kapanmak. :: Secde
+Her rekâtta okunan sûre. :: Fâtiha sûresi
+Namaza başlarken "Allâhu Ekber" demek. :: İftitah tekbiri (tekbîr-i tahrîme)
+Namazı "es-Selâmü aleyküm ve rahmetullah" diyerek bitirmek. :: Selâm vermek
+Haftalık cemaatle kılınan namaz. :: Cuma namazı
+Namazı kıldıran kişi. :: İmam
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ cemaatle kılınan namazın tek başına kılınandan bu kadar derece üstün olduğunu buyurdu (mealen). :: 27
+Mukim için yatsı namazının farzının rekât sayısı. :: 4
+Mukim için ikindi namazının farzının rekât sayısı. :: 4
+Mukim için bir günde kılınan farz rekâtların toplam sayısı. :: 17
+Namazdan önce vücudun belirli yerlerini suyla yıkamak. :: Abdest
+Cemaatle namaz kılmak için yapılan bina. :: Mescid (cami)
+Ezanın geleneksel olarak okunduğu kule. :: Minare
+Cami duvarında kıbleyi gösteren girinti. :: Mihrap
+Hutbenin okunduğu yer. :: Minber
+Ezan okuyan kişi. :: Müezzin
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ ilk müezzini olan sahâbî. :: Hz. Bilâl b. Rebâh ﵁
+Namazda ayakta durmak. :: Kıyam
+İki secde arasında oturmak. :: Celse
+Rükûda "Sübhâne Rabbiye'l-Azîm" denir: Rabbim, ___, her türlü noksanlıktan münezzehtir. :: Azîm (Pek Yüce)
+Secdede "Sübhâne Rabbiye'l-A'lâ" denir: Rabbim, ___, her türlü noksanlıktan münezzehtir. :: A'lâ (En Yüce)
+Rükûdan doğrulurken "Semiallâhu limen ___" denir. :: Hamideh
+Cuma namazının kılındığı gün. :: Cuma
+Sabah ezanına eklenen söz: "Namaz ___ daha hayırlıdır" (meali). :: Uykudan
+Mescide girince oturmadan önce kılınan iki rekât. :: Tahiyyetü'l-mescid
+Gece uyuduktan sonra kalkıp kılınan nafile namaz. :: Teheccüd
+Her rekâttaki secde sayısı. :: 2
+Normal bir namazın her rekâtında yapılan rükû sayısı. :: 1
+Selâm verirken başın ilk çevrildiği taraf. :: Sağ
+Vaktinde kılınamayan namazı vaktinden sonra kılmak. :: Kazâ
+Namazı vaktinde kılmak. :: Edâ
+Cemaatle kılınan namazda imam burada durur. :: Safların önünde
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ bunları düzgün tutmanın namazın tamlığından olduğunu buyurdu (mealen). :: Saflar
+İmamın arkasında namaz kılan kişi. :: Me'mûm (cemaat)
+Beş vakit namaz gibi, ergenliğe ermiş ve akıllı her Müslümana düşen görev. :: Farz-ı ayn
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ gözünün nurunun bunda kılındığını buyurdu (mealen). :: Namaz
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ kıyamet gününde kulun amellerinden ilk hesaba çekilecek olanın bu olduğunu buyurdu (mealen). :: Namaz
+Cuma namazının farzının rekât sayısı. :: 2
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ üzerine güneş doğan en hayırlı günün bu olduğunu buyurdu (mealen). :: Cuma
+## 200
+"Et-tahiyyâtü lillâh"ın okunduğu oturuş. :: Teşehhüd
+Ölü için kılınan namaz. :: Cenaze namazı
+Cenaze namazındaki tekbir sayısı. :: 4
+Cenaze namazında rükû da bu da yoktur. :: Secde
+İki bayram namazı bu kadar rekât kılınır. :: 2
+Bir seçimde Allah'tan hayırlısını istemek için kılınan namaz. :: İstihâre namazı
+Yağmur istemek için kılınan namaz. :: İstiskâ namazı
+Güneş tutulmasında kılınan namaz. :: Küsûf namazı
+Ramazan gecelerinde kılınan nafile namaz. :: Teravih
+Tek rekâtlı sayıyla biten gece namazı. :: Vitir
+Namazdaki bir yanılma için yapılan iki secde. :: Sehiv secdesi
+Belirli âyetler okununca yapılan secde. :: Tilâvet secdesi
+Yolculukta dört rekâtlı namazları ikiye indirmek. :: Kasr
+İki namazı birinin vaktinde birleştirmek. :: Cem'
+Hiçbir zaman kısaltılmayan namazlar. :: Sabah ve akşam
+Cuma namazından önce okunan hutbe. :: Hutbe
+Farz namazlardan önce ve sonra kılınan sünnetler. :: Revâtib sünnetler
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ sabahın iki rekât sünnetinin bundan daha hayırlı olduğunu buyurdu (mealen). :: Dünya ve içindekiler
+Kuşluk vaktinde kılınan nafile namaz. :: Kuşluk (duhâ) namazı
+Namazda vücudun örtülmesi gereken yerlerini (avret) örtmek budur. :: Namazın şartı
+Bayram namazı günün bu vaktinde kılınır. :: Kuşluk vakti, güneş doğduktan sonra
+Cumadan farklı olarak bayram hutbesi burada okunur. :: Namazdan sonra
+Ay tutulmasında kılınan namaz. :: Husûf namazı
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ hasta olan İmrân b. Husayn'a ﵁ ayakta, gücü yetmezse bu şekilde kılmasını söyledi (mealen). :: Oturarak
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ hasta olan İmrân b. Husayn'a ﵁ oturarak da kılamazsa bu şekilde kılmasını söyledi (mealen). :: Yan üstü yatarak
+Âdet hâlindeki kadın namaz konusunda bunu yapar. :: Namaz kılmaz ve kazâ etmez
+Sabah namazının vakti bununla başlar. :: Fecr-i sâdık
+Akşam namazının vakti bununla başlar. :: Güneşin batması
+Öğle namazının vakti güneş bunu yapınca başlar. :: Zeval (tepe noktasını geçmesi)
+Fecr-i sâdıktan önce yukarı doğru yükselip sonra yeniden kararan ilk aydınlık. :: Fecr-i kâzib
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ günde on iki rekât nafile kılan için bunun inşa edileceğini buyurdu (mealen). :: Cennette bir ev
+Fâtiha'dan sonra "Âmin" demenin hükmü. :: Sünnet
+İlk iki rekâtında kıraatin sesli yapıldığı üç namaz. :: Sabah, akşam ve yatsı
+Öğle ve ikindi namazlarında kıraat böyle yapılır. :: Gizli (sessiz)
+Cuma namazı bu namazın yerine geçer. :: Öğle namazı
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ imam hutbe okurken yanındakine "Sus" diyenin bunu yapmış olduğunu buyurdu (mealen). :: Boş söz söylemiş (lağv)
+Cuma günü duaların kabul edildiği saat hakkında güçlü bir görüş. :: İkindiden sonraki son saat
+Tuvalet ihtiyacını tutarak namaz kılmanın hükmü. :: Mekruh
+Namaz kılanın önüne, başkaları onun ötesinden geçsin diye konan nesne. :: Sütre
+Me'mûm, imama bu hâldeyken yetişirse o rekâtı kazanmış olur. :: Rükû
+Bazı rekâtlar geçtikten sonra cemaate yetişen kişi. :: Mesbûk
+Ölü üzerine kılınan namaz, topluma düşen bir görevdir ve buna denir. :: Farz-ı kifâye
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ bu Habeş kralı için gıyabi cenaze namazı kıldı. :: Necâşî رحمة الله عليه
+Vakti girmeden, yanlışlıkla bile olsa kılınan namaz böyle yapılmalıdır. :: Vaktinde yeniden kılınır
+Hz. Ömer ﵁ zamanında teravih bu kadar rekât kılınırdı; Hanefî, Şâfiî ve Hanbelî mezheplerinde esas alınan görüş budur. :: 20
+Kudûrî'nin رحمة الله عليه yeni başlayanların okuduğu Hanefî metni. :: Muhtasarü'l-Kudûrî
+Halîl b. İshak'ın رحمة الله عليه Mâlikî metni. :: Muhtasar-ı Halîl
+İmam Mâlik'in رحمة الله عليه kendi hadîs ve fıkıh derlemesi. :: el-Muvatta'
+## 300
+Hanefî mezhebinde vitir namazının hükmü. :: Vâcib
+Şâfiî, Mâlikî ve Hanbelî mezheplerinde vitir namazının hükmü. :: Sünnet-i müekkede
+Hanefî mezhebinde vitir bu kadar rekât kılınır. :: 3 (tek selâmla)
+Hanefî mezhebinde vitirdeki kunut burada okunur. :: Üçüncü rekâtta rükûdan önce
+Şâfiî mezhebinde kunut bu farz namazda okunur. :: Sabah namazı
+Hanefî mezhebinde namazda Fâtiha okumanın hükmü. :: Vâcib (farz olan bir miktar Kur'ân okumaktır)
+Şâfiî mezhebinde Fâtiha okumak budur. :: Rükün
+Hanefî mezhebinde imamın arkasındaki me'mûm kıraat konusunda bunu yapar. :: Susar
+Şâfiî mezhebinde me'mûm Fâtiha konusunda bunu yapar. :: Okur
+Hanefî mezhebinde namazı kısaltmak için gereken yolculuk mesafesi yaklaşık bu kadar günlük yoldur. :: 3 gün (günümüz hesabıyla yaklaşık 77-88 km)
+Şâfiî, Mâlikî ve Hanbelî mezheplerinde kısaltma mesafesi bu kadar berîddir. :: 4 berîd (yaklaşık 80-89 km)
+Hanefî mezhebinde iki namazı birinin vaktinde birleştirmek yalnızca burada caizdir. :: Hacda Arafat ve Müzdelife'de
+Hanefî mezhebinde yolculukta namazı kısaltmanın hükmü. :: Vâcib
+Şâfiî mezhebinde yolculukta namazı kısaltmanın hükmü. :: Caiz (ruhsat)
+Hanefî mezhebinde Ebû Hanîfe'nin رحمة الله عليه görüşüne göre ikindi vakti, bir cismin gölgesi bu uzunluğa ulaşınca başlar. :: Kendi boyunun iki katı (zeval gölgesi hariç)
+Cumhura göre ikindi vakti, cismin gölgesi buna eşit olunca başlar. :: Kendi boyu (zeval gölgesi hariç)
+Nafile namazın yasak olduğu vakitler: güneş doğarken, batarken ve bu. :: Güneş tam tepedeyken
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ "Dön, namazını kıl; çünkü sen namaz kılmadın" dediği adam (meali). :: Namazını kötü kılan adam (el-müsî' salâtehû)
+Ezanın sözlerini rüyasında gören sahâbî. :: Hz. Abdullah b. Zeyd ﵁
+Hanefî mezhebinde farz namazın bu rekâtlarında Fâtiha'dan sonra sûre okumak vâcibtir. :: İlk iki rekât
+Şâfiî mezhebinde Fâtiha'dan sonra sûre okumanın hükmü. :: Sünnet
+Hanefî mezhebinde Ebû Hanîfe'nin رحمة الله عليه görüşüne göre farzı yerine getiren en az kıraat. :: Bir âyet
+Hanefî mezhebinde Ebû Hanîfe ve İmam Muhammed'e رحمة الله عليهما göre her rükünde durup sükûnet bulmanın (ta'dîl-i erkân) hükmü. :: Vâcib
+Şâfiî mezhebinde rükû ve secdede sükûnet bulmak (tuma'nîne) budur. :: Rükün
+Secde edilen yedi uzuv. :: Alın (burunla), iki el, iki diz ve iki ayak
+Hanefî mezhebinde sabah namazı en faziletli olarak bu vakitte kılınır. :: Ortalık aydınlanınca (isfâr)
+Şâfiî mezhebinde sabah namazı en faziletli olarak bu vakitte kılınır. :: Erken, hava henüz karanlıkken (tağlîs)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ bu durumda öğle namazını geciktirmemizi söyledi (mealen). :: Şiddetli sıcak
+Ebû Hanîfe'nin رحمة الله عليه görüşüne göre akşam namazının vakti bu kaybolunca biter. :: Beyaz şafak
+Şâfiî mezhebinde akşam namazının vakti bu kaybolunca biter. :: Kızıl şafak
+Hanefî mezhebinde baştan beri cemaatte bulunup, örneğin uyuyarak rekâtları kaçıran me'mûm. :: Lâhık
+Hanefî mezhebinde rükû ve secdeli bir namazda sesli gülmek namazı ve bunu da bozar. :: Abdest
+Şâfiî mezhebinde sesli gülmek namazı bozar ama bunu bozmaz. :: Abdest
+Mâlikî mezhebinde namazı kısaltmak için gereken yolculuk mesafesi, mil olarak. :: 48 mil
+Mâlikî mezhebinde yolculukta namazı kısaltmanın hükmü. :: Sünnet-i müekkede
+Hanbelî mezhebinde yolculukta namazı kısaltmak budur. :: Tam kılmaktan daha faziletli
+İkindiyi öğle ile öğle vaktinde birleştirmeye bu denir. :: Cem'-i takdîm (öne alma)
+Öğleyi ikindi ile ikindi vaktinde birleştirmeye bu denir. :: Cem'-i te'hîr (erteleme)
+Hanbelî mezhebinde yolculuk dışında bu sebeple de namazları birleştirmek caizdir. :: Hastalık (ve diğer bazı ihtiyaçlar)
+Şâfiî mezhebinde bu havada mescidde cemaatle namazları birleştirmek caizdir. :: Yağmur
+Hanefî mezhebinde vitirdeki kunut bu gecelerde okunur. :: Yılın her gecesi
+Şâfiî mezhebinde vitirdeki kunut bu gecelerde okunur. :: Ramazan'ın ikinci yarısı
+Musibet zamanlarında namazlarda okunan kunut. :: Kunût-i nâzile
+Hz. Hasan b. Ali'ye (رِضْوَانُ اللَّهِ عَلَيْهِمَا) öğretilen kunut "Allâhümme'hdinî" ile başlar, ardından bu gelir. :: "fîmen hedeyt"
+Hanefî mezhebinde namazda yemek yemek bu durumda namazı bozar. :: Az da olsa, unutarak da olsa
+Hanefîlerin kullandığı "Sübhâneke Allâhümme ve bi-hamdik" açılış duası. :: Senâ
+Şâfiîlerin tercih ettiği "Veccehtü vechiye" ile başlayan açılış duası. :: İstiftâh duası (Veccehtü)
+Mâlikî mezhebinde farz namazda açılış duasının hükmü. :: Mekruh (okunmaz)
+Mâlikî mezhebinde farz namazda Fâtiha'dan önce besmele okumanın hükmü. :: Mekruh
+Şâfiî mezhebinde besmelenin Fâtiha'ya göre durumu. :: Ondan bir âyettir (sesli namazlarda sesli okunur)
+Bir hadîste ikindi namazı, Bakara 2:238'de geçen bu namaz olarak anılır. :: Orta namaz (es-salâtü'l-vustâ)
+Hanefî mezhebinde öğleden önceki sünnet-i müekkede bu kadar rekâttır. :: 4
+Şâfiî mezhebinde öğleden önceki sünnet-i müekkede bu kadar rekâttır. :: 2
+Şâfiî mezhebinde günlük namazlarla kılınan sünnet-i müekkede rekâtlarının sayısı. :: 10
+Hanefî mezhebinde günlük namazlarla kılınan sünnet-i müekkede rekâtlarının sayısı. :: 12
+Hanefî mezhebinde "Âmin" böyle söylenir. :: Gizlice
+Şâfiî mezhebinde sabahta ve akşam ile yatsının ilk iki rekâtında "Âmin" nasıl söylenir? :: Sesli
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ namaz kılanın önünden geçen kişinin, günahını bilse bu kadar beklemeyi tercih edeceğini buyurdu (mealen). :: Kırk
+Cumanın iki hutbesi bununla birbirinden ayrılır. :: Kısa bir oturuş
+Hz. Ömer ﵁ cemaatle kılınan teravih için "Bu ne güzel bir ...!" dedi (meali). :: Bid'at (sözlük anlamında)
+Merğînânî'nin رحمة الله عليه meşhur Hanefî fıkıh kitabı. :: el-Hidâye
+İbn Kudâme'nin رحمة الله عليه mezheplerin görüşlerini içeren büyük Hanbelî fıkıh eseri. :: el-Muğnî
+İmam Şâfiî'nin رحمة الله عليه Mısır'daki son dönem fıkhını yazdığı kitap. :: el-Ümm
+Sahnûn'un رحمة الله عليه kaydettiği, İmam Mâlik'in cevaplarından oluşan Mâlikî derleme. :: el-Müdevvene
+## 400
+Hanefî mezhebinde namazın vâciblerinden biri yanılarak terk edilirse bununla telafi edilir. :: Sehiv secdesi
+Hanefî mezhebinde sehiv secdesi bu noktada yapılır. :: Sonda tek selâmdan sonra
+Şâfiî mezhebinde sehiv secdesi bu noktada yapılır. :: Selâmdan önce
+Mâlikî mezhebinde bir şey eklemekten dolayı sehiv secdesi burada yapılır. :: Selâmdan sonra
+Mâlikî mezhebinde bir şey eksik bırakmaktan dolayı sehiv secdesi burada yapılır. :: Selâmdan önce
+Hanefî mezhebinde cuma için imam dışında gereken en az erkek sayısı. :: 3
+Şâfiî ve Hanbelî mezheplerinde cuma için gereken en az sayı. :: 40
+Hanefî mezhebinde cenaze namazının rükün sayısı. :: 2 (tekbirler ve kıyam)
+Hanefî mezhebinde bayram namazının her rekâtındaki zâid tekbir sayısı. :: 3
+Şâfiî mezhebinde bayram namazının birinci rekâtındaki zâid tekbir sayısı. :: 7
+Şâfiî mezhebinde bayram namazının ikinci rekâtındaki zâid tekbir sayısı. :: 5
+Hanefî mezhebinde bayram namazının hükmü. :: Vâcib
+Hanefî mezhebinde erkekler kıyamda ellerini buraya bağlar. :: Göbeğin altına
+Şâfiî mezhebinde kıyamda eller buraya konur. :: Göğsün altına, göbeğin üstüne
+Mâlikî mezhebinde farz namazlarda eller hakkındaki meşhur görüş. :: Elleri yanlara salmak (sedl)
+Hanefî mezhebinde beş vakit farz namazda eller yalnızca burada kaldırılır. :: İftitah tekbirinde
+Şâfiî mezhebinde eller bu iki noktada da kaldırılır. :: Rükûya giderken ve rükûdan kalkarken
+Korku namazının (salâtü'l-havf) âyeti bu sûrededir. :: Nisâ sûresi (4:102)
+Hanefî mezhebinde mesbûkun kazâ ettiği rekâtlar kıraat bakımından bu sayılır. :: Namazının başı
+Şâfiî mezhebinde mesbûkun imamla kıldığı kısım bu sayılır. :: Kendi namazının başı
+Şâfiî mezhebinde terk edilmesi sehiv secdesi gerektiren namaz sünnetleri. :: Eb'âz
+Şâfiî mezhebinde terk edilmesi sehiv secdesi gerektirmeyen namaz sünnetleri. :: Hey'ât
+Cemaat için imamın sütresi bu hükümdedir. :: Onların da sütresidir
+Hanefî mezhebinde bayram namazının ikinci rekâtındaki zâid tekbirler burada gelir. :: Kıraatten sonra
+Mâlikî ve Hanbelî mezheplerinde, iftitah tekbiri sayılmadan bayram namazının birinci rekâtındaki zâid tekbir sayısı. :: 6
+Klasik Hanefî görüşüne göre cuma namazı bu makamın iznini gerektirir. :: Devlet başkanı veya vekili
+Hanefî mezhebinde cuma ancak bu tür bir yerde sahih olur. :: Kasaba veya şehir (mısr)
+Mâlikî mezhebinde cuma için imam dışında gereken erkek sayısı. :: 12
+Şâfiî mezhebinde cuma hutbesinin rükün sayısı. :: 5
+Ebû Hanîfe'nin رحمة الله عليه görüşüne göre geçerli sayılan en kısa hutbe. :: Kısa da olsa herhangi bir zikrullah
+Mukim bir imamın arkasında namaz kılan yolcu bunu yapar. :: Dört rekâtın tamamını kılar
+Yolcu olup iki rekât kıldıran imamın arkasındaki mukimler bunu yapar. :: İmam selâm verdikten sonra namazlarını tamamlarlar
+Hanefî ve Mâlikî mezheplerinde hazır olmayan cenaze için namaz budur. :: Kılınmaz
+Şâfiî ve Hanbelî mezheplerinde hazır olmayan cenaze için namaz budur. :: Sahihtir
+Şâfiî mezhebinde cenaze namazında Fâtiha bu tekbirden sonra okunur. :: Birinci
+Hanefî, Şâfiî ve Hanbelî mezheplerinde cenaze namazında Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ salavat bu tekbirden sonra getirilir. :: İkinci
+Hanefî, Şâfiî ve Hanbelî mezheplerinde cenaze namazında ölü için dua bu tekbirden sonra yapılır. :: Üçüncü
+Hanefî mezhebinde aynı cemaatle kılınan namazda, şartları oluşunca bir kadının bir erkekle aynı hizada durması bunu bozar. :: Erkeğin namazını (muhâzât meselesi)
+Ebû Hanîfe'nin رحمة الله عليه görüşüne göre gece nafile namazı en faziletli olarak bu kadar rekâtlık bölümlerle kılınır. :: 4
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ gece namazının bu kadar rekâtlık bölümlerle kılındığını buyurdu (mealen). :: 2 ("ikişer ikişer")
+Şâfiî mezhebinde vitrin en azı. :: 1 rekât
+Şâfiî mezhebinde vitrin en çoğu. :: 11 rekât
+İki secde arasında sol ayak üzerine oturup sağ ayağı dikmek. :: İftirâş
+Son teşehhüdde sol kalça üzerine oturup sol ayağı sağ incik altından çıkarmak. :: Teverrük
+Hanefî mezhebinde erkekler iki teşehhüdde de böyle oturur. :: İftirâş
+Mâlikî mezhebinde her teşehhüdde oturuş şekli. :: Teverrük
+Şâfiî mezhebinde sünnet olan, ikinci secdeden sonra kalkmadan önceki kısa oturuş. :: Celse-i istirâhat
+Sahîh-i Müslim'deki bir hadîse göre yatsının muhtar vaktinin sonu. :: Gecenin yarısı
+## 500
+Hanefî mezhebinde iftitah tekbiri rükünlerden değil, bunlardan sayılır. :: Şartlar
+Hanefî mezhebinde namazda kadının avreti bunlar dışında bütün bedendir. :: Yüz, eller ve ayaklar
+Şâfiî mezhebinde namazda kadının avreti bunlar dışında bütün bedendir. :: Yüz ve eller
+Hanefî mezhebinde teşehhüd miktarı son oturuşun hükmü. :: Farz
+Hanefî mezhebinde namazın sonunda kişinin kendi fiiliyle namazdan çıkması için kullanılan terim. :: Hurûc bi-sun'ihî
+Şâfiî mezhebinde son teşehhüdde Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ salavat getirmek budur. :: Rükün
+Hanefîlerin kullandığı teşehhüdü rivayet eden sahâbî. :: Hz. Abdullah b. Mes'ûd ﵁
+Şâfiîlerin kullandığı teşehhüdü rivayet eden sahâbî. :: Abdullah b. Abbas (رِضْوَانُ اللَّهِ عَلَيْهِمَا)
+Mâlikîlerin kullandığı, Hz. Ömer'in ﵁ minberden öğrettiği teşehhüd. :: Hz. Ömer'in ﵁ teşehhüdü
+İmam Mâlik'in رحمة الله عليه zamanında Medine'de teravih hakkında Mâlikî mezhebinin bilinen uygulaması. :: 36 rekât
+Hz. Ömer'in ﵁ erkeklere teravih kıldırmak için tayin ettiği sahâbî. :: Hz. Übey b. Kâ'b ﵁
+Hanefî mezhebinde yolculuk hâlini sona erdiren ikamet, bu kadar gün kalmaya niyet etmektir. :: 15
+Şâfiî mezhebinde (varış ve ayrılış günleri hariç) bu kadar gün kalmaya niyet etmek yolculuk hâlini sona erdirir. :: 4
+Hanefî mezhebinde secde âyetlerinin (tilâvet secdesi) sayısı. :: 14
+Hanefî mezhebinde tilâvet secdesinin hükmü. :: Vâcib
+Şâfiî mezhebinde Hac sûresinin ikinci secdesi secde yeridir, bu sûreninki ise değildir. :: Sâd sûresi
+Hanefî kitabı Merâkı'l-Felâh bu metnin şerhidir. :: Nûrü'l-Îzâh
+Nevevî'nin رحمة الله عليه üzerine birçok şerh yazılan Şâfiî metni. :: Minhâcü't-Tâlibîn
+Ebû Şücâ'ın رحمة الله عليه kısa Şâfiî metni. :: Metnü Ebî Şücâ' (el-Gāye ve't-Takrîb)
+İbn Ebû Zeyd el-Kayrevânî'nin رحمة الله عليه Mâlikî metni. :: er-Risâle
+İbn Kudâme'nin رحمة الله عليه yeni başlayanlar için Hanbelî metni. :: Umdetü'l-Fıkh
+İbn Âbidîn'in رحمة الله عليه ed-Dürrü'l-Muhtâr'a yazdığı Hanefî hâşiyesi. :: Reddü'l-Muhtâr
+Nevevî'nin رحمة الله عليه el-Mühezzeb'e şerh olarak yazdığı Şâfiî ansiklopedisi. :: el-Mecmû'
+İbn Hacer el-Heytemî'nin رحمة الله عليه el-Minhâc'a yazdığı şerh. :: Tuhfetü'l-Muhtâc
+Şemseddin er-Remlî'nin رحمة الله عليه el-Minhâc'a yazdığı şerh. :: Nihâyetü'l-Muhtâc
+İmam Muhammed eş-Şeybânî'nin رحمة الله عليه Hanefî mezhebinin temel rivayetlerini içeren altı kitabı. :: Zâhirü'r-rivâye
+Hanefî, Mâlikî ve Şâfiî mezheplerinde, farz olduğuna inandığı hâlde tembellikten namazı terk eden kişinin hükmü. :: Günahkâr bir Müslümandır, kâfir değildir
+Hanefî mezhebinde dört rekâtlı namazdaki ilk oturuşun hükmü. :: Vâcib
+Şâfiî mezhebinde ilk teşehhüd budur. :: Eb'âz sünnetlerinden
+Hanbelî mezhebinde ilk teşehhüdün hükmü. :: Vâcib
+Hanbelî mezhebinde rükünler arasında geçerken alınan tekbirlerin hükmü. :: Vâcib
+Hanbelî mezhebinde rükûda bir kez "Sübhâne Rabbiye'l-Azîm" demek budur. :: Vâcib
+Şâfiî mezhebinde rükû tesbihi budur. :: Sünnet
+Hanefî mezhebinde me'mûmun imamın arkasında kıraat etmesinin hükmü. :: Tahrîmen mekruh
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ vesilesiyle istemeyi içeren bir dua öğretilen âmâ adamın hadîsini rivayet eden sahâbî. :: Hz. Osman b. Huneyf ﵁
+Bayram namazı güneş bunu yapmadan önce kılınmalıdır. :: Zevale ermek (tepe noktasını geçmek)
+Hanefî mezhebinde Kurban Bayramı namazı bir mazeret sebebiyle bu güne kadar ertelenebilir. :: Bayramın üçüncü günü
+Hanefî mezhebinde Ramazan Bayramı namazı bir mazeret sebebiyle bu güne kadar ertelenebilir. :: İkinci gün
+Şürünbülâlî'nin رحمة الله عليه ibadetlere dair, çoğu zaman ilk okunan Hanefî metni. :: Nûrü'l-Îzâh
+Hanefî metni ed-Dürrü'l-Muhtâr'ı yazan âlim رحمة الله عليه. :: Haskefî رحمة الله عليه
+Derdîr'in رحمة الله عليه Muhtasar-ı Halîl'e yazdığı Mâlikî şerhi. :: eş-Şerhu'l-Kebîr
+Hanbelî metni Zâdü'l-Müstakni''i yazan âlim رحمة الله عليه. :: Haccâvî
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ "Beni nasıl namaz kılarken gördüyseniz öyle kılın" (meali) sözünü bu topluluğa söyledi. :: Hz. Mâlik b. Huveyris ﵁ ve arkadaşları
+## tf
+Sabah namazının farzı iki rekâttır. :: Doğru
+Yolcu akşam namazını iki rekâta kısaltır. :: Yanlış (akşam üç rekât kalır; yalnızca dört rekâtlı namazlar kısaltılır)
+Cuma namazı dört rekâttır. :: Yanlış (hutbeden sonra kılınan iki rekâttır)
+Bayram namazının ezanı ve kameti yoktur. :: Doğru
+Sehiv secdesi namazda unutulan bir şey için yapılır. :: Doğru
+Gücü yettiği hâlde kıbleye yönelmeden kılınan farz namaz sahihtir. :: Yanlış
+## odd
+Sabah | Öğle | İkindi | Duhâ :: Duhâ: diğerleri farz namazlardır
+İftitah tekbiri | Rükû | Secde | Elleri kaldırmak :: Elleri kaldırmak: sünnettir; diğerleri dört mezhepte de farzdır (Hanefîler iftitah tekbirini şart sayar)
+Akşam | Yatsı | Öğle | İkindi :: Akşam: üç rekâttır, diğerleri dört rekâttır

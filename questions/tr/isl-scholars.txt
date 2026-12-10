@@ -1,0 +1,121 @@
+# Turkish for isl-scholars.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: İslâm Âlimleri
+## 100
+Hanefî mezhebinin kurucusu. :: İmam-ı Âzam Ebû Hanîfe رحمة الله عليه
+Mâlikî mezhebinin kurucusu. :: İmam Mâlik b. Enes رحمة الله عليه
+Şâfiî mezhebinin kurucusu. :: İmam Muhammed b. İdrîs eş-Şâfiî رحمة الله عليه
+Hanbelî mezhebinin kurucusu. :: İmam Ahmed b. Hanbel رحمة الله عليه
+Dört fıkıh mezhebine bu ad verilir. :: Mezâhib-i erbaa (dört mezhep)
+İmam Mâlik رحمة الله عليه bu şehirde yaşadı ve ders verdi. :: Medine-i Münevvere
+İmam-ı Âzam Ebû Hanîfe رحمة الله عليه bu şehirde yaşadı ve ders verdi. :: Kûfe
+İmam Şâfiî رحمة الله عليه bu şehirde medfundur. :: Kahire
+İmam Ahmed رحمة الله عليه bu şehirde yaşadı. :: Bağdat
+Sahîh-i Buhârî'yi derleyen âlim. :: İmam Buhârî رحمة الله عليه
+"Hüccetü'l-İslâm" diye anılan âlim. :: İmam Gazâlî رحمة الله عليه
+Riyâzü's-Sâlihîn'i yazan âlim. :: İmam Nevevî رحمة الله عليه
+Celâleyn Tefsiri (Mahallî ile birlikte) dahil 500'den fazla eser yazan âlim. :: Celâleddin es-Suyûtî رحمة الله عليه
+Akaidde Eş'arî mezhebinin kurucusu. :: İmam Ebü'l-Hasan el-Eş'arî رحمة الله عليه
+Akaidde Mâtürîdî mezhebinin kurucusu. :: İmam Ebû Mansûr el-Mâtürîdî رحمة الله عليه
+Vaazlarıyla meşhur Basralı tâbiî. :: Hasan-ı Basrî رحمة الله عليه
+Kasîde-i Bürde'yi yazan âlim. :: İmam Bûsîrî رحمة الله عليه
+Sahîh-i Müslim'i derleyen âlim. :: İmam Müslim b. Haccâc رحمة الله عليه
+Akaid metni el-Akîdetü't-Tahâviyye'yi yazan âlim. :: İmam Ebû Ca'fer et-Tahâvî رحمة الله عليه
+İmam Eş'arî رحمة الله عليه bu sahâbînin soyundandır. :: Hz. Ebû Mûsâ el-Eş'arî ﵁
+## 200
+İmam-ı Âzam Ebû Hanîfe'nin رحمة الله عليه asıl adı. :: Nu'mân b. Sâbit رحمة الله عليه
+İmam Şâfiî رحمة الله عليه h. 150 (m. 767) yılında burada doğdu. :: Gazze
+Ebû Hanîfe'nin رحمة الله عليه, Hârûnürreşîd رحمة الله عليه döneminde kadılkudât olan büyük talebesi. :: İmam Ebû Yûsuf رحمة الله عليه
+Ebû Hanîfe'nin رحمة الله عليه "Zâhirü'r-rivâye" kitaplarını yazan talebesi. :: İmam Muhammed b. Hasan eş-Şeybânî رحمة الله عليه
+İmam Şâfiî رحمة الله عليه Medine'de bu imamdan ders aldı. :: İmam Mâlik رحمة الله عليه
+İmam Ahmed رحمة الله عليه bu imamdan ders aldı. :: İmam Şâfiî رحمة الله عليه
+İmam Şâfiî'nin رحمة الله عليه fıkıh usûlüne dair kitabı. :: er-Risâle
+İmam Şâfiî'nin رحمة الله عليه büyük fıkıh kitabı. :: el-Ümm
+Sahnûn'un رحمة الله عليه derlediği Mâlikî fıkıh kitabı. :: el-Müdevvene
+Kudûrî'nin رحمة الله عليه yeni başlayanların okuduğu Hanefî fıkıh kitabı. :: Muhtasarü'l-Kudûrî
+Minhâcü't-Tâlibîn'i yazan Şâfiî âlim. :: İmam Nevevî رحمة الله عليه
+"Küçük Mâlik" diye anılan, kısa er-Risâle'yi yazan Mâlikî âlim. :: İbn Ebû Zeyd el-Kayrevânî رحمة الله عليه
+el-Muğnî'yi yazan Hanbelî âlim. :: İbn Kudâme el-Makdisî رحمة الله عليه
+Reddü'l-Muhtâr'ı (Hâşiyetü İbn Âbidîn) yazan Şamlı Hanefî âlim. :: İbn Âbidîn رحمة الله عليه
+Muhtasar'ı Kuzey ve Batı Afrika'da okutulan Mısırlı Mâlikî âlim. :: Halîl b. İshak رحمة الله عليه
+İmam Mâtürîdî رحمة الله عليه bu şehirde yaşadı ve ders verdi. :: Semerkant
+İmam-ı Âzam Ebû Hanîfe'nin رحمة الله عليه "Sâhibeyn" denen iki büyük talebesi. :: Ebû Yûsuf ve Muhammed eş-Şeybânî (رحمة الله عليهما)
+Fethu'l-Bârî'yi yazan âlim. :: İbn Hacer el-Askalânî رحمة الله عليه
+İmam Ahmed'in رحمة الله عليه büyük hadis mecmuası. :: el-Müsned
+İmam Nevevî رحمة الله عليه Suriye'nin bu köyünde doğdu. :: Nevâ
+## 300
+İmam Mâlik رحمة الله عليه bu fetvası yüzünden Medine valisi tarafından kırbaçlatıldı. :: Zorla yaptırılan talak yemininin geçersiz olduğu
+İmam-ı Âzam Ebû Hanîfe رحمة الله عليه bu görevi reddettiği için hapsedildi. :: Başkadılık (kadılık)
+İmam-ı Âzam Ebû Hanîfe'nin رحمة الله عليه fıkıhtaki asıl hocası. :: Hammâd b. Ebû Süleyman رحمة الله عليه
+İmam-ı Âzam Ebû Hanîfe رحمة الله عليه bu ticaretle uğraştı. :: İpekli kumaş (hez)
+İmam Şâfiî رحمة الله عليه, Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ ile ortak bir dedeye sahip olan bu kabiledendir. :: Kureyş (Benî Muttalib)
+Şâfiî'nin رحمة الله عليه Mısır'a göçtükten sonraki görüşlerine bu ad verilir. :: el-Kavlü'l-cedîd (yeni mezhep)
+Şâfiî'nin رحمة الله عليه daha önce Irak'taki görüşlerine bu ad verilir. :: el-Kavlü'l-kadîm (eski mezhep)
+Buhârî'nin رحمة الله عليه, huzurunda kendini küçük hissettiği tek kişi olduğunu söylediği hocası (mana olarak). :: Ali b. el-Medînî رحمة الله عليه
+İmam Nevevî رحمة الله عليه yaklaşık bu yaşta vefat etti. :: 45
+İbn Hacer el-Askalânî رحمة الله عليه bu şehirde başkadı oldu. :: Kahire
+İbn Hacer'in رحمة الله عليه zamanında aldığı, "hadiste müminlerin emîri" anlamındaki unvan. :: Emîrü'l-mü'minîn fi'l-hadîs
+Hanefî âlim Bedreddin el-Aynî رحمة الله عليه Sahîh-i Buhârî'ye bu şerhi yazdı. :: Umdetü'l-Kārî
+İmam Gazâlî رحمة الله عليه Horasan'ın bu şehrinde doğdu. :: Tûs
+"Sultânü'l-ulemâ" diye bilinen Şâfiî âlim. :: İzz b. Abdüsselâm رحمة الله عليه
+İzz b. Abdüsselâm'ın رحمة الله عليه hükümlerin esaslarına dair kitabı. :: Kavâidü'l-ahkâm
+Şerîatin maksatlarına dair el-Muvâfakât'ı yazan Gırnatalı Mâlikî âlim. :: Ebû İshak eş-Şâtıbî رحمة الله عليه
+el-Mebsût'un büyük kısmını hapisteyken yazdıran Hanefî âlim. :: Şemsü'l-eimme es-Serahsî رحمة الله عليه
+İmam Şâfiî رحمة الله عليه bu yaşta Kur'ân-ı Kerîm'i ezberlemişti. :: 7
+Akaidde et-Temhîd'i yazan Eş'arî Bağdat kadısı. :: Bâkıllânî رحمة الله عليه
+Sûfîlerin "Seyyidü't-tâife"si diye bilinen meşhur Bağdatlı âlim. :: Cüneyd-i Bağdâdî رحمة الله عليه
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ hakkında eş-Şifâ'yı yazan Mağribli âlim. :: Kādî İyâz رحمة الله عليه
+İmam-ı Âzam Ebû Hanîfe رحمة الله عليه bu yılda vefat etti. :: h. 150 (m. 767)
+İmam Şâfiî رحمة الله عليه bu yılda vefat etti. :: h. 204 (m. 820)
+Hanefî âlim Tahâvî رحمة الله عليه bu ülkede doğdu. :: Mısır
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ soyundan gelen, Şâfiî'nin رحمة الله عليه ziyaret ettiği Mısırlı âlime hanım. :: Seyyide Nefîse رحمة الله عليها
+İmam Mâlik رحمة الله عليه bu yılda vefat etti. :: h. 179 (m. 795)
+İmam Ahmed رحمة الله عليه bu yılda vefat etti. :: h. 241 (m. 855)
+## 400
+Hanefî âlim İbn Nüceym رحمة الله عليه fıkıh kaidelerine dair bu kitabı yazdı. :: el-Eşbâh ve'n-nezâir
+Şâfiî âlim Suyûtî رحمة الله عليه de bu isimde bir kitap yazdı. :: el-Eşbâh ve'n-nezâir
+Hanefî âlim Kâsânî'nin رحمة الله عليه yazdığı kitap. :: Bedâiu's-sanâi'
+Hanefî âlim İbnü'l-Hümâm رحمة الله عليه el-Hidâye'ye bu şerhi yazdı. :: Fethu'l-Kadîr
+Şâfiî âlim İbn Hacer el-Heytemî رحمة الله عليه el-Minhâc'a bu şerhi yazdı. :: Tuhfetü'l-muhtâc
+Şâfiî âlim Remlî رحمة الله عليه el-Minhâc'a bu şerhi yazdı. :: Nihâyetü'l-muhtâc
+Şâfiî âlim Râfiî رحمة الله عليه el-Vecîz'e bu şerhi yazdı. :: Fethu'l-Azîz (eş-Şerhu'l-kebîr)
+Gazâlî'nin رحمة الله عليه fıkıh usûlüne dair kitabı. :: el-Mustasfâ
+Mâlikî âlim Karâfî رحمة الله عليه kaideler arasındaki farklara dair bu kitabı yazdı. :: el-Furûk
+Mâlikî âlim Derdîr رحمة الله عليه Halîl'in Muhtasar'ına bu şerhi yazdı. :: eş-Şerhu'l-kebîr
+Hanbelî âlim Buhûtî'nin رحمة الله عليه yazdığı kitap. :: Keşşâfü'l-kınâ'
+Hanbelî âlim İbnü'l-Cevzî رحمة الله عليه akıl ve nefse dair bu kitabı yazdı. :: Saydü'l-hâtır
+Hanefî âlim Haskefî'nin رحمة الله عليه yazdığı, İbn Âbidîn'in رحمة الله عليه üzerine Hâşiye yazdığı eser. :: ed-Dürrü'l-muhtâr
+Hanefî âlim Tahâvî رحمة الله عليه önce Şâfiî olan bu dayısının talebesiydi. :: Müzenî رحمة الله عليه
+Şâfiî'nin رحمة الله عليه el-Muhtasar'ı yazan talebesi. :: Müzenî رحمة الله عليه
+İmam Mâlik'in رحمة الله عليه, mezhebini Mısır'da yayan ve el-Müdevvene'nin esasını rivayet eden talebesi. :: İbnü'l-Kāsım رحمة الله عليه
+Hanbelî âlim Ebû Ya'lâ رحمة الله عليه bu unvanla bilinirdi. :: el-Kādî
+Merğînânî'nin رحمة الله عليه el-Hidâye'si, onun kendi yazdığı bu kısa metnin şerhidir. :: Bidâyetü'l-mübtedî
+Büyük Şâfiî âlim Cüveynî رحمة الله عليه fıkıh usûlünde bunu yazdı. :: el-Burhân
+İmam-ı Âzam Ebû Hanîfe رحمة الله عليه bu sahâbîyi gördüğü için tâbiîn رحمة الله عليهم arasında sayılır. :: Hz. Enes b. Mâlik ﵁
+Meşhur Hanefî kitabı el-Hidâye'yi bu âlim yazdı. :: Burhâneddin el-Merğînânî رحمة الله عليه
+Suyûtî رحمة الله عليه Mısır âlimlerine dair bu kitabı yazdı. :: Hüsnü'l-muhâdara
+## 500
+Debûsî'nin رحمة الله عليه usûle dair Hanefî kitabı. :: Te'sîsü'n-nazar
+Pezdevî'nin رحمة الله عليه Hanefî usûl kitabı. :: Kenzü'l-vusûl (Usûlü'l-Pezdevî)
+Nesefî'nin رحمة الله عليه, şerhi Keşfü'l-esrâr olan Hanefî usûl metni. :: el-Menâr
+Sadrüşşerîa'nın رحمة الله عليه, kendi şerhi et-Tavzîh ile birlikte yazdığı Hanefî usûl metni. :: et-Tenkīh
+Teftâzânî'nin رحمة الله عليه et-Tavzîh üzerine yazdığı hâşiye. :: et-Telvîh
+Tâceddin es-Sübkî'nin رحمة الله عليه Şâfiî usûl metni. :: Cem'u'l-cevâmi'
+Beyzâvî'nin رحمة الله عليه Şâfiî usûl metni. :: Minhâcü'l-vusûl
+İbnü'l-Hâcib'in رحمة الله عليه Mâlikî usûl metni. :: Muhtasarü'l-Müntehâ
+İbn Kudâme'nin رحمة الله عليه Hanbelî usûl metni. :: Ravdatü'n-nâzır
+Suyûtî رحمة الله عليه bu hicrî asrın başındaki müceddid olmayı umuyordu. :: 9. asır
+Hicrî 5. asırda birçok talebeye Sahîh-i Buhârî okutmasıyla meşhur Mekkeli âlime hanım. :: Kerîme el-Mervezîyye رحمة الله عليها
+"Fahrü'n-nisâ" (kadınların övüncü) diye anılan, hadis hocası Bağdatlı âlime hanım. :: Şühde el-Kâtibe رحمة الله عليها
+Hadis cüzünü pek çok kişinin dinlediği Şamlı âlime hanım. :: Zeyneb bint el-Kemâl رحمة الله عليها
+Fethu'l-Vehhâb'ı yazan ve İbn Hacer el-Heytemî'ye رحمة الله عليه hocalık eden, "Şeyhülislâm" diye anılan Şâfiî âlim. :: Zekeriyyâ el-Ensârî رحمة الله عليه
+Fetvalarıyla meşhur, h. 982 (m. 1574) yılında vefat eden Osmanlı Hanefî fakihi ve şeyhülislâmı. :: Ebüssuûd Efendi رحمة الله عليه
+Güney Hindistan ve Güneydoğu Asya'da yaygın olan Fethu'l-Muîn'i yazan Şâfiî âlim. :: Zeynüddin el-Melîbârî رحمة الله عليه
+İbadetlere dair Nûrü'l-îzâh'ı yazan Hanefî âlim. :: Hasan eş-Şürünbülâlî رحمة الله عليه
+el-Beyân ve't-tahsîl'i yazan Mâlikî âlim. :: İbn Rüşd el-Ced (dede) رحمة الله عليه
+## clues
+Şam'daki Dâru'l-hadîsi'l-Eşrefiyye'de ders verdi ve hiç evlenmedi | el-Mecmû' adlı eseri el-Mühezzeb'i şerh eder | Riyâzü's-Sâlihîn'i ve meşhur Kırk Hadis'i derledi :: İmam Nevevî رحمة الله عليه
+h. 194 (m. 810) yılında Buhara'da doğdu | et-Târîhu'l-kebîr'i yazdı | Sahîh'i, Allah'ın Kitabı'ndan sonra en sahih kitaptır :: İmam Buhârî رحمة الله عليه
+Bağdat'taki Nizâmiye'de ders verdi | Kendisine Hüccetü'l-İslâm unvanı verildi | İhyâu ulûmi'd-dîn'i yazdı :: İmam Gazâlî رحمة الله عليه
+Dâru'l-hicre İmamı diye anıldı | Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ Mescid-i Nebevî'sinde onlarca yıl ders verdi | el-Muvatta'ı yazdı :: İmam Mâlik b. Enes رحمة الله عليه
+el-Muvatta'ı Medine'de bizzat müellifinden okudu | Son yıllarını Mısır'da geçirdi | Fıkıh usûlünün ilk kitabı er-Risâle'yi yazdı :: İmam Şâfiî رحمة الله عليه
+h. 80 (m. 699) yılında Kûfe'de doğdu ve ipekli kumaş ticareti yaptı | Talebeleri Ebû Yûsuf ve Muhammed eş-Şeybânî (رحمة الله عليهما) mezhebini yaydı | İmam-ı Âzam diye anılır :: İmam-ı Âzam Ebû Hanîfe رحمة الله عليه

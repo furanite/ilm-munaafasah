@@ -171,8 +171,9 @@ export const oddItems = (item: ModeItem) => item.q.split(' | ').map((s) => s.tri
 
 /** Every item a category can give a special round. Picture rounds use its picture questions. */
 export function modeItemsOf(cat: Category, mode: RoundMode): ModeItem[] {
-  if (mode === 'picture') return cat.levels.flat().filter((q) => q.img).map(({ id, q, a, img }) => ({ id, q, a, img, cat: cat.name, from: cat.id }))
-  return (cat.modes?.[mode] ?? []).map((x) => ({ ...x, cat: cat.name, from: cat.id }))
+  const names = { cat: cat.name, ...(cat.nameAr ? { catAr: cat.nameAr } : {}), ...(cat.nameUr ? { catUr: cat.nameUr } : {}), ...(cat.nameTr ? { catTr: cat.nameTr } : {}), from: cat.id }
+  if (mode === 'picture') return cat.levels.flat().filter((q) => q.img).map(({ id, q, a, img, qAr, aAr, qUr, aUr, qTr, aTr }) => ({ id, q, a, img, ...(qAr ? { qAr, aAr } : {}), ...(qUr ? { qUr, aUr } : {}), ...(qTr ? { qTr, aTr } : {}), ...names }))
+  return (cat.modes?.[mode] ?? []).map((x) => ({ ...x, ...names }))
 }
 
 /**
@@ -230,7 +231,7 @@ export function createGame(
   const rows = rowLevels(settings.difficulty)
   const clues = drawBoard(cats, settings, nextUsed, rng, 1, taken)
   const game: Game = {
-    cats: cats.map(({ id, name, nameAr, nameUr, respect }) => ({ id, name, nameAr, ...(nameUr ? { nameUr } : {}), ...(respect ? { respect } : {}) })),
+    cats: cats.map(({ id, name, nameAr, nameUr, nameTr, respect }) => ({ id, name, nameAr, ...(nameUr ? { nameUr } : {}), ...(nameTr ? { nameTr } : {}), ...(respect ? { respect } : {}) })),
     clues,
     teams: teamNames.map((name) => ({ name: name.trim() || 'Team', score: 0 })),
     used: [],
@@ -274,8 +275,8 @@ export function createGame(
       if (!pool.length) continue
       const q = pick(pool, rng)
       take(q, cats[ci].id)
-      const { id, name, nameAr, nameUr } = cats[ci]
-      game.final = { cat: { id, name, nameAr, ...(nameUr ? { nameUr } : {}) }, q: { ...q } }
+      const { id, name, nameAr, nameUr, nameTr } = cats[ci]
+      game.final = { cat: { id, name, nameAr, ...(nameUr ? { nameUr } : {}), ...(nameTr ? { nameTr } : {}) }, q: { ...q } }
       break
     }
     if (!game.final) game.settings.final = false
@@ -300,8 +301,8 @@ export function createGame(
   for (let round = 0; tie.length < TIE_MAX && tiePools.some((p) => p.length > round); round++)
     tiePools.forEach((p, ci) => {
       if (tie.length < TIE_MAX && p[round] && !taken.has(clueKey(p[round]))) {
-        const { id, name, nameAr, nameUr } = cats[ci]
-        tie.push({ cat: { id, name, nameAr, ...(nameUr ? { nameUr } : {}) }, q: { ...p[round] } })
+        const { id, name, nameAr, nameUr, nameTr } = cats[ci]
+        tie.push({ cat: { id, name, nameAr, ...(nameUr ? { nameUr } : {}), ...(nameTr ? { nameTr } : {}) }, q: { ...p[round] } })
         // Kept back, not marked as played: most games never need them.
         onBoard.add(p[round].id)
         taken.add(clueKey(p[round]))
@@ -398,7 +399,7 @@ export function createTournament(
       const cats = groups[b % groups.length]
       const mult = st.kind === 'double' ? 2 : 1
       const clues = b === 0 ? game.clues.map((col) => col.map((q) => ({ ...q, value: q.value * mult }))) : drawBoard(cats, settings, used, rng, mult, taken)
-      rounds.push({ kind: st.kind, cats: cats.map(({ id, name, nameAr, nameUr, respect }) => ({ id, name, nameAr, ...(nameUr ? { nameUr } : {}), ...(respect ? { respect } : {}) })), clues })
+      rounds.push({ kind: st.kind, cats: cats.map(({ id, name, nameAr, nameUr, nameTr, respect }) => ({ id, name, nameAr, ...(nameUr ? { nameUr } : {}), ...(nameTr ? { nameTr } : {}), ...(respect ? { respect } : {}) })), clues })
       b++
     } else if (st.kind === 'mode') {
       let items: ModeItem[] | null = null

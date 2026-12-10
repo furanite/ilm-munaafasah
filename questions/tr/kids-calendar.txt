@@ -1,0 +1,257 @@
+# Turkish for kids-calendar.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Aylar, Bayramlar ve Özel Günler
+## 100
+Hicrî takvim gökyüzündeki bunu takip eder. :: Ay
+Hicrî yılda kaç ay vardır? :: 12
+Oruç ayı hangisidir? :: Ramazan
+Ramazan'ın sonunda gelen bayram. :: Ramazan Bayramı
+Kurban kesilen bayram. :: Kurban Bayramı
+Bir yılda kaç bayramımız vardır? :: 2
+Hicrî yılın ilk ayı. :: Muharrem
+Hicrî yılın son ayı. :: Zilhicce
+Hac ayı hangisidir? :: Zilhicce
+Haftanın en güzel ve en hayırlı günü. :: Cuma
+Oruç tutarken şafaktan önce yediğimiz yemek. :: Sahur
+Akşam güneş batınca orucumuzu açtığımız yemek. :: İftar
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ orucunu ﷺ bu meyvelerle açardı. :: Hurma
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ hurma bulamazsa orucunu ﷺ bununla açardı. :: Su
+Bayramda birbirimizi "Bayramınız ___ olsun!" diye kutlarız. :: Mübarek
+Bunu görmek yeni bir ayın başladığını gösterir. :: Yeni ay, hilal
+Hicrî yılın ikinci ayı. :: Safer
+Hicrî yılın üçüncü ayı. :: Rebîülevvel
+Hicrî yılın yedinci ayı. :: Recep
+Hicrî yılın sekizinci ayı. :: Şâban
+Hicrî yılın dokuzuncu ayı. :: Ramazan
+Hicrî yılın onuncu ayı. :: Şevval
+Hicrî yılın on birinci ayı. :: Zilkade
+Hicrî yılın on ikinci ayı. :: Zilhicce
+Hicrî bir ay 29 ya da kaç gün çeker? :: 30
+Hicrî takvimde yeni gün bu vakitte başlar. :: Güneş batınca (akşam)
+Ramazan Bayramı bu ayın ilk günüdür. :: Şevval
+Bayramda en güzel bunlarımızı giyeriz. :: Elbiselerimizi
+Bayramda namaz kılar, akrabalarımızı ziyaret eder ve bunu yaparız. :: Sevinir, yer içer, oynar ve hediyeleşiriz
+Müslümanlar Ramazan'da şafaktan akşama kadar oruç tutar; çocuklar buna güçleri yetince başlar. :: Güçleri yetince (yavaş yavaş)
+Hasta ya da yolcu olanlar Ramazan'da bunu yapabilir, sonra kaza ederler. :: Oruç tutmayabilirler
+Yeni ayın Arapçası. :: Hilal
+Dolunay ayın ortasında, yaklaşık bu günde olur. :: 14. ya da 15. gün
+Kadir Gecesi'nin Arapça adı. :: Leyletü'l-Kadr
+Ramazan gecelerinde kılınan namazın adı. :: Teravih
+Kurban Bayramı günü hacılar Cemerât'a bunları atar. :: Küçük taşlar
+Kurban eti aile, dostlar ve bunlarla paylaşılır. :: Fakirler
+Bir haftada kaç gün vardır? :: 7
+Cumadan önceki gün. :: Perşembe
+Cumanın Arapça adı. :: el-Cum'a
+Pazartesinin Arapça adı. :: el-İsneyn
+Perşembenin Arapça adı. :: el-Hamîs
+Cumartesinin Arapça adı. :: es-Sebt
+Pazarın Arapça adı. :: el-Ahad
+Ramazan gelince "Ramazan Mübarek" ya da Arapça "Ramazan ___" deriz. :: Kerîm
+Sahâbe-i kirâm (رِضْوَانُ اللَّهِ عَلَيْهِمْ) bayramda birbirlerine "Allah bizden ve ___ kabul etsin" derdi (manen). :: Sizden
+Şâban ayı bu aydan hemen önce gelir. :: Ramazan
+Hicrî takvim bu olaydan başlar. :: Hicret
+"Yıl" kelimesinin Arapçası. :: Sene (âm)
+"Ay" kelimesinin Arapçası. :: Şehr
+"Gün" kelimesinin Arapçası. :: Yevm
+"Gece" kelimesinin Arapçası. :: Leyl (leyle)
+Cuma günü Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ bunlardan çokça göndermeliyiz. :: Salavat
+## 200
+Ramazan'dan sonraki ay. :: Şevval
+Ramazan'dan önceki ay. :: Şâban
+6 gün sünnet orucu tutulan ay. :: Şevval
+Muharrem ayının 10. günü. :: Âşûrâ
+Âşûrâ orucu bunun günahlarını siler. :: Bir önceki yılın
+Kurban Bayramı'ndan önce hacıların ovada vakfeye durduğu gün. :: Arefe günü
+Arefe günü orucu bunun günahlarını siler. :: İki yılın (önceki ve sonraki yılın)
+Kurban Bayramı Zilhicce'nin bu günüdür. :: 10. günü
+Kurban Bayramı'nda kesilen hayvana ne denir? :: Kurban (udhiye)
+Ramazan Bayramı namazından önce verilen sadaka. :: Fitre (sadaka-i fıtır)
+Kadir Gecesi bu aydadır. :: Ramazan
+Onu Ramazan'ın bu gecelerinde ararız. :: Son on gecenin tek gecelerinde
+Dört haram ay Muharrem, Recep, Zilkade ve bu aydır. :: Zilhicce
+Bayramda Allah'ı yüceltmek için bunu çokça söyleriz. :: Allahu ekber (tekbir)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ Ramazan Bayramı namazına gitmeden önce bunu yerdi. :: Hurma (tek sayıda)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ: "Sahur yapın, çünkü sahurda ___ vardır" buyurdu (manen). :: Bereket
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, insanların bunu yapmakta acele ettikçe hayır üzere olacaklarını söyledi. :: Orucu açmakta (iftarda)
+İftar duası: "Susuzluk gitti, damarlar ıslandı ve sevap da ___" (manen). :: İnşallah kesinleşti
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, oruçlu birine iftar ettirenin bunu kazanacağını söyledi. :: Aynı sevabı
+Oruçluyken unutarak yer ya da içersen ne olur? :: Oruca devam edersin (orucun bozulmaz)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ orucun bir kalkan olduğunu söyledi. Kalkanın Arapçası nedir? :: Cünne (kalkan)
+Biri oruçlu kişiyle kavga etmek isterse, oruçlu bunu söylemelidir. :: "Ben oruçluyum"
+Allah orucun kendisi için olduğunu ve onu bunu yapacağını bildirir. :: Mükâfatını bizzat kendisi verecek
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Ramazan gelince bunun kapılarının açıldığını söyledi. :: Rahmetin (cennetin)
+Ramazan'ın son on gecesinde Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ bunu daha çok yapardı. :: İbadet (kuşağını sıkı bağlar, geceyi ihya ederdi)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ son on gecede bunları da uyandırırdı. :: Ailesini ﷺ
+Aile reisi fitreyi bunların her biri için öder. :: Her kişi (bebekler bile)
+Fitre hurma, arpa, kuru üzüm ya da bununla verilir. :: Peynir (kurut) ya da başka temel gıda
+Fitre oruçluyu temizler ve bunları doyurur. :: Fakirleri
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ Ramazan Bayramı'nda namazdan önce yerdi; Kurban Bayramı'nda ise bundan sonra yerdi. :: Namazdan sonra (kurbanından ﷺ)
+Bayram namazı sabah açık bir yerde kılınır; bu yerin adı nedir? :: Musallâ
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ bu kadınların bile bayram namazı yerine gelmesini istedi. :: Genç kızlar ve evdeki hanımlar
+Bayram hutbesi bundan sonra okunur. :: Bayram namazından
+Kurban olarak kesilebilen hayvanlar. :: Koyun, keçi, sığır ve deve
+Bir sığır ya da deveye bu kadar kişi ortak olabilir. :: 7
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ bunlardan iki tane kurban etti. :: Koç (siyah benekli beyaz)
+Zilhicce'nin 9. günü oruç tutmak, bu yerde olmayanlar içindir. :: Arafat (hacda olmayanlar)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Allah'ın cehennemden en çok kulu azat ettiği günün bu olduğunu söyledi. :: Arefe günü
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, en hayırlı duanın bu günün duası olduğunu söyledi. :: Arefe günü
+Recep ayı bunlardan biridir. :: Haram aylar
+Haram aylarda savaşmak buydu. :: Yasak
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ Mekke'de Âşûrâ orucunu tutardı; Medine'de bunların da tuttuğunu gördü. :: Yahudiler
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ: "Biz Hz. Musa'ya ﵇ ___ daha yakınız" buyurdu (manen). :: Sizden (Medine Yahudilerinden)
+Ramazan orucu farz kılınmadan önce bu oruç farzdı. :: Âşûrâ
+Yalnızca cuma günü oruç tutmak budur. :: Mekruh (önüne ya da arkasına bir gün eklenmezse)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Şâban ayında amellerin şöyle olduğunu söyledi. :: Allah'a yükseltilir
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, bu durum dışında Ramazan'dan bir iki gün önce oruç tutulmamasını söyledi. :: Her zamanki orucun ise
+Hicrî yılın dördüncü ayı. :: Rebîülâhir
+Kadir Gecesi bundan daha hayırlıdır. :: Bin ay
+Zilhicce'nin adı bunun ayı demektir. :: Hac
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, üzerine güneş doğan en hayırlı günün bu olduğunu söyledi. :: Cuma
+Leyletü'l-Kadr, Ramazan'ın bu gecelerinden biridir. :: Son on gece
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Ramazan'da bundan daha hayırlı bir gece olduğunu söyledi. :: Bin ay
+Hicret bu yılda oldu. :: h. 1 (m. 622)
+Cuma günü okunması sünnet olan sûre. :: Kehf sûresi
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ: "Onu görünce oruç tutun, onu görünce de ___" buyurdu (manen). :: Bayram edin (orucu bırakın)
+## 300
+Hicrî yıl yaklaşık kaç gündür? :: 354 (ya da 355)
+En meşhur rivayete göre Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ doğduğu ay. :: Rebîülevvel
+Yılları Hicret'ten itibaren saymaya başlayan halife. :: Hz. Ömer b. Hattâb ﵁
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ haftanın bu iki gününde oruç tutmayı severdi. :: Pazartesi ve perşembe
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, amellerin bu günlerde Allah'a arz edildiğini söyledi. :: Pazartesi ve perşembe
+Oruç tutulan "beyaz günler", her ayın 13., 14. ve bu günüdür. :: 15. günü
+Bedir Savaşı bu ayda oldu. :: Ramazan
+Bedir Savaşı bu yılda oldu. :: h. 2 (m. 624)
+Müslümanlar Mekke-i Mükerreme'ye bu ayda barış içinde girdi. :: Ramazan
+Kurban Bayramı'ndan önceki gün, hacılar Arafat'ta dururken, Zilhicce'nin bu günüdür. :: 9. günü
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, yılın en hayırlı günlerinin bu on gün olduğunu söyledi. :: Zilhicce'nin ilk on günü
+Kurban Bayramı'ndan sonraki üç gün. :: Teşrik günleri
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ teşrik günlerini yeme, içme ve bunun günleri diye andı. :: Allah'ı zikretmenin
+Bu iki günde oruç tutulmaz. :: İki bayram günü
+Hz. Musa ﵇ ve kavmi bu gün Firavun'dan kurtuldu. :: Âşûrâ
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Zilhicce'nin ilk on gününde yapılan amellerden daha sevimli amel olmadığını, bunun dışında, söyledi (manen). :: Canıyla ve malıyla çıkıp hiçbirini geri getirmeyen kişi
+O on günde çokça tehlil, tekbir ve bunu söyleriz. :: Tahmîd (Elhamdülillah)
+Kurban kesecek kişi ilk on günde saçını ve bunu kesmemelidir. :: Tırnaklarını
+Zilhicce'nin 8. gününün adı. :: Terviye günü
+Zilhicce'nin 8. günü hacılar buraya gider. :: Mina
+Arafat'tan sonra hacılar geceyi burada geçirir. :: Müzdelife
+Zilhicce'nin 10. gününe "___ günü" denir. :: Kurban (Yevmü'n-Nahr)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ o güne "en büyük ___ günü" dedi (manen). :: Hac (Yevmü'l-Haccil-Ekber)
+Hicrî takvim oruç, hac ve bunun vakitlerini bulmak için kullanılır. :: Zekât (zekât yılı)
+Kur'ân-ı Kerîm, hilallerin insanlar için ve bunun için vakit ölçüsü olduğunu bildirir (meali). :: Hac
+Kur'ân-ı Kerîm, Allah'ın güneşi ve ayı yılların sayısını ve bunu bilelim diye yarattığını bildirir (meali). :: Hesabı (zamanı)
+Kur'ân-ı Kerîm'e göre haram ayları ertelemek bunda bir artıştır (meali). :: İnkârda (küfürde)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, zamanın Allah'ın bunları yarattığı günkü hâline döndüğünü söyledi. :: Gökler ve yer
+Veda Haccı bu ayda yapıldı. :: Zilhicce
+Hicrî takvim bu yılda kullanılmaya başlandı. :: h. 16 veya 17 (m. 637 veya 638)
+Takvimi Hicret'ten başlatmayı öneren sahâbî. :: Hz. Ali b. Ebû Tâlib ﵁
+Muharrem ilk ay olarak seçildi, çünkü insanlar o ayda bundan dönerdi. :: Hac
+Uhud Savaşı bu ayda oldu. :: Şevval
+Yaygın rivayete göre Hendek Savaşı bu ayda oldu. :: Şevval (h. 5)
+Hudeybiye bu ayda oldu. :: Zilkade (h. 6)
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ biri dışında bütün umreleri bu aydaydı. :: Zilkade
+Hayber bu ayda fethedildi. :: Muharrem (h. 7)
+Yaygın bir rivayete göre İsrâ ve Mi'rac bu ayın 27. gecesindeydi. :: Recep
+Kıble bu ayda değişti. :: Şâban (ya da Recep)
+Huneyn bu ayda oldu. :: Şevval (h. 8)
+Tebük bu ayda oldu. :: Recep (h. 9)
+Yaygın rivayetlere göre Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ Medine'ye bu tarihte ulaştı. :: 12 Rebîülevvel
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ doğum günü çoğunlukla bu tarih olarak verilir. :: 12 Rebîülevvel
+Arefe günü orucu kaç yılın günahlarına kefarettir? :: 2 yıl
+Şâban ayının ortasındaki gecenin adı. :: Berat Gecesi (Leyletü'n-Nısf min Şâban)
+Şâban'ın ortasındaki gece Allah, şirk koşan ve bu kişi dışında herkesi bağışlar. :: Kin besleyen kişi
+Adı "bahar"dan gelen ay (iki ay). :: Rebî' (Rebîülevvel ve Rebîülâhir)
+Adı "donmak"tan gelen aylar (kurak mevsim). :: Cemâzi (Cemâziyelevvel ve Cemâziyelâhir)
+Hicrî yılın beşinci ayı. :: Cemâziyelevvel
+Hicrî yılın altıncı ayı. :: Cemâziyelâhir
+Fitre bu yiyecek ölçüsüyle verilirdi. :: Bir sa'
+## 400
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ Ramazan dışında en çok oruç tuttuğu ay. :: Şâban
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Ramazan'dan sonra en faziletli orucun bu ayda olduğunu söyledi. :: Muharrem ("Allah'ın ayı")
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, farklı olmak için Âşûrâ ile birlikte bu günü de oruçlu geçirmemizi söyledi. :: 9. gün (Tâsûâ)
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ Kadir Gecesi için Hz. Âişe'ye ﵂ öğrettiği dua (manen). :: Allah'ım, sen affedicisin, affetmeyi seversin, beni affet
+Ramazan'ın son on gününde camide kalmak. :: İtikâf
+Oruç tutanların gireceği cennet kapısı. :: Reyyân
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, oruçlunun iki sevinci olduğunu söyledi: iftar ettiğinde ve bunu yaptığında. :: Rabbine kavuştuğunda
+Oruçlunun ağız kokusu Allah katında bundan daha güzeldir. :: Misk
+Ramazan'da bunlar açılır, cehennemin kapıları kapanır. :: Cennetin kapıları
+Ramazan'da bunlar zincire vurulur. :: Şeytanlar
+Oruç bu yılda farz kılındı. :: h. 2 (m. 624)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ kaç Ramazan oruç tuttu? :: 9
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Ramazan'ın hilal görülünce ya da Şâban bu kadar gün olunca başladığını söyledi. :: 30
+Medine'nin eski bayram günlerinin yerine gelen iki bayram. :: Ramazan Bayramı ve Kurban Bayramı
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ bayram namazına bir yoldan gider, bununla dönerdi. :: Başka bir yoldan
+Safer adı, insanların evlerini bu şekilde bırakmasından gelir. :: Boş (yolculuğa çıkarak)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ bu ayda uğursuzluk olmadığını söyledi. :: Safer
+Recep adı bu anlamdan gelir. :: Saygı göstermek (tazim)
+Şâban adı kabilelerin bunu yapmasından gelir. :: Dağılmak (su aramak için)
+Şevval adı develerin kuyruklarıyla bunu yapmasından gelir. :: Kaldırmak
+"Hafta" kelimesinin Arapçası. :: Üsbû'
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ: "Biz ümmî bir ümmetiz; yazmayız ve ___" buyurdu (manen). :: Hesap yapmayız
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ: "Ay şöyle ve şöyledir" buyurdu; yani 29 ya da bu kadar gün. :: 30
+Ayın 29'unda bulutlar hilali gizlerse ayı kaç gün sayarız? :: Otuz gün
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ Ramazan dışında en çok Şâban'da oruç tuttu; Hz. Âişe ﵂, Onun ﷺ Şâban'ın bu kısmı dışında hepsini tuttuğunu söyledi. :: Az bir kısmı (çoğunu tuttu)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ bir defa bayram namazını bu sebeple mescitte kıldı. :: Yağmur
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, cumanın Müslümanlar için bir bu günü olduğunu söyledi. :: Bayram
+Cuma günü melekler ﵈ mescidin kapılarında durup gelenleri bu sıraya göre yazar. :: İlk gelenden başlayarak
+Cumaya ilk gelen, bunu bağışlayan gibidir (manen). :: Bir deve
+Cuma günü imam çıkmadan önce en son gelenler, bunu bağışlayan gibidir (manen). :: Bir yumurta
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ cuma günü sabah namazında okuduğu sûreler. :: Secde ve İnsan sûreleri
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Hz. Âdem'in ﵇ cennete bu gün girdiğini ve bu gün oradan çıkarıldığını söyledi. :: Cuma
+Üç cumayı önemsemeyerek terk edenin kalbine Allah bunu yapar. :: Mühürler
+Kadir Gecesi'nin 27. gece olduğuna inanan sahâbî. :: Übey b. Kâ'b ﵁
+Kadir Gecesi'nin bir alameti, ertesi sabah güneşin bunsuz doğmasıdır. :: Güçlü ışınlar
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Kadir Gecesi'ni imanla ihya edenin bunun bağışlanacağını söyledi. :: Geçmiş günahları
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ son Ramazan'ında kaç gün itikâfa girdi? :: 20
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ hanımlarının Ondan ﷺ sonra da itikâfa devam ettiğini bildiren hanımı. :: Hz. Âişe ﵂
+Hz. Cebrail ﵇, Ramazan'ın her gecesi Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ ile bunu yapmak için buluşurdu. :: Onunla ﷺ Kur'ân'ı karşılıklı okumak
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ Ramazan'da bu rüzgârdan bile daha cömertti. :: Esen (gönderilen) rüzgâr
+Ramazan'da yapılan umre buna denktir. :: Bir hac (Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ ile)
+Kurban Bayramı tekbirleri arefe günü sabah namazından buna kadar getirilir. :: Teşrik'in son günü (13'ü ikindi)
+Şâfiî mezhebinde kurban günleri bu kadardır. :: 4 (10'undan 13'üne kadar)
+## 500
+Adı "haram (kutsal) olan" anlamına gelen ve yılı başlatan ay. :: Muharrem
+Adı, ad verildiği zamanki yaz sıcağından gelen ay. :: Ramazan
+Diğer haram aylardan ayrı, tek başına duran ay. :: Recep
+Zilkade adı bunun ayı demektir. :: Oturmak (savaştan dinlenmek)
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ Medine-i Münevvere'ye vardığı ay. :: Rebîülevvel
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ bu ayda vefat etti. :: Rebîülevvel (h. 11, m. 632)
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ doğduğu, vahyin başladığı ve vefat ettiği gün. :: Pazartesi
+Hz. Âdem'in ﵇ yaratıldığı ve kıyametin kopacağı gün. :: Cuma
+Cuma günü duaların kabul olduğu bir saat vardır; çoğu âlim onun bu vaktin sonunda olduğunu söyler. :: İkindiden sonra (akşamdan önce)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, her ay 3 gün oruç tutmanın bunu oruçlu geçirmek gibi olduğunu söyledi. :: Bütün yılı
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, bir Ramazan'dan öbürüne günahların silindiğini, yeter ki bunlardan kaçınalım, söyledi. :: Büyük günahlar
+En sevimli oruç olan Hz. Davud'un ﵇ orucu budur. :: Bir gün tutup bir gün tutmamak
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Ramazan orucunu imanla ve sevabını Allah'tan umarak tutanın bunun bağışlanacağını söyledi. :: Geçmiş günahları
+Hicrî yıl güneş yılından yaklaşık bu kadar gün kısadır. :: Yaklaşık 11 gün
+Hicrî yıl güneş yılından kısa olduğu için Ramazan yaklaşık bu kadar yılda bütün mevsimleri dolaşır. :: Yaklaşık 33
+Kur'ân-ı Kerîm, Ashâb-ı Kehf'in 300 yıl kaldığını ve bu kadar yıl daha eklediklerini bildirir. :: 9
+Âlimler 300 güneş yılının yaklaşık 309 bu yıla denk geldiğini belirtir. :: Ay yılı (kamerî yıl)
+Hicrî 1. yıl bu milâdî yılda başladı. :: m. 622
+Hicrî 1. yılın 1 Muharrem'i bu milâdî aya denk geldi. :: Temmuz (m. 622)
+Yaygın bir rivayete göre Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ bu "yıl"da 12 Rebîülevvel'de doğdu. :: Fil Yılı
+Bedir Savaşı Ramazan'ın bu günündeydi. :: 17'si
+Kur'ân-ı Kerîm Bedir gününe hangi adı verir (meali)? :: Furkan günü (Yevmü'l-Furkân)
+Mekke'nin fethi Ramazan'ın yaklaşık bu günündeydi. :: 20'si
+Hz. Ali ﵁ h. 40 (m. 661) yılının bu ayında vefat etti. :: Ramazan
+Yaygın rivayetlere göre Hz. Hatice ﵂ bu ayda vefat etti. :: Ramazan
+Sıffîn Savaşı bu yılda oldu. :: h. 37 (m. 657)
+Hz. Ömer ﵁ bu ayda vefat etti. :: Zilhicce (h. 23, m. 644)
+Hz. Osman ﵁ bu ayda vefat etti. :: Zilhicce (h. 35, m. 656)
+Hz. Ebû Bekir ﵁ bu ayda vefat etti. :: Cemâziyelâhir (h. 13, m. 634)
+Hz. Hüseyin ﵁ bu günde şehit edildi. :: Âşûrâ (10 Muharrem h. 61, m. 680)
+Hz. Hüseyin'in ﵁ şehit edildiği yer. :: Kerbelâ
+Selâhaddîn-i Eyyûbî رحمة الله عليه Kudüs'ü bu ayda kurtardı. :: Recep (h. 583, m. 1187)
+Fâtih Sultan Mehmed رحمة الله عليه İstanbul'u bu ayda fethetti. :: Cemâziyelevvel (h. 857, m. 1453)
+Hanefî mezhebine göre bir ülkede görülen hilal bunlar için geçerlidir. :: Bütün ülkeler
+Şâfiî mezhebine göre hilalin görülmesi, birbirinden böyle olan ülkelerde farklı olur. :: Uzak
+Küreyb'in hilali Şam'da ve Medine'de görmeye dair rivayeti bu kitaptadır. :: Sahîh-i Müslim
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ bu tür bir kişinin hilali gördüğüne dair haberini kabul etti. :: Güvenilir tek bir Müslüman
+Şevval hilalini görmek için âlimlerin çoğu bu kadar şahit ister. :: 2
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ hilali görünce: "Allah'ım, onu üzerimize ___ ile doğdur" derdi (manen). :: Esenlik ve iman (bereket)
+Şek günü bu ayın 30'udur. :: Şâban
+Ammâr'ın ﵁ rivayetine göre şek günü oruç tutmak budur. :: Ebü'l-Kâsım Sevgilimiz ve Efendimiz Hz. Muhammed'e ﷺ isyan
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ, Allah'ın bu şehrin eski bayramlarından daha hayırlı iki gün verdiğini söyledi. :: Medine
+"Beyaz günler" adını, gecelerini bunun aydınlatmasından alır. :: Dolunay
+Ramazan ile birlikte Şevval'in altı günü bunu oruçlu geçirmek gibidir. :: Bütün yılı
+Her iyilik on kat sayılır; Ramazan (30 × 10) ve Şevval'in altı günü (6 × 10) birlikte bu kadar gün eder. :: 360 (bir yıl)
+Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ: "Allah yolunda bir gün oruç tutanın yüzünü Allah cehennemden ___ uzak tutar" buyurdu (manen). :: Yetmiş yıl
+Zilhicce'nin 11. gününün adı. :: Yevmü'l-Karr (kalma günü)
