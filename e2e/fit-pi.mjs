@@ -78,7 +78,7 @@ async function run(lang, theme) {
     await host.waitForSelector('[data-testid="host-pin"]'); await check(host, 'host', DESK, 'sign-in')
     await host.getByTestId('host-pin').fill(PIN); await host.getByTestId('host-signin').click()
     await host.waitForSelector('[data-testid="devices-open"]'); await agree(host)
-    await host.getByRole('button', { name: /new game|لعبة جديدة|نیا کھیل/i }).first().click(); await host.waitForSelector('.cat-pick')
+    await host.getByRole('button', { name: /new game|لعبة جديدة|نیا کھیل|yeni oyun/i }).first().click(); await host.waitForSelector('.cat-pick')
     const builtins = await host.$$eval('.cat-pick[data-cat]:not([disabled])', (els) => els.map((e) => [e.dataset.cat, e.textContent.length]).sort((a, b) => b[1] - a[1]).slice(0, 6).map(([id]) => id))
     for (const id of builtins) await host.click(`[data-cat="${id}"]`)
     for (let i = 0; i < 3; i++) if (await host.locator(`#team-${i}`).count()) await host.fill(`#team-${i}`, TEAMS[i])
